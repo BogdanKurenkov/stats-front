@@ -4,7 +4,6 @@ import {
   ReviewsMethodology,
   ReviewsRating,
   ReviewsList,
-  ReviewsLeaveForm,
 } from "@/widgets";
 
 import { loadMessages, Seo } from "@/shared";
@@ -17,7 +16,6 @@ export default function Reviews() {
       <ReviewsMethodology />
       <ReviewsRating />
       <ReviewsList />
-      <ReviewsLeaveForm />
       <FAQ variant="main" />
     </>
   );

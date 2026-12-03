@@ -372,33 +372,6 @@
         }
       ]
     },
-    "process": {
-      "kicker": "ANALYTISCHER ANSATZ",
-      "title": "Wie eine Prognose entsteht",
-      "subtitle": "Ein klarer Ablauf von der Datenerfassung bis zur Ergebnisprüfung.",
-      "steps": [
-        {
-          "number": "01",
-          "title": "Informationsbeschaffung",
-          "description": "Wir erfassen Daten zu Mannschaften, Spielen und Wettbewerben."
-        },
-        {
-          "number": "02",
-          "title": "Qualitätskontrolle",
-          "description": "Wir prüfen die Vollständigkeit, Datumsangaben und Zuverlässigkeit der Datensätze."
-        },
-        {
-          "number": "03",
-          "title": "Modellbewertung",
-          "description": "Wir analysieren verfügbare Merkmale und mögliche Spielausgänge."
-        },
-        {
-          "number": "04",
-          "title": "Ergebnishistorie",
-          "description": "Wir speichern veröffentlichte Prognosen und deren Status."
-        }
-      ]
-    },
     "verifiability": {
       "kicker": "ÖFFENTLICHE ERGEBNISSE",
       "title": "Überprüfbarkeit ist Teil des Produkts",
@@ -695,30 +668,6 @@
         "email": "support@stats.net"
       }
     }
-  },
-  "bonusesRules": {
-    "rulesTitle": "Regeln und Bedingungen für den Erhalt eines Bonus",
-    "rulesDescription": "Jeder Buchmacher legt eigene Anforderungen für den Erhalt und das Umsetzen von Boni fest. Alle Einzelheiten finden Sie auf der entsprechenden Seite der Website oder in der App des Buchmachers.",
-    "howToUseTitle": "So nutzen Sie Buchmacherboni richtig",
-    "howToUseDescription": "Es gibt keine eindeutige Strategie für Wetten mit Bonusguthaben. Es lässt sich lediglich empfehlen, Bonusgeld wie tatsächlich auf das Konto eingezahltes Geld zu behandeln. Ziel sollte es sein, die Umsatzbedingungen zu erfüllen und die Prämie auf das Hauptguthaben zu übertragen. Wenn Sie jedoch glauben, die Bedingungen nicht erfüllen zu können, nutzen Sie das virtuelle Geld lediglich, um Sportwetten zu üben und die Wettregeln sowie die Oberfläche des Buchmachers kennenzulernen.",
-    "howToWageringTitle": "So erfüllen Sie Umsatzbedingungen und zahlen Bonusguthaben aus",
-    "howToWageringDescription": "Bonusgeld kann nicht unmittelbar nach Erhalt ausgezahlt werden. Zunächst müssen die Umsatzbedingungen des jeweiligen Buchmachers erfüllt werden.",
-    "wageringStepsTitle": "So erfüllen Sie die Bonus-Umsatzbedingungen:",
-    "wageringSteps": [
-      "Lesen Sie die Umsatzbedingungen auf der Aktionsseite.",
-      "Platzieren Sie Wetten, bis alle Anforderungen des Buchmachers erfüllt sind.",
-      "Warten Sie auf die Übertragung der Boni auf das Hauptguthaben und beantragen Sie die Auszahlung der Gewinne."
-    ],
-    "wageringNote": "Achten Sie darauf, dass Ihr Kontoguthaben den Mindestauszahlungsbetrag des Buchmachers übersteigt.",
-    "refusalReasonsTitle": "Warum Buchmacher die Gutschrift von Boni ablehnen können",
-    "refusalReasonsDescription": "Die Gutschrift einer Prämie kann aus mehreren Gründen verweigert werden:",
-    "refusalReasons": [
-      "Es wurde festgestellt, dass der Spieler bereits beim Buchmacher registriert war.",
-      "Bei der Registrierung oder Einzahlung wurde keine Zustimmung zum Erhalt des Bonus erteilt (in der Regel muss das entsprechende Kontrollkästchen aktiviert werden).",
-      "Der Nutzer versucht, die Prämie erneut über dasselbe Konto zu erhalten.",
-      "Der Kunde hat die Aktionsbedingungen nicht erfüllt."
-    ],
-    "refusalNote": "Wenden Sie sich an den Kundendienst des Buchmachers, um den Grund für die verweigerte Bonusgutschrift zu erfahren."
   },
   "ourTeam": {
     "title": "Unser Team",
@@ -1072,16 +1021,9 @@
     "description": "Die Seite wurde möglicherweise verschoben oder Sie haben eine falsche Adresse eingegeben.",
     "homeButton": "Zur Startseite"
   },
-  "featuredMatches": {
-    "title": "Im Fokus"
-  },
   "news": {
     "title": " Sportnachrichten",
     "link": "Link"
-  },
-  "standingsTable": {
-    "title": " Tabelle",
-    "ariaLabel": "Liga auswählen"
   },
   "cookieConsent": {
     "title": "🍪 Wir verwenden Cookies",
@@ -1089,56 +1031,6 @@
     "privacyPolicyLink": "Datenschutzerklärung",
     "acceptButton": "Alle akzeptieren",
     "rejectButton": "Nur notwendige"
-  },
-  "bonusesHero": {
-    "title": "Buchmacherboni",
-    "description": "Buchmacher möchten möglichst viele Spieler gewinnen. Daher verbessern sie ihre Funktionen, starten umfangreiche Werbekampagnen und bieten attraktive Boni an. Auf unserem Portal erfahren Sie, welche Buchmacherboni es gibt, wie man sie erhält, was Umsatzbedingungen sind und wie sie erfüllt werden."
-  },
-  "bonusesTypes": {
-    "title": "Arten von Buchmacherboni",
-    "description": "Prämien von Buchmachern lassen sich je nach Art des Erhalts und der Nutzung in mehrere Kategorien einteilen:",
-    "types": [
-      {
-        "name": "Gratiswette",
-        "description": "Die häufigste Bonusart: eine Gratiswette für die Registrierung, App-Installation oder Einzahlung. In der Regel bestehen keine Umsatzbedingungen für Gratiswetten; es genügt, sie einmal auf ein beliebiges Ereignis zu setzen und den Nettogewinn als Geschenk zu erhalten."
-      },
-      {
-        "name": "Einzahlungsbonus",
-        "description": "Wird neuen Kunden normalerweise bei der ersten, seltener bei späteren Einzahlungen gewährt. Die Prämie kann zwischen 10% und 500% des Einzahlungsbetrags liegen. Die Umsatzbedingungen variieren je nach Buchmacher und verlangen häufig Wetten in Höhe eines Mehrfachen der Einzahlung."
-      },
-      {
-        "name": "Cashback",
-        "description": "Rückerstattung eines Teils des Geldes auf das Kundenkonto bei Erfüllung bestimmter Bedingungen."
-      },
-      {
-        "name": "Wettversicherung",
-        "description": "Die Möglichkeit, bei einer verlorenen Wette das Geld oder einen Teil des Einsatzes zurückzuerhalten."
-      },
-      {
-        "name": "Erhöhte Quoten",
-        "description": "Dazu gehören höhere Gewinne für bestimmte Spiele oder Wettarten, 0% Marge, die Kombiwette des Tages und weitere Angebote mit erhöhten Quoten."
-      },
-      {
-        "name": "Geburtstagsgeschenk",
-        "description": "Eine besondere Prämie zum Geburtstag des Kunden."
-      }
-    ],
-    "loyaltyTitle": "Treueprogramm",
-    "loyaltyText": "Gesondert erwähnenswert sind Treueprogramme: kumulative Bonussysteme, in denen Spieler üblicherweise Punkte erhalten. Diese können gegen verschiedene Prämien eingetauscht werden. Um im Treueprogramm aufzusteigen, müssen möglichst viele Wetten platziert werden."
-  },
-  "matchesList": {
-    "upcomingTitle": "Kommende Spiele",
-    "pastTitle": "Vergangene Spiele",
-    "defaultTitle": "Spiele",
-    "emptyState": "Keine Spiele gefunden",
-    "selectAriaLabel": "Liga auswählen"
-  },
-  "bonusesList": {
-    "bonusAmountLabel": "Bonusbetrag",
-    "minOddsLabel": "Mindestquote",
-    "wageringLabel": "Umsatzbedingungen",
-    "termsButton": "Bonusbedingungen",
-    "warning": "18+ | Spielen Sie verantwortungsbewusst"
   },
   "loginForm": {
     "title": "Bei Ihrem Konto anmelden",

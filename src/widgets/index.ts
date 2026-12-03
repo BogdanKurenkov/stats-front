@@ -2,7 +2,6 @@ export { Header } from "./Header";
 export { AdminHeader } from "./AdminHeader";
 export { Footer } from "./Footer";
 export { CookieConsent } from "./CookieConsent";
-export { StandingsTable } from "./StandingsTable";
 export { NewsList } from "./NewsList";
 export { PartnersForm } from "./PartnersForm";
 export { ForecastsForm } from "./ForecastsForm";
@@ -29,9 +28,5 @@ export { UpcomingMatches } from "./UpcomingMatches";
 export { PageInProgress } from "./PageInProgress";
 
 export * from "./home";
-
-export * from "./bonuses";
-
-export * from "./results";
 
 export * from "./legal";

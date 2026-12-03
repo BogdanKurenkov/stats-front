@@ -372,33 +372,6 @@
         }
       ]
     },
-    "process": {
-      "kicker": "ANALYTICAL APPROACH",
-      "title": "How a prediction is made",
-      "subtitle": "A clear process from collecting data to verifying the result.",
-      "steps": [
-        {
-          "number": "01",
-          "title": "Information gathering",
-          "description": "We collect data on teams, matches and competitions."
-        },
-        {
-          "number": "02",
-          "title": "Quality control",
-          "description": "We check records for completeness, dates and reliability."
-        },
-        {
-          "number": "03",
-          "title": "Model assessment",
-          "description": "We analyse available features and possible outcomes."
-        },
-        {
-          "number": "04",
-          "title": "Results history",
-          "description": "We retain published predictions and their statuses."
-        }
-      ]
-    },
     "verifiability": {
       "kicker": "OPEN RESULTS",
       "title": "Verifiability is part of the product",
@@ -695,30 +668,6 @@
         "email": "support@stats.net"
       }
     }
-  },
-  "bonusesRules": {
-    "rulesTitle": "Bonus eligibility rules and conditions",
-    "rulesDescription": "Each bookmaker sets its own requirements for receiving and wagering bonuses. Full details are available on the dedicated bonus page of the bookmaker’s website or in its app.",
-    "howToUseTitle": "How to use bookmaker bonuses correctly",
-    "howToUseDescription": "There is no definitive strategy for betting with bonus funds. One can only recommend treating bonus money like real money deposited into your account. The goal of using bonuses should be to meet the wagering requirements and transfer the reward to your main balance. However, if you feel unable to meet the requirements, use the virtual funds simply to practise sports betting and familiarise yourself with the betting rules and bookmaker’s interface.",
-    "howToWageringTitle": "How to meet wagering requirements and withdraw bonus funds",
-    "howToWageringDescription": "You cannot withdraw bonus money immediately after receiving it. You must first meet the wagering requirements, which differ by bookmaker.",
-    "wageringStepsTitle": "How to meet bonus wagering requirements:",
-    "wageringSteps": [
-      "Read the wagering requirements on the promotion page.",
-      "Start placing bets until all bookmaker requirements are met.",
-      "Wait for the bonuses to be transferred to your main balance and request a withdrawal of winnings."
-    ],
-    "wageringNote": "Make sure your account balance exceeds the bookmaker’s minimum withdrawal threshold.",
-    "refusalReasonsTitle": "Why bookmakers may refuse to credit bonuses",
-    "refusalReasonsDescription": "There are several reasons a reward may not be credited:",
-    "refusalReasons": [
-      "The player was found to have previously registered with the bookmaker.",
-      "Consent to receive the bonus was not given during registration or deposit (usually a corresponding checkbox must be selected).",
-      "The user attempts to claim the reward again from the same account.",
-      "The customer did not meet the promotion conditions."
-    ],
-    "refusalNote": "To clarify why a bonus was not credited, contact the bookmaker’s customer support."
   },
   "ourTeam": {
     "title": "Our team",
@@ -1072,16 +1021,9 @@
     "description": "It may have been moved, or you may have entered an incorrect address.",
     "homeButton": "Back to home"
   },
-  "featuredMatches": {
-    "title": "In the spotlight"
-  },
   "news": {
     "title": " Sports news",
     "link": "Link"
-  },
-  "standingsTable": {
-    "title": " League table",
-    "ariaLabel": "Select a league"
   },
   "cookieConsent": {
     "title": "🍪 We use cookies",
@@ -1089,56 +1031,6 @@
     "privacyPolicyLink": "privacy policy",
     "acceptButton": "Accept all",
     "rejectButton": "Necessary only"
-  },
-  "bonusesHero": {
-    "title": "Bookmaker bonuses",
-    "description": "Bookmakers aim to attract as many players as possible, so they improve features, launch large advertising campaigns and offer attractive bonuses. On our portal, you will learn about the types of bookmaker bonuses, how to obtain them, what wagering requirements are and how to fulfil them."
-  },
-  "bonusesTypes": {
-    "title": "Types of bookmaker bonuses",
-    "description": "Bookmaker rewards can be divided into several types based on how they are received and used:",
-    "types": [
-      {
-        "name": "Free bet",
-        "description": "The most common type of bonus: a free bet for registering, installing the app or making a deposit. As a rule, free bets have no wagering requirements; you only need to place the bet once on any event and keep the net winnings as a gift."
-      },
-      {
-        "name": "Deposit bonus",
-        "description": "Usually awarded to new customers on their first deposit, less often on subsequent deposits. The reward may range from 10% to 500% of the deposit amount. Wagering requirements vary by bookmaker and often involve placing bets totalling several times the deposit amount."
-      },
-      {
-        "name": "Cashback",
-        "description": "A return of part of the money to the customer’s account upon meeting certain conditions."
-      },
-      {
-        "name": "Bet insurance",
-        "description": "The option to place a bet and receive the money or part of the stake back if it loses."
-      },
-      {
-        "name": "Boosted odds",
-        "description": "These include increased winnings for specific matches or bet types, 0% margin, the accumulator of the day and other offers involving enhanced odds."
-      },
-      {
-        "name": "Birthday gift",
-        "description": "A special reward on the customer’s birthday."
-      }
-    ],
-    "loyaltyTitle": "Loyalty programme",
-    "loyaltyText": "Loyalty programmes are also worth mentioning separately: these are cumulative bookmaker bonus systems in which players typically receive points. The points can be spent on various rewards. To advance in the loyalty programme, players need to place as many bets as possible."
-  },
-  "matchesList": {
-    "upcomingTitle": "Upcoming matches",
-    "pastTitle": "Past matches",
-    "defaultTitle": "Matches",
-    "emptyState": "No matches found",
-    "selectAriaLabel": "Select a league"
-  },
-  "bonusesList": {
-    "bonusAmountLabel": "Bonus amount",
-    "minOddsLabel": "Min. odds",
-    "wageringLabel": "Wagering requirements",
-    "termsButton": "Bonus terms",
-    "warning": "18+ | Gamble responsibly"
   },
   "loginForm": {
     "title": "Log in to your account",

@@ -372,33 +372,6 @@
         }
       ]
     },
-    "process": {
-      "kicker": "ENFOQUE ANALÍTICO",
-      "title": "Cómo se crea un pronóstico",
-      "subtitle": "Un proceso claro desde la recopilación de datos hasta la verificación del resultado.",
-      "steps": [
-        {
-          "number": "01",
-          "title": "Recopilación de información",
-          "description": "Recopilamos datos sobre equipos, partidos y competiciones."
-        },
-        {
-          "number": "02",
-          "title": "Control de calidad",
-          "description": "Comprobamos la integridad, las fechas y la fiabilidad de los registros."
-        },
-        {
-          "number": "03",
-          "title": "Evaluación mediante el modelo",
-          "description": "Analizamos las variables disponibles y los posibles resultados."
-        },
-        {
-          "number": "04",
-          "title": "Historial de resultados",
-          "description": "Conservamos los pronósticos publicados y sus estados."
-        }
-      ]
-    },
     "verifiability": {
       "kicker": "RESULTADOS PÚBLICOS",
       "title": "La verificabilidad forma parte del producto",
@@ -695,30 +668,6 @@
         "email": "support@stats.net"
       }
     }
-  },
-  "bonusesRules": {
-    "rulesTitle": "Reglas y condiciones para obtener un bono",
-    "rulesDescription": "Cada casa de apuestas establece sus propios requisitos para obtener y liberar los bonos. Todos los detalles están disponibles en la página específica del sitio web o de la aplicación de la casa de apuestas.",
-    "howToUseTitle": "Cómo utilizar correctamente los bonos de las casas de apuestas",
-    "howToUseDescription": "No existe una estrategia definida para apostar con fondos de bono. Solo cabe recomendar que trate el dinero del bono como dinero real depositado en su cuenta. El objetivo de utilizar los bonos debe ser cumplir los requisitos de apuesta y transferir la recompensa al saldo principal. Sin embargo, si cree que no podrá cumplir los requisitos, utilice los fondos virtuales simplemente para practicar las apuestas deportivas y familiarizarse con las reglas de las apuestas y la interfaz de la casa de apuestas.",
-    "howToWageringTitle": "Cómo cumplir los requisitos de apuesta y retirar fondos de bono",
-    "howToWageringDescription": "No se puede retirar el dinero del bono inmediatamente después de recibirlo. Primero hay que cumplir los requisitos de apuesta, que varían según la casa de apuestas.",
-    "wageringStepsTitle": "Cómo cumplir los requisitos de apuesta del bono:",
-    "wageringSteps": [
-      "Consulte los requisitos de apuesta en la página de la promoción.",
-      "Realice apuestas hasta cumplir todos los requisitos de la casa de apuestas.",
-      "Espere a que los bonos se transfieran al saldo principal y solicite la retirada de las ganancias."
-    ],
-    "wageringNote": "Asegúrese de que el saldo de la cuenta supera el importe mínimo de retirada de la casa de apuestas.",
-    "refusalReasonsTitle": "Por qué las casas de apuestas pueden denegar la concesión de bonos",
-    "refusalReasonsDescription": "Hay varios motivos por los que puede denegarse la concesión de una recompensa:",
-    "refusalReasons": [
-      "Se comprobó que el jugador ya estaba registrado en la casa de apuestas.",
-      "No se dio el consentimiento para recibir el bono durante el registro o el depósito (normalmente hay que marcar la casilla correspondiente).",
-      "El usuario intenta obtener la recompensa de nuevo desde la misma cuenta.",
-      "El cliente no cumplió las condiciones de la promoción."
-    ],
-    "refusalNote": "Para aclarar por qué no se concedió un bono, contacte con el servicio de atención al cliente de la casa de apuestas."
   },
   "ourTeam": {
     "title": "Nuestro equipo",
@@ -1072,16 +1021,9 @@
     "description": "Es posible que se haya movido o que haya introducido una dirección incorrecta.",
     "homeButton": "Volver al inicio"
   },
-  "featuredMatches": {
-    "title": "En el foco"
-  },
   "news": {
     "title": " Noticias deportivas",
     "link": "Enlace"
-  },
-  "standingsTable": {
-    "title": " Clasificación",
-    "ariaLabel": "Seleccione una liga"
   },
   "cookieConsent": {
     "title": "🍪 Utilizamos cookies",
@@ -1089,56 +1031,6 @@
     "privacyPolicyLink": "política de privacidad",
     "acceptButton": "Aceptar todas",
     "rejectButton": "Solo las necesarias"
-  },
-  "bonusesHero": {
-    "title": "Bonos de las casas de apuestas",
-    "description": "Las casas de apuestas buscan atraer al mayor número posible de jugadores, por lo que mejoran sus funciones, lanzan grandes campañas publicitarias y ofrecen bonos atractivos. En nuestro portal conocerá los tipos de bonos, cómo obtenerlos, qué son los requisitos de apuesta y cómo cumplirlos."
-  },
-  "bonusesTypes": {
-    "title": "Tipos de bonos de las casas de apuestas",
-    "description": "Las recompensas de las casas de apuestas pueden dividirse en varios tipos según cómo se obtienen y utilizan:",
-    "types": [
-      {
-        "name": "Apuesta gratis",
-        "description": "El tipo de bono más frecuente: una apuesta gratis por registrarse, instalar la aplicación o realizar un depósito. Por lo general, las apuestas gratis no tienen requisitos de apuesta; basta utilizarlas una vez en cualquier evento y recibir las ganancias netas como regalo."
-      },
-      {
-        "name": "Bono de depósito",
-        "description": "Normalmente se concede a nuevos clientes por su primer depósito y, con menor frecuencia, por depósitos posteriores. La recompensa puede variar entre el 10% y el 500% del depósito. Los requisitos de apuesta varían según la casa de apuestas y suelen consistir en realizar apuestas por un total de varias veces el importe depositado."
-      },
-      {
-        "name": "Cashback",
-        "description": "Devolución de parte del dinero a la cuenta del cliente al cumplir determinadas condiciones."
-      },
-      {
-        "name": "Seguro de apuesta",
-        "description": "Posibilidad de realizar una apuesta y recuperar el dinero o parte del importe apostado si se pierde."
-      },
-      {
-        "name": "Cuotas mejoradas",
-        "description": "Incluyen incrementos de ganancias para partidos o tipos de apuesta concretos, margen del 0%, combinada del día y otras ofertas relacionadas con cuotas mejoradas."
-      },
-      {
-        "name": "Regalo de cumpleaños",
-        "description": "Una recompensa especial por el cumpleaños del cliente."
-      }
-    ],
-    "loyaltyTitle": "Programa de fidelización",
-    "loyaltyText": "También cabe destacar los programas de fidelización: sistemas acumulativos de bonos en los que los jugadores suelen recibir puntos. Estos se pueden canjear por distintos tipos de recompensas. Para subir de nivel en el programa de fidelización, es necesario realizar tantas apuestas como sea posible."
-  },
-  "matchesList": {
-    "upcomingTitle": "Próximos partidos",
-    "pastTitle": "Partidos anteriores",
-    "defaultTitle": "Partidos",
-    "emptyState": "No se encontraron partidos",
-    "selectAriaLabel": "Seleccione una liga"
-  },
-  "bonusesList": {
-    "bonusAmountLabel": "Importe del bono",
-    "minOddsLabel": "Cuota mínima",
-    "wageringLabel": "Requisitos de apuesta",
-    "termsButton": "Condiciones del bono",
-    "warning": "18+ | Juegue con responsabilidad"
   },
   "loginForm": {
     "title": "Iniciar sesión en su cuenta",

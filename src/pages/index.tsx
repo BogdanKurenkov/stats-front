@@ -23,7 +23,6 @@ export default function Home() {
       <Seo title="Главная" />
       <MainHero />
       <UpcomingMatches />
-      {/* <FeaturedMatches /> */}
       <Forecast />
       <MatchResults />
       <ForecastHistory />

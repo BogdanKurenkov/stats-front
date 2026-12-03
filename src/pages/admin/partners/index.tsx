@@ -1,7 +1,5 @@
 import type { GetServerSideProps } from "next";
 
-import { BonusesList } from "@/widgets";
-
 import type { NextPageWithLayout } from "@/shared/types";
 import { Seo } from "@/shared";
 
@@ -9,7 +7,6 @@ const AdminDashboardPartners: NextPageWithLayout = () => {
   return (
     <>
       <Seo title="Прогнозы" noIndex={true} />
-      <BonusesList isAdmin />
     </>
   );
 };

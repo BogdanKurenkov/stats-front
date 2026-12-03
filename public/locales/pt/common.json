@@ -372,33 +372,6 @@
         }
       ]
     },
-    "process": {
-      "kicker": "ABORDAGEM À ANÁLISE",
-      "title": "Como nasce um prognóstico",
-      "subtitle": "Um processo claro, da recolha de dados à verificação do resultado.",
-      "steps": [
-        {
-          "number": "01",
-          "title": "Recolha de informação",
-          "description": "Recolhemos dados sobre equipas, jogos e competições."
-        },
-        {
-          "number": "02",
-          "title": "Controlo de qualidade",
-          "description": "Verificamos a integridade, as datas e a fiabilidade dos registos."
-        },
-        {
-          "number": "03",
-          "title": "Avaliação pelo modelo",
-          "description": "Analisamos as variáveis disponíveis e os resultados possíveis."
-        },
-        {
-          "number": "04",
-          "title": "Histórico de resultados",
-          "description": "Guardamos os prognósticos publicados e os respetivos estados."
-        }
-      ]
-    },
     "verifiability": {
       "kicker": "RESULTADOS PÚBLICOS",
       "title": "A verificabilidade faz parte do produto",
@@ -695,30 +668,6 @@
         "email": "support@stats.net"
       }
     }
-  },
-  "bonusesRules": {
-    "rulesTitle": "Regras e condições para obter um bónus",
-    "rulesDescription": "Cada casa de apostas define os seus próprios requisitos para obter e apostar os bónus. Todos os pormenores estão disponíveis na página específica do site ou da aplicação da casa de apostas.",
-    "howToUseTitle": "Como utilizar corretamente os bónus das casas de apostas",
-    "howToUseDescription": "Não existe uma estratégia definida para apostar com fundos de bónus. Apenas se pode recomendar que trate o dinheiro do bónus como dinheiro real depositado na sua conta. O objetivo da utilização dos bónus deve ser cumprir os requisitos de aposta e transferir a recompensa para o saldo principal. Contudo, se sentir que não conseguirá cumprir esses requisitos, utilize os fundos virtuais apenas para praticar apostas desportivas e conhecer as regras de realização de apostas e a interface da casa de apostas.",
-    "howToWageringTitle": "Como cumprir os requisitos de aposta e levantar fundos de bónus",
-    "howToWageringDescription": "Não é possível levantar o dinheiro do bónus imediatamente após recebê-lo. Primeiro é necessário cumprir os requisitos de aposta, que variam consoante a casa de apostas.",
-    "wageringStepsTitle": "Como cumprir os requisitos de aposta do bónus:",
-    "wageringSteps": [
-      "Consulte os requisitos de aposta na página da promoção.",
-      "Efetue apostas até cumprir todos os requisitos da casa de apostas.",
-      "Aguarde a transferência dos bónus para o saldo principal e solicite o levantamento dos ganhos."
-    ],
-    "wageringNote": "Certifique-se de que o saldo da conta ultrapassa o montante mínimo de levantamento da casa de apostas.",
-    "refusalReasonsTitle": "Por que motivos as casas de apostas podem recusar atribuir bónus",
-    "refusalReasonsDescription": "Existem vários motivos para a recusa da atribuição da recompensa:",
-    "refusalReasons": [
-      "Foi constatado que o jogador já estava registado na casa de apostas.",
-      "Não foi dado consentimento para receber o bónus no momento do registo ou do depósito (normalmente é necessário assinalar a caixa correspondente).",
-      "O utilizador tenta obter a recompensa novamente através da mesma conta.",
-      "O cliente não cumpriu as condições da promoção."
-    ],
-    "refusalNote": "Para esclarecer o motivo da recusa de atribuição de um bónus, contacte o apoio ao cliente da casa de apostas."
   },
   "ourTeam": {
     "title": "A nossa equipa",
@@ -1072,16 +1021,9 @@
     "description": "A página poderá ter sido movida ou o endereço introduzido poderá estar incorreto.",
     "homeButton": "Voltar à página inicial"
   },
-  "featuredMatches": {
-    "title": "Em destaque"
-  },
   "news": {
     "title": " Notícias desportivas",
     "link": "Ligação"
-  },
-  "standingsTable": {
-    "title": " Classificação",
-    "ariaLabel": "Selecione uma liga"
   },
   "cookieConsent": {
     "title": "🍪 Utilizamos cookies",
@@ -1089,56 +1031,6 @@
     "privacyPolicyLink": "política de privacidade",
     "acceptButton": "Aceitar todos",
     "rejectButton": "Apenas os necessários"
-  },
-  "bonusesHero": {
-    "title": "Bónus das casas de apostas",
-    "description": "As casas de apostas procuram atrair o maior número possível de jogadores, pelo que melhoram as funcionalidades, lançam campanhas publicitárias de grande dimensão e oferecem bónus atrativos. No nosso portal ficará a conhecer os tipos de bónus, como obtê-los, o que são os requisitos de aposta e como cumpri-los."
-  },
-  "bonusesTypes": {
-    "title": "Tipos de bónus das casas de apostas",
-    "description": "As recompensas das casas de apostas podem ser divididas em vários tipos consoante a forma como são obtidas e utilizadas:",
-    "types": [
-      {
-        "name": "Aposta grátis",
-        "description": "O tipo de bónus mais comum: uma aposta grátis por registar-se, instalar a aplicação ou efetuar um depósito. Regra geral, as apostas grátis não exigem requisitos de aposta; basta utilizá-las uma vez num evento e receber o lucro líquido como oferta."
-      },
-      {
-        "name": "Bónus de depósito",
-        "description": "Normalmente atribuído a novos clientes no primeiro depósito e, menos frequentemente, nos depósitos seguintes. A recompensa pode variar entre 10% e 500% do montante depositado. Os requisitos de aposta variam consoante a casa de apostas e muitas vezes implicam efetuar apostas cujo total corresponde a várias vezes o valor do depósito."
-      },
-      {
-        "name": "Cashback",
-        "description": "Devolução de parte do dinheiro à conta do cliente mediante o cumprimento de determinadas condições."
-      },
-      {
-        "name": "Seguro de aposta",
-        "description": "Possibilidade de efetuar uma aposta e receber o dinheiro ou parte do montante apostado de volta em caso de perda."
-      },
-      {
-        "name": "Odds melhoradas",
-        "description": "Incluem aumentos dos ganhos em jogos ou tipos de aposta específicos, margem de 0%, múltipla do dia e outras ofertas associadas a odds melhoradas."
-      },
-      {
-        "name": "Presente de aniversário",
-        "description": "Uma recompensa especial no aniversário do cliente."
-      }
-    ],
-    "loyaltyTitle": "Programa de fidelização",
-    "loyaltyText": "Importa também destacar os programas de fidelização: sistemas cumulativos de bónus em que os jogadores recebem normalmente pontos. Estes podem ser utilizados para adquirir vários tipos de recompensas. Para subir de nível no programa de fidelização, é necessário efetuar o maior número possível de apostas."
-  },
-  "matchesList": {
-    "upcomingTitle": "Próximos jogos",
-    "pastTitle": "Jogos anteriores",
-    "defaultTitle": "Jogos",
-    "emptyState": "Nenhum jogo encontrado",
-    "selectAriaLabel": "Selecione uma liga"
-  },
-  "bonusesList": {
-    "bonusAmountLabel": "Montante do bónus",
-    "minOddsLabel": "Odds mínimas",
-    "wageringLabel": "Requisitos de aposta",
-    "termsButton": "Condições do bónus",
-    "warning": "18+ | Jogue de forma responsável"
   },
   "loginForm": {
     "title": "Iniciar sessão na sua conta",

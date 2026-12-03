@@ -372,33 +372,6 @@
         }
       ]
     },
-    "process": {
-      "kicker": "APPROCHE ANALYTIQUE",
-      "title": "Comment naît un pronostic",
-      "subtitle": "Un processus clair, de la collecte des données à la vérification du résultat.",
-      "steps": [
-        {
-          "number": "01",
-          "title": "Collecte d’informations",
-          "description": "Nous collectons des données sur les équipes, les matchs et les compétitions."
-        },
-        {
-          "number": "02",
-          "title": "Contrôle qualité",
-          "description": "Nous vérifions l’exhaustivité, les dates et la fiabilité des données."
-        },
-        {
-          "number": "03",
-          "title": "Évaluation par le modèle",
-          "description": "Nous analysons les variables disponibles et les issues possibles."
-        },
-        {
-          "number": "04",
-          "title": "Historique des résultats",
-          "description": "Nous conservons les pronostics publiés et leurs statuts."
-        }
-      ]
-    },
     "verifiability": {
       "kicker": "RÉSULTATS PUBLICS",
       "title": "La vérifiabilité fait partie du produit",
@@ -692,30 +665,6 @@
         "email": "support@stats.net"
       }
     }
-  },
-  "bonusesRules": {
-    "rulesTitle": "Règles et conditions d’obtention d’un bonus",
-    "rulesDescription": "Chaque bookmaker fixe ses propres conditions d’obtention et de mise des bonus. Tous les détails sont disponibles sur la page dédiée du site ou de l’application du bookmaker.",
-    "howToUseTitle": "Comment bien utiliser les bonus des bookmakers",
-    "howToUseDescription": "Il n’existe pas de stratégie précise pour parier avec des fonds de bonus. On peut seulement recommander de traiter l’argent du bonus comme de l’argent réel déposé sur son compte. L’objectif doit être de remplir les conditions de mise et de transférer la récompense vers le solde principal. Toutefois, si vous pensez ne pas pouvoir remplir ces conditions, utilisez simplement l’argent virtuel pour vous exercer aux paris sportifs et vous familiariser avec les règles de placement des paris et l’interface du bookmaker.",
-    "howToWageringTitle": "Comment remplir les conditions de mise et retirer les fonds de bonus",
-    "howToWageringDescription": "Il n’est pas possible de retirer l’argent du bonus immédiatement après l’avoir reçu. Il faut d’abord remplir les conditions de mise, propres à chaque bookmaker.",
-    "wageringStepsTitle": "Comment remplir les conditions de mise du bonus :",
-    "wageringSteps": [
-      "Consultez les conditions de mise sur la page de la promotion.",
-      "Placez des paris jusqu’à ce que toutes les exigences du bookmaker soient satisfaites.",
-      "Attendez le transfert des bonus vers le solde principal, puis demandez le retrait des gains."
-    ],
-    "wageringNote": "Assurez-vous que le solde de votre compte dépasse le seuil minimal de retrait du bookmaker.",
-    "refusalReasonsTitle": "Pourquoi les bookmakers peuvent refuser d’attribuer des bonus",
-    "refusalReasonsDescription": "Plusieurs raisons peuvent justifier le refus d’attribuer une récompense :",
-    "refusalReasons": [
-      "Il a été établi que le joueur était déjà inscrit chez le bookmaker.",
-      "Le consentement à recevoir le bonus n’a pas été donné lors de l’inscription ou du dépôt (il faut généralement cocher la case correspondante).",
-      "L’utilisateur tente d’obtenir une nouvelle fois la récompense depuis le même compte.",
-      "Le client n’a pas rempli les conditions de la promotion."
-    ],
-    "refusalNote": "Pour connaître la raison du refus d’attribution d’un bonus, contactez le service client du bookmaker."
   },
   "ourTeam": {
     "title": "Notre équipe",
@@ -1069,16 +1018,9 @@
     "description": "Elle a peut-être été déplacée ou l’adresse saisie est incorrecte.",
     "homeButton": "Retour à l’accueil"
   },
-  "featuredMatches": {
-    "title": "À la une"
-  },
   "news": {
     "title": " Actualités sportives",
     "link": "Lien"
-  },
-  "standingsTable": {
-    "title": " Classement",
-    "ariaLabel": "Sélectionnez une ligue"
   },
   "cookieConsent": {
     "title": "🍪 Nous utilisons des cookies",
@@ -1086,56 +1028,6 @@
     "privacyPolicyLink": "politique de confidentialité",
     "acceptButton": "Tout accepter",
     "rejectButton": "Uniquement les nécessaires"
-  },
-  "bonusesHero": {
-    "title": "Bonus des bookmakers",
-    "description": "Les bookmakers cherchent à attirer le plus de joueurs possible. Ils améliorent donc leurs fonctionnalités, lancent de grandes campagnes publicitaires et proposent des bonus attractifs. Sur notre portail, découvrez les types de bonus, comment les obtenir, ce que sont les conditions de mise et comment les remplir."
-  },
-  "bonusesTypes": {
-    "title": "Types de bonus des bookmakers",
-    "description": "Les récompenses des bookmakers peuvent être classées en plusieurs types selon leur mode d’obtention et d’utilisation :",
-    "types": [
-      {
-        "name": "Pari gratuit",
-        "description": "Le type de bonus le plus courant : un pari gratuit pour une inscription, l’installation de l’application ou un dépôt. En règle générale, les paris gratuits n’ont pas de conditions de mise ; il suffit de les utiliser une fois sur un événement et de conserver le bénéfice net en cadeau."
-      },
-      {
-        "name": "Bonus de dépôt",
-        "description": "Généralement accordé aux nouveaux clients lors de leur premier dépôt, plus rarement lors des dépôts suivants. La récompense peut représenter de 10% à 500% du montant déposé. Les conditions de mise varient selon les bookmakers et consistent souvent à miser au total plusieurs fois le montant du dépôt."
-      },
-      {
-        "name": "Cashback",
-        "description": "Remboursement d’une partie de l’argent sur le compte du client lorsque certaines conditions sont remplies."
-      },
-      {
-        "name": "Assurance de pari",
-        "description": "Possibilité de placer un pari et de récupérer l’argent ou une partie de la mise en cas de perte."
-      },
-      {
-        "name": "Cotes boostées",
-        "description": "Il s’agit notamment de gains majorés sur certains matchs ou types de paris, d’une marge de 0%, du combiné du jour et d’autres offres de cotes boostées."
-      },
-      {
-        "name": "Cadeau d’anniversaire",
-        "description": "Une récompense spéciale pour l’anniversaire du client."
-      }
-    ],
-    "loyaltyTitle": "Programme de fidélité",
-    "loyaltyText": "Il convient aussi de mentionner les programmes de fidélité : des systèmes de bonus cumulatifs dans lesquels les joueurs reçoivent généralement des points. Ils peuvent les échanger contre différentes récompenses. Pour progresser dans le programme, il faut placer le plus de paris possible."
-  },
-  "matchesList": {
-    "upcomingTitle": "Matchs à venir",
-    "pastTitle": "Matchs passés",
-    "defaultTitle": "Matchs",
-    "emptyState": "Aucun match trouvé",
-    "selectAriaLabel": "Sélectionnez une ligue"
-  },
-  "bonusesList": {
-    "bonusAmountLabel": "Montant du bonus",
-    "minOddsLabel": "Cote min.",
-    "wageringLabel": "Conditions de mise",
-    "termsButton": "Conditions du bonus",
-    "warning": "18+ | Jouez de manière responsable"
   },
   "loginForm": {
     "title": "Connexion à votre compte",

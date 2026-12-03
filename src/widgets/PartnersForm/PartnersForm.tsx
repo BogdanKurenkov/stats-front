@@ -10,8 +10,6 @@ import type { PartnerFormValues } from "./PartnersForm.types";
 
 import { partnerFormSchema } from "./PartnersForm.schema";
 
-import { BONUSES_DATA } from "../bonuses/BonusesList/BonusesList.constants";
-
 import {
   DEFAULT_VALUES,
   FIELD_LABELS,
@@ -31,6 +29,45 @@ import {
   SaveButton,
   Title,
 } from "./PartnersForm.styles";
+
+const BONUSES_DATA = [
+  {
+    id: "1xbet",
+    logo: "/icons/bookmakers/one-x.svg",
+    title: "Бонус 120% до",
+    amount: "400 $",
+    subtitle: "на первый депозит",
+    bonusAmount: "400 $",
+    minOdds: "1.40",
+    wagering: "5",
+    buttonText: "Получить бонус",
+    terms: `Зарегистрируйся на 1xBet и пополни счет от 2 USD. Получи до 400 USD бонуса, который нужно отыграть в экспрессах с коэффициентом не ниже 1.40 в течение 30 дней.`,
+  },
+  {
+    id: "1xbet",
+    logo: "/icons/bookmakers/one-x.svg",
+    title: "Бонус 120% до",
+    amount: "400 $",
+    subtitle: "на первый депозит",
+    bonusAmount: "400 $",
+    minOdds: "1.40",
+    wagering: "5",
+    buttonText: "Получить бонус",
+    terms: `Зарегистрируйся на 1xBet и пополни счет от 2 USD. Получи до 400 USD бонуса, который нужно отыграть в экспрессах с коэффициентом не ниже 1.40 в течение 30 дней.`,
+  },
+  {
+    id: "1xbet",
+    logo: "/icons/bookmakers/one-x.svg",
+    title: "Бонус 120% до",
+    amount: "400 $",
+    subtitle: "на первый депозит",
+    bonusAmount: "400 $",
+    minOdds: "1.40",
+    wagering: "5",
+    buttonText: "Получить бонус",
+    terms: `Зарегистрируйся на 1xBet и пополни счет от 2 USD. Получи до 400 USD бонуса, который нужно отыграть в экспрессах с коэффициентом не ниже 1.40 в течение 30 дней.`,
+  },
+];
 
 export const PartnersForm: FC = () => {
   const router = useRouter();
