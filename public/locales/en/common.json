@@ -1,4 +1,43 @@
 {
+  "stats": {
+    "features": {
+      "analytics": {
+        "title": "360° Analytics",
+        "desc": "Form, lineups, statistics"
+      },
+      "predictions": {
+        "title": "Reasoned predictions",
+        "desc": "Factors and history"
+      },
+      "types": {
+        "title": "Free and premium",
+        "desc": "Two formats of analysis"
+      },
+      "transparency": {
+        "title": "Transparent statistics",
+        "desc": "Results, profit, and ROI"
+      }
+    },
+    "totalBets": { "label": "Total bets", "value": "29" },
+    "wins": { "label": "Wins", "value": "9" },
+    "losses": { "label": "Losses", "value": "6" },
+    "profit": { "label": "Profit", "value": "+7.73 units" },
+    "roi": { "label": "ROI", "value": "+32.9%" }
+  },
+  "premium": {
+    "title": "Premium predictions",
+    "subtitle": "Closed materials. Without a subscription, match data and odds are not provided in this prototype.",
+    "detailsLink": "Details about subscription →",
+    "cardTitle": "Premium prediction",
+    "cardDescription": "Match, pick, odds, and analysis are available by subscription",
+    "subscribeBtn": "Subscribe",
+    "banner": {
+      "titleBefore": "Full access to",
+      "titleAccent": "premium predictions",
+      "description": "Additional analysis, individual analytics, and access to closed materials after subscribing.",
+      "aboutBtn": "About subscription"
+    }
+  },
   "pageInProgress": {
     "title": "Page under development",
     "subtitle": "We're working on it. The page will be available soon.",
@@ -151,6 +190,92 @@
     "note": "Demo fixtures and odds taken from the design reference; dates, odds and video availability are not confirmed. Live broadcasting is not connected."
   },
   "partners": {
+    "comparison": {
+      "titleBefore": "Platforms",
+      "titleAccent": "for comparison",
+      "subtitle": "Each platform has its own set of conditions. Links are a catalog, not a partnership endorsement.",
+      "compareBtn": "Compare by criteria",
+      "clearBtn": "Clear comparison",
+      "hideBtn": "Hide details",
+      "cardBtn": "Platform details →",
+      "cards": [
+        {
+          "label": "PLATFORM 01",
+          "logo": "1XBET",
+          "desc": "Study the rules and formats of the sports platform.",
+          "features": [
+            "Lines and sports — check",
+            "Prematch and LIVE — check",
+            "Regional availability — check"
+          ]
+        },
+        {
+          "label": "PLATFORM 02",
+          "logo": "bet365",
+          "desc": "Compare market categories and access conditions.",
+          "features": [
+            "Sports markets — check",
+            "Rules and restrictions — check",
+            "Payments and limits — check"
+          ]
+        },
+        {
+          "label": "PLATFORM 03",
+          "logo": "BetnAsia",
+          "desc": "Check applicable requirements before registration.",
+          "features": [
+            "Betting formats — check",
+            "Regional rules — check",
+            "Account terms — study"
+          ]
+        }
+      ],
+      "detail": {
+        "label": "PLATFORM INFORMATION",
+        "title": "conditions and availability",
+        "desc": "Before choosing, study the operator's availability in your country, usage rules, applicable restrictions, and licensing. Information in this version is for demonstration purposes.",
+        "info": {
+          "region": {
+            "label": "Availability in the region",
+            "value": "Requires check"
+          },
+          "offers": { "label": "Current offers", "value": "Not confirmed" },
+          "link": { "label": "Affiliate link", "value": "Not connected" }
+        },
+        "actionBtn": "Transition will appear after confirmation",
+        "warning": "18+ · Verify legality and operator terms"
+      },
+      "table": {
+        "title": "What to pay attention to",
+        "subtitle": "There is no universal operator — a list of aspects to check for each.",
+        "criteria": "Criteria",
+        "rows": {
+          "legalStatus": "Legal status in your region",
+          "prematchLive": "Prematch and LIVE",
+          "registrationLimits": "Registration and limits",
+          "depositMethods": "Deposit and withdrawal methods"
+        },
+        "status": { "check": "Check" }
+      }
+    },
+    "infoWidget": {
+      "criteria": {
+        "title": "Clear criteria",
+        "desc": "What to look for when choosing"
+      },
+      "conditions": {
+        "title": "Terms and restrictions",
+        "desc": "Region, age, rules"
+      },
+      "markets": {
+        "title": "Markets and formats",
+        "desc": "Evaluation of platform capabilities"
+      },
+      "disclosure": {
+        "title": "Disclosure on links",
+        "desc": "Affiliate transitions are marked"
+      }
+    },
     "approach": {
       "titleStart": "First",
       "titleHighlight": "information.",

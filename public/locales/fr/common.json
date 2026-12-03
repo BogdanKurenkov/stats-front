@@ -1,4 +1,43 @@
 {
+  "stats": {
+    "features": {
+      "analytics": {
+        "title": "Analyse 360°",
+        "desc": "Forme, effectifs, statistiques"
+      },
+      "predictions": {
+        "title": "Pronostics argumentés",
+        "desc": "Facteurs et historique"
+      },
+      "types": {
+        "title": "Gratuit et premium",
+        "desc": "Deux formats d'analyse"
+      },
+      "transparency": {
+        "title": "Statistiques transparentes",
+        "desc": "Résultats, profit et ROI"
+      }
+    },
+    "totalBets": { "label": "Total des paris", "value": "29" },
+    "wins": { "label": "Gagnés", "value": "9" },
+    "losses": { "label": "Perdus", "value": "6" },
+    "profit": { "label": "Profit", "value": "+7,73 u." },
+    "roi": { "label": "ROI", "value": "+32,9 %" }
+  },
+  "premium": {
+    "title": "Pronostics premium",
+    "subtitle": "Documents fermés. Sans abonnement, les données des matchs et les cotes ne sont pas fournies dans ce prototype.",
+    "detailsLink": "Détails de l'abonnement →",
+    "cardTitle": "Pronostic premium",
+    "cardDescription": "Match, choix, cote et analyse disponibles sur abonnement",
+    "subscribeBtn": "S'abonner",
+    "banner": {
+      "titleBefore": "Accès complet aux",
+      "titleAccent": "pronostics premium",
+      "description": "Analyses supplémentaires, statistiques individuelles et accès aux documents fermés après abonnement.",
+      "aboutBtn": "À propos de l'abonnement"
+    }
+  },
   "pageInProgress": {
     "title": "Page en développement",
     "subtitle": "Nous y travaillons. La page sera bientôt disponible.",
@@ -151,6 +190,92 @@
     "note": "Rencontres et cotes de démonstration issues de la référence de design ; les dates, cotes et la disponibilité vidéo ne sont pas confirmées. La diffusion réelle n'est pas connectée."
   },
   "partners": {
+    "comparison": {
+      "titleBefore": "Plateformes",
+      "titleAccent": "à comparer",
+      "subtitle": "Chaque plateforme a son propre ensemble de conditions. Les liens sont un catalogue, et non une recommandation de partenariat.",
+      "compareBtn": "Comparer par critères",
+      "clearBtn": "Effacer la comparaison",
+      "hideBtn": "Masquer les détails",
+      "cardBtn": "Détails de la plateforme →",
+      "cards": [
+        {
+          "label": "PLATEFORME 01",
+          "logo": "1XBET",
+          "desc": "Étudiez les règles et les formats de la plateforme sportive.",
+          "features": [
+            "Lignes et sports — vérifier",
+            "Prematch et LIVE — vérifier",
+            "Disponibilité régionale — vérifier"
+          ]
+        },
+        {
+          "label": "PLATEFORME 02",
+          "logo": "bet365",
+          "desc": "Comparez les catégories de marchés et les conditions d'accès.",
+          "features": [
+            "Marchés sportifs — vérifier",
+            "Règles et restrictions — vérifier",
+            "Paiements et limites — vérifier"
+          ]
+        },
+        {
+          "label": "PLATEFORME 03",
+          "logo": "BetnAsia",
+          "desc": "Vérifiez les exigences applicables avant l'inscription.",
+          "features": [
+            "Formats de paris — vérifier",
+            "Règles régionales — vérifier",
+            "Conditions du compte — étudier"
+          ]
+        }
+      ],
+      "detail": {
+        "label": "INFORMATIONS SUR LA PLATEFORME",
+        "title": "conditions et disponibilité",
+        "desc": "Avant de choisir, étudiez la disponibilité de l'opérateur dans votre pays, les règles d'utilisation, les restrictions applicables et les licences. Les informations de cette version sont de nature démonstrative.",
+        "info": {
+          "region": {
+            "label": "Disponibilité dans la région",
+            "value": "Nécessite une vérification"
+          },
+          "offers": { "label": "Offres actuelles", "value": "Non confirmées" },
+          "link": { "label": "Lien d'affiliation", "value": "Non connecté" }
+        },
+        "actionBtn": "La transition apparaîtra après confirmation",
+        "warning": "18+ · Vérifiez la légalité et les conditions de l'opérateur"
+      },
+      "table": {
+        "title": "À quoi faire attention",
+        "subtitle": "Il n'y a pas d'opérateur universel — une liste d'aspects à vérifier pour chacun.",
+        "criteria": "Critères",
+        "rows": {
+          "legalStatus": "Statut légal dans votre région",
+          "prematchLive": "Prematch et LIVE",
+          "registrationLimits": "Inscription et limites",
+          "depositMethods": "Méthodes de dépôt et de retrait"
+        },
+        "status": { "check": "Vérifier" }
+      }
+    },
+    "infoWidget": {
+      "criteria": {
+        "title": "Critères clairs",
+        "desc": "Ce qu'il faut rechercher lors du choix"
+      },
+      "conditions": {
+        "title": "Conditions et restrictions",
+        "desc": "Région, âge, règles"
+      },
+      "markets": {
+        "title": "Marchés et formats",
+        "desc": "Évaluation des capacités de la plateforme"
+      },
+      "disclosure": {
+        "title": "Divulgation sur les liens",
+        "desc": "Les transitions d'affiliation sont marquées"
+      }
+    },
     "approach": {
       "titleStart": "D’abord",
       "titleHighlight": "l’information.",

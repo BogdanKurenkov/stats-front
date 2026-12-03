@@ -1,0 +1,1 @@
+export { PartnerInfoWidget } from "./PartnerInfoWidget";

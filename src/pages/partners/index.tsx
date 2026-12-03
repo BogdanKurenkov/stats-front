@@ -1,4 +1,9 @@
-import { FAQ, PartnersApproach } from "@/widgets";
+import {
+  ComparisonWidget,
+  FAQ,
+  PartnerInfoWidget,
+  PartnersApproach,
+} from "@/widgets";
 
 import { Seo, type NextPageWithLayout, loadMessages } from "@/shared";
 
@@ -6,6 +11,8 @@ const PartnersPage: NextPageWithLayout = () => {
   return (
     <>
       <Seo title="Прогнозы" />
+      <PartnerInfoWidget />
+      <ComparisonWidget />
       <PartnersApproach />
       <FAQ variant="partners" />
     </>
