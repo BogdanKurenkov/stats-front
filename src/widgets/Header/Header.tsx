@@ -4,6 +4,7 @@ import { Menu, X } from "lucide-react";
 
 import { LanguageSwitcher } from "@/features/languageSwitcher";
 
+import { useDictionary } from "@/shared/lib/localization";
 import { ROUTES } from "@/shared/config";
 import {
   HeaderContainer,
@@ -19,7 +20,7 @@ import {
   MobileNavLink,
   Overlay,
   Logo,
-} from "@/shared";
+} from "@/shared/ui";
 
 import { MENU_ITEMS } from "./Header.constants";
 
@@ -28,12 +29,14 @@ const isAuthenticated = false;
 const userInitials = "JD";
 
 export const Header: FC = () => {
-  const router = useRouter();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
+  const router = useRouter();
+
+  const { header } = useDictionary();
+
   const handleAuth = () => {
-    if (isAuthenticated) {
-    } else {
+    if (!isAuthenticated) {
       router.push(ROUTES.LOGIN);
     }
   };
@@ -42,13 +45,8 @@ export const Header: FC = () => {
     router.push("/profile");
   };
 
-  const closeMobileMenu = () => {
-    setIsMobileMenuOpen(false);
-  };
-
-  const openMobileMenu = () => {
-    setIsMobileMenuOpen(true);
-  };
+  const closeMobileMenu = () => setIsMobileMenuOpen(false);
+  const openMobileMenu = () => setIsMobileMenuOpen(true);
 
   return (
     <>
@@ -62,7 +60,7 @@ export const Header: FC = () => {
                 href={item.href}
                 $active={router.pathname === item.href}
               >
-                {item.label}
+                {header.menuItems[item.key]}
               </NavLink>
             ))}
           </NavMenu>
@@ -71,13 +69,13 @@ export const Header: FC = () => {
             {isAuthenticated ? (
               <Avatar
                 onClick={handleAvatarClick}
-                aria-label="Профиль пользователя"
+                aria-label={header.profileAriaLabel}
               >
                 {userInitials}
               </Avatar>
             ) : (
               <AuthButton variant="primary" size="medium" onClick={handleAuth}>
-                Войти
+                {header.authButton}
               </AuthButton>
             )}
 
@@ -85,7 +83,7 @@ export const Header: FC = () => {
 
             <MobileMenuButton
               onClick={openMobileMenu}
-              aria-label="Открыть меню"
+              aria-label={header.mobileMenuAriaLabel}
             >
               <Menu size={24} />
             </MobileMenuButton>
@@ -96,7 +94,10 @@ export const Header: FC = () => {
       <Overlay isOpen={isMobileMenuOpen} onClose={closeMobileMenu} />
 
       <MobileMenu $isOpen={isMobileMenuOpen}>
-        <MobileCloseButton onClick={closeMobileMenu} aria-label="Закрыть меню">
+        <MobileCloseButton
+          onClick={closeMobileMenu}
+          aria-label={header.closeMenuAriaLabel}
+        >
           <X size={24} />
         </MobileCloseButton>
 
@@ -107,7 +108,7 @@ export const Header: FC = () => {
             $active={router.pathname === item.href}
             onClick={closeMobileMenu}
           >
-            {item.label}
+            {header.menuItems[item.key]}
           </MobileNavLink>
         ))}
 
@@ -120,7 +121,7 @@ export const Header: FC = () => {
               closeMobileMenu();
             }}
           >
-            Войти
+            {header.authButton}
           </AuthButton>
         )}
       </MobileMenu>

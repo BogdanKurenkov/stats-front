@@ -1,10 +1,19 @@
 import { useState, useMemo, type FC } from "react";
-import { useRouter } from "next/navigation";
+import { useRouter } from "next/router";
 import { ArrowUpDown, ListFilter, ArrowUp } from "lucide-react";
 
 import { useDictionary } from "@/shared/lib";
 import { Button } from "@/shared/ui";
 import { ROUTES } from "@/shared/config";
+
+import { MOCK_DATA } from "./ForecastHistory.constants";
+
+import type {
+  HistoryItem,
+  ResultKey,
+  SortDirection,
+  SortKey,
+} from "./ForecastHistory.types";
 
 import {
   SectionWrapper,
@@ -42,108 +51,12 @@ import {
   TableRow,
 } from "./ForecastHistory.styled";
 
-type ResultType = "win" | "lose" | "return" | "all";
-
-interface HistoryItem {
-  id: string;
-  date: string;
-  teamHome: { name: string; logo: string };
-  teamAway: { name: string; logo: string };
-  prediction: string;
-  coef: number;
-  result: "win" | "lose" | "return";
-  income: number;
-}
-
-const MOCK_DATA: HistoryItem[] = [
-  {
-    id: "1",
-    date: "12 янв. 2024",
-    teamHome: {
-      name: "Манчестер Сити",
-      logo: "https://upload.wikimedia.org/wikipedia/en/e/eb/Manchester_City_FC_badge.svg",
-    },
-    teamAway: {
-      name: "Арсенал",
-      logo: "https://upload.wikimedia.org/wikipedia/en/5/53/Arsenal_FC.svg",
-    },
-    prediction: "Победа Манчестер Сити",
-    coef: 1.72,
-    result: "win",
-    income: 72,
-  },
-  {
-    id: "2",
-    date: "10 янв. 2024",
-    teamHome: {
-      name: "Реал Мадрид",
-      logo: "https://upload.wikimedia.org/wikipedia/en/5/56/Real_Madrid_CF.svg",
-    },
-    teamAway: {
-      name: "Барселона",
-      logo: "https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg",
-    },
-    prediction: "Тотал больше 2.5",
-    coef: 1.85,
-    result: "win",
-    income: 85,
-  },
-  {
-    id: "3",
-    date: "8 янв. 2024",
-    teamHome: {
-      name: "Интер",
-      logo: "https://upload.wikimedia.org/wikipedia/commons/0/05/FC_Internazionale_Milano_2021.svg",
-    },
-    teamAway: {
-      name: "Милан",
-      logo: "https://upload.wikimedia.org/wikipedia/commons/d/d0/Logo_of_AC_Milan.svg",
-    },
-    prediction: "Обе забьют — Да",
-    coef: 1.79,
-    result: "lose",
-    income: -100,
-  },
-  {
-    id: "4",
-    date: "6 янв. 2024",
-    teamHome: {
-      name: "Бавария",
-      logo: "https://upload.wikimedia.org/wikipedia/commons/1/1b/FC_Bayern_M%C3%BCnchen_logo_%282017%29.svg",
-    },
-    teamAway: {
-      name: "Боруссия Д",
-      logo: "https://upload.wikimedia.org/wikipedia/commons/6/67/Borussia_Dortmund_logo.svg",
-    },
-    prediction: "Тотал больше 3.5",
-    coef: 1.92,
-    result: "lose",
-    income: -100,
-  },
-  {
-    id: "5",
-    date: "4 янв. 2024",
-    teamHome: {
-      name: "Ливерпуль",
-      logo: "https://upload.wikimedia.org/wikipedia/en/0/0c/Liverpool_FC.svg",
-    },
-    teamAway: {
-      name: "Челси",
-      logo: "https://upload.wikimedia.org/wikipedia/en/c/cc/Chelsea_FC.svg",
-    },
-    prediction: "Победа Ливерпуля",
-    coef: 1.68,
-    result: "win",
-    income: 68,
-  },
-];
-
-type SortKey = "date" | "coef" | "result" | "income";
-type SortDirection = "asc" | "desc";
+type ResultFilter = ResultKey | "all";
 
 export const ForecastHistory: FC = () => {
   const router = useRouter();
   const dict = useDictionary().forecasts;
+  const locale = router.locale ?? "pt";
 
   const [sortConfig, setSortConfig] = useState<{
     key: SortKey;
@@ -154,7 +67,19 @@ export const ForecastHistory: FC = () => {
   });
 
   const [isFilterOpen, setIsFilterOpen] = useState(false);
-  const [activeFilter, setActiveFilter] = useState<ResultType>("all");
+  const [activeFilter, setActiveFilter] = useState<ResultFilter>("all");
+
+  const dateFormatter = useMemo(
+    () =>
+      new Intl.DateTimeFormat(locale, {
+        day: "numeric",
+        month: "short",
+        year: "numeric",
+      }),
+    [locale],
+  );
+
+  const formatDate = (iso: string) => dateFormatter.format(new Date(iso));
 
   const handleSort = (key: SortKey) => {
     let direction: SortDirection = "asc";
@@ -171,8 +96,8 @@ export const ForecastHistory: FC = () => {
     }
     return [...result].sort((a, b) => {
       if (sortConfig.key === "date") {
-        const dateA = new Date(a.date.replace(".", "")).getTime();
-        const dateB = new Date(b.date.replace(".", "")).getTime();
+        const dateA = new Date(a.date).getTime();
+        const dateB = new Date(b.date).getTime();
         return sortConfig.direction === "asc" ? dateA - dateB : dateB - dateA;
       }
       if (sortConfig.key === "coef") {
@@ -194,32 +119,30 @@ export const ForecastHistory: FC = () => {
     });
   }, [sortConfig, activeFilter]);
 
+  const resultLabel = (key: ResultKey) => dict.results[key];
+  const teamName = (item: HistoryItem, side: "home" | "away") =>
+    dict.teams[side === "home" ? item.teamHome.nameKey : item.teamAway.nameKey];
+
   return (
     <SectionWrapper>
       <Header>
         <TitleWrapper>
-          <MainTitle>{dict.historyTitle || "История прогнозов"}</MainTitle>
-          <Subtitle>
-            {dict.historySubtitle ||
-              "Примеры рассчитанных прогнозов. Актуальные статусы, юниты и ROI — в «Прогнозах»."}
-          </Subtitle>
+          <MainTitle>{dict.history.title}</MainTitle>
+          <Subtitle>{dict.history.subtitle}</Subtitle>
         </TitleWrapper>
-        <ViewAllButton onClick={() => router.push("/forecasts")}>
-          {dict.viewAll || "Все прогнозы"}
+        <ViewAllButton onClick={() => router.push(ROUTES.FORECASTS)}>
+          {dict.viewAll}
         </ViewAllButton>
       </Header>
 
       <FilterRow>
-        <FilterText>
-          {dict.historyFilterText ||
-            "Пример исторических ставок за январь 2024 · Для полного ROI откройте «Прогнозы»"}
-        </FilterText>
+        <FilterText>{dict.history.filterText}</FilterText>
         <FilterButton
           onClick={() => setIsFilterOpen((prev) => !prev)}
           $isActive={isFilterOpen}
         >
           <ListFilter size={16} />
-          {dict.historyFilterBtn || "Фильтр результатов"}
+          {dict.history.filterBtn}
         </FilterButton>
       </FilterRow>
 
@@ -229,25 +152,25 @@ export const ForecastHistory: FC = () => {
             $active={activeFilter === "all"}
             onClick={() => setActiveFilter("all")}
           >
-            Все
+            {dict.history.filters.all}
           </FilterOption>
           <FilterOption
             $active={activeFilter === "win"}
             onClick={() => setActiveFilter("win")}
           >
-            Выигрыш
+            {dict.results.win}
           </FilterOption>
           <FilterOption
             $active={activeFilter === "lose"}
             onClick={() => setActiveFilter("lose")}
           >
-            Проигрыш
+            {dict.results.lose}
           </FilterOption>
           <FilterOption
             $active={activeFilter === "return"}
             onClick={() => setActiveFilter("return")}
           >
-            Возврат
+            {dict.results.return}
           </FilterOption>
           <FilterOption
             $isReset
@@ -256,7 +179,7 @@ export const ForecastHistory: FC = () => {
               setIsFilterOpen(false);
             }}
           >
-            Сбросить
+            {dict.history.filters.reset}
           </FilterOption>
         </FilterPanel>
       )}
@@ -269,43 +192,41 @@ export const ForecastHistory: FC = () => {
                 onClick={() => handleSort("date")}
                 $active={sortConfig.key === "date"}
               >
-                Дата <ArrowUpDown size={14} />
+                {dict.history.table.date} <ArrowUpDown size={14} />
               </ThSortable>
-              <Th>Матч</Th>
-              <Th>Прогноз</Th>
+              <Th>{dict.history.table.match}</Th>
+              <Th>{dict.history.table.prediction}</Th>
               <ThSortable
                 onClick={() => handleSort("coef")}
                 $active={sortConfig.key === "coef"}
               >
-                Коэф. <ArrowUpDown size={14} />
+                {dict.history.table.coef} <ArrowUpDown size={14} />
               </ThSortable>
               <ThSortable
                 onClick={() => handleSort("result")}
                 $active={sortConfig.key === "result"}
               >
-                Результат <ArrowUpDown size={14} />
+                {dict.history.table.result} <ArrowUpDown size={14} />
               </ThSortable>
               <ThSortable
                 onClick={() => handleSort("income")}
                 $active={sortConfig.key === "income"}
               >
-                Доход <ArrowUpDown size={14} />
+                {dict.history.table.income} <ArrowUpDown size={14} />
               </ThSortable>
             </tr>
           </thead>
           <TableBody>
             {filteredAndSortedData.map((item) => (
               <TableRow key={item.id}>
-                <DateCell className="desktop-only">{item.date}</DateCell>
+                <DateCell className="desktop-only">
+                  {formatDate(item.date)}
+                </DateCell>
 
                 <HistoryMobileHeader>
-                  <span className="mobile-date">{item.date}</span>
+                  <span className="mobile-date">{formatDate(item.date)}</span>
                   <ResultBadge $variant={item.result}>
-                    {item.result === "win"
-                      ? "Выигрыш"
-                      : item.result === "lose"
-                        ? "Проигрыш"
-                        : "Возврат"}
+                    {resultLabel(item.result)}
                   </ResultBadge>
                 </HistoryMobileHeader>
 
@@ -313,20 +234,22 @@ export const ForecastHistory: FC = () => {
                   <div className="teams">
                     <TeamLogo
                       src={item.teamHome.logo}
-                      alt={item.teamHome.name}
+                      alt={teamName(item, "home")}
                     />
                     <span className="names">
-                      {item.teamHome.name} — {item.teamAway.name}
+                      {teamName(item, "home")} — {teamName(item, "away")}
                     </span>
                     <TeamLogo
                       src={item.teamAway.logo}
-                      alt={item.teamAway.name}
+                      alt={teamName(item, "away")}
                     />
                   </div>
                   <span className="mobile-coef">{item.coef.toFixed(2)}</span>
                 </MatchCell>
 
-                <PredictionCell>{item.prediction}</PredictionCell>
+                <PredictionCell>
+                  {dict.predictions[item.predictionKey]}
+                </PredictionCell>
 
                 <CoefCell className="desktop-only">
                   {item.coef.toFixed(2)}
@@ -334,11 +257,7 @@ export const ForecastHistory: FC = () => {
 
                 <Td className="desktop-only">
                   <ResultBadge $variant={item.result}>
-                    {item.result === "win"
-                      ? "Выигрыш"
-                      : item.result === "lose"
-                        ? "Проигрыш"
-                        : "Возврат"}
+                    {resultLabel(item.result)}
                   </ResultBadge>
                 </Td>
 
@@ -351,7 +270,9 @@ export const ForecastHistory: FC = () => {
                 </IncomeCell>
 
                 <HistoryMobileFooter>
-                  <span className="label">Доходность при ставке 1 юнит</span>
+                  <span className="label">
+                    {dict.history.mobileIncomeLabel}
+                  </span>
                   <span className={`value ${item.result}`}>
                     {item.income > 0 ? `+${item.income}%` : `${item.income}%`}
                   </span>
@@ -367,20 +288,15 @@ export const ForecastHistory: FC = () => {
           <ArrowUp size={20} />
         </BannerIcon>
         <BannerContent>
-          <BannerTitle>
-            {dict.historyBannerTitle || "Полная история ставок и ROI"}
-          </BannerTitle>
-          <BannerText>
-            {dict.historyBannerText ||
-              "Смотрите рассчитанные результаты, прибыль в юнитах и график доходности по выбранному периоду."}
-          </BannerText>
+          <BannerTitle>{dict.history.banner.title}</BannerTitle>
+          <BannerText>{dict.history.banner.text}</BannerText>
         </BannerContent>
         <BannerAction>
           <Button
             variant="primary"
             onClick={() => router.push(ROUTES.FORECASTS)}
           >
-            {dict.historyBannerBtn || "К статистике прогнозов"}
+            {dict.history.banner.btn}
           </Button>
         </BannerAction>
       </BottomBanner>

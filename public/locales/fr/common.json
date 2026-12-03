@@ -1,0 +1,1308 @@
+{
+  "matchResults": {
+    "leagues": {
+      "epl": "Premier League",
+      "laliga": "Liga",
+      "seriea": "Serie A",
+      "bundesliga": "Bundesliga",
+      "ligue1": "Ligue 1",
+      "brazil": "Brésil",
+      "argentina": "Argentine",
+      "libertadores": "Libertadores"
+    },
+    "countries": {
+      "england": "Angleterre",
+      "spain": "Espagne",
+      "italy": "Italie",
+      "germany": "Allemagne",
+      "france": "France",
+      "brazil": "Brésil",
+      "argentina": "Argentine",
+      "southAmerica": "Amérique du Sud"
+    },
+    "teams": {
+      "liverpool": "Liverpool",
+      "chelsea": "Chelsea",
+      "atletico": "Atlético",
+      "sevilla": "Séville",
+      "juventus": "Juventus",
+      "bologna": "Bologne",
+      "leipzig": "Leipzig",
+      "dortmund": "Borussia Dortmund",
+      "psg": "PSG",
+      "lyon": "Lyon"
+    },
+    "results": {
+      "title": "Résultats des matchs",
+      "subtitle": "Aperçu court des matchs terminés. Tous les résultats, classements et xG sont dans « Statistiques ».",
+      "filterText": "Exemple historique · janvier 2024 · pas les résultats actuels",
+      "filterBtn": "Filtrer par ligue",
+      "matchCenter": "Aller au match center",
+      "mobileResultLabel": "Résultat au temps réglementaire",
+      "detailsBtn": "Détails →",
+      "table": {
+        "date": "Date",
+        "tournament": "Tournoi",
+        "match": "Match",
+        "score": "Score"
+      }
+    },
+    "leagueFilter": {
+      "all": "Toutes les ligues",
+      "placeholder": "Choisir une ligue",
+      "reset": "Réinitialiser"
+    }
+  },
+  "upcomingMatches": {
+    "filters": {
+      "all": "Toutes les ligues",
+      "epl": "Premier League",
+      "laliga": "Liga",
+      "seriea": "Serie A",
+      "bundesliga": "Bundesliga",
+      "ligue1": "Ligue 1",
+      "brazil": "Brésil",
+      "argentina": "Argentine",
+      "libertadores": "Libertadores"
+    },
+    "leagues": {
+      "epl": "Premier League",
+      "laliga": "Liga",
+      "seriea": "Serie A",
+      "bundesliga": "Bundesliga",
+      "ligue1": "Ligue 1",
+      "brazil": "Brésil",
+      "argentina": "Argentine",
+      "libertadores": "Libertadores"
+    },
+    "countries": {
+      "england": "Angleterre",
+      "spain": "Espagne",
+      "italy": "Italie",
+      "germany": "Allemagne",
+      "france": "France",
+      "brazil": "Brésil",
+      "argentina": "Argentine",
+      "southAmerica": "Amérique du Sud"
+    },
+    "teams": {
+      "manCity": "Manchester City",
+      "arsenal": "Arsenal",
+      "chelsea": "Chelsea",
+      "everton": "Everton",
+      "tottenham": "Tottenham",
+      "astonVilla": "Aston Villa",
+      "liverpool": "Liverpool",
+      "brighton": "Brighton",
+      "realMadrid": "Real Madrid",
+      "barcelona": "Barcelone",
+      "atletico": "Atlético",
+      "sevilla": "Séville",
+      "villarreal": "Villarreal",
+      "valencia": "Valence",
+      "inter": "Inter",
+      "milan": "Milan",
+      "juventus": "Juventus",
+      "napoli": "Naples",
+      "roma": "Rome",
+      "lazio": "Lazio",
+      "bayern": "Bayern",
+      "dortmund": "Borussia Dortmund",
+      "leipzig": "Leipzig",
+      "leverkusen": "Leverkusen",
+      "stuttgart": "Stuttgart",
+      "frankfurt": "Eintracht",
+      "psg": "PSG",
+      "marseille": "Marseille",
+      "lyon": "Lyon",
+      "monaco": "Monaco",
+      "flamengo": "Flamengo",
+      "palmeiras": "Palmeiras",
+      "corinthians": "Corinthians",
+      "saoPaulo": "São Paulo",
+      "bocaJuniors": "Boca Juniors",
+      "riverPlate": "River Plate",
+      "fluminense": "Fluminense",
+      "penarol": "Peñarol"
+    },
+    "mainCard": {
+      "title": "Matchs à venir",
+      "subtitle": "Prochaines rencontres et accès à la section des diffusions",
+      "action": "Match center ↗"
+    },
+    "table": {
+      "date": "Date",
+      "match": "Match",
+      "leagueCountry": "Ligue / Pays",
+      "broadcast": "Diffusion"
+    },
+    "watch": "Regarder la diffusion",
+    "pagination": "Affichage de {shown} sur {total} · démo",
+    "sideCard": {
+      "title": "Ligues populaires",
+      "subtitle": "Choisissez un championnat pour voir les matchs"
+    },
+    "matchesCount": "{count} matchs",
+    "note": "Rencontres et cotes de démonstration issues de la référence de design ; les dates, cotes et la disponibilité vidéo ne sont pas confirmées. La diffusion réelle n'est pas connectée."
+  },
+  "partners": {
+    "approach": {
+      "titleStart": "D’abord",
+      "titleHighlight": "l’information.",
+      "titleEnd": "Ensuite, la décision.",
+      "subtitle": "Nous ne promettons pas de paris sûrs et ne recommandons pas une plateforme uniquement pour un bonus. Comparez vous-même les règles et choisissez uniquement les services qui vous sont accessibles.",
+      "list": [
+        "Vérifiez le statut juridique de la plateforme dans votre pays",
+        "Lisez les conditions d’inscription et des éventuelles offres",
+        "Fixez des limites personnelles et tenez compte du risque de pertes",
+        "Distinguez les pronostics analytiques de la publicité"
+      ]
+    },
+    "steps": {
+      "kicker": "TROIS ÉTAPES SIMPLES",
+      "titleStart": "Comment",
+      "titleHighlight": "s’y retrouver ?",
+      "items": [
+        {
+          "title": "Explorez les options",
+          "description": "Comparez les plateformes disponibles, leurs interfaces, leurs marchés et leurs restrictions."
+        },
+        {
+          "title": "Vérifiez les règles",
+          "description": "Vérifiez le statut de l’opérateur dans votre pays, ses exigences et ses conditions."
+        },
+        {
+          "title": "Prenez votre décision",
+          "description": "Inscrivez-vous uniquement en connaissance de cause et avec des limites qui vous conviennent."
+        }
+      ]
+    }
+  },
+  "forecasts": {
+    "title": "Pronostics d'experts",
+    "subtitle": "Analyses et pronostics de nos experts",
+    "viewAll": "Tout voir",
+    "expertAnalysis": "Analyse de l'expert",
+    "readMore": "Lire la suite",
+    "leagues": {
+      "epl": "Premier League",
+      "laliga": "Liga",
+      "seriea": "Serie A",
+      "bundesliga": "Bundesliga",
+      "ligue1": "Ligue 1",
+      "brazil": "Brésil",
+      "argentina": "Argentine",
+      "libertadores": "Libertadores"
+    },
+    "teams": {
+      "manCity": "Manchester City",
+      "arsenal": "Arsenal",
+      "chelsea": "Chelsea",
+      "everton": "Everton",
+      "tottenham": "Tottenham",
+      "astonVilla": "Aston Villa",
+      "liverpool": "Liverpool",
+      "brighton": "Brighton",
+      "realMadrid": "Real Madrid",
+      "barcelona": "Barcelone",
+      "atletico": "Atlético",
+      "sevilla": "Séville",
+      "villarreal": "Villarreal",
+      "valencia": "Valence",
+      "inter": "Inter",
+      "milan": "Milan",
+      "juventus": "Juventus",
+      "napoli": "Naples",
+      "roma": "Rome",
+      "lazio": "Lazio",
+      "bayern": "Bayern",
+      "dortmund": "Borussia Dortmund",
+      "leipzig": "Leipzig",
+      "leverkusen": "Leverkusen",
+      "stuttgart": "Stuttgart",
+      "frankfurt": "Eintracht",
+      "psg": "PSG",
+      "marseille": "Marseille",
+      "lyon": "Lyon",
+      "monaco": "Monaco",
+      "flamengo": "Flamengo",
+      "palmeiras": "Palmeiras",
+      "corinthians": "Corinthians",
+      "saoPaulo": "São Paulo",
+      "bocaJuniors": "Boca Juniors",
+      "riverPlate": "River Plate",
+      "fluminense": "Fluminense",
+      "penarol": "Peñarol"
+    },
+    "predictions": {
+      "homeWin": "Victoire à domicile",
+      "awayWin": "Victoire à l'extérieur",
+      "draw": "Match nul",
+      "bothScore": "Les deux équipes marquent",
+      "over25": "Plus de 2,5 buts",
+      "over35": "Plus de 3,5 buts",
+      "under25": "Moins de 2,5 buts"
+    },
+    "results": {
+      "win": "Gagné",
+      "lose": "Perdu",
+      "return": "Remboursé"
+    },
+    "descriptions": {
+      "manCityArsenalDesc": "City domine à domicile, mais Arsenal est en grande forme. On s'attend à un match équilibré avec des buts.",
+      "realBarcaDesc": "Le Clásico est toujours imprévisible. Les deux équipes ont des attaques fortes et des défenses instables.",
+      "interMilanDesc": "Derby della Madonnina. Équipes défensives, historique de matchs nuls et de rencontres fermées."
+    },
+    "logic": {
+      "form": "Forme récente : 4 victoires sur les 5 derniers matchs pour l'équipe à domicile.",
+      "h2h": "Historique des confrontations : équilibré sur les 5 derniers duels.",
+      "injuries": "Absences importantes en défense côté visiteur.",
+      "motivation": "Forte motivation : le derby vaut une place au classement.",
+      "defense": "Les deux défenses figurent parmi les plus solides du championnat."
+    },
+    "history": {
+      "title": "Historique des pronostics",
+      "subtitle": "Exemples de pronostics réglés. Statuts actuels, unités et ROI dans « Pronostics ».",
+      "filterText": "Exemple de paris historiques de janvier 2024 · Pour le ROI complet, ouvrez « Pronostics »",
+      "filterBtn": "Filtrer les résultats",
+      "filters": {
+        "all": "Tous",
+        "reset": "Réinitialiser"
+      },
+      "table": {
+        "date": "Date",
+        "match": "Match",
+        "prediction": "Pronostic",
+        "coef": "Cote",
+        "result": "Résultat",
+        "income": "Gain"
+      },
+      "mobileIncomeLabel": "Retour sur une mise de 1 unité",
+      "banner": {
+        "title": "Historique complet et ROI",
+        "text": "Consultez les résultats réglés, le profit en unités et le graphique de rendement sur la période sélectionnée.",
+        "btn": "Voir les statistiques des pronostics"
+      }
+    },
+    "modal": {
+      "title": "Détails du pronostic",
+      "marketLabel": "Marché",
+      "coefficientLabel": "Cote",
+      "logicTitle": "Logique du pronostic",
+      "logicItems": [],
+      "disclaimer": "Les pronostics sont des opinions d'experts et ne garantissent pas les résultats. Pariez de manière responsable.",
+      "addToFavorites": "Ajouter aux favoris"
+    }
+  },
+  "about": {
+    "howForecastIsBorn": {
+      "kicker": "APPROCHE ANALYTIQUE",
+      "title": "Comment naît un pronostic",
+      "subtitle": "Un processus clair, de la collecte des données à la vérification du résultat.",
+      "items": [
+        {
+          "title": "Collecte d’informations",
+          "description": "Nous collectons des données sur les équipes, les matchs et les compétitions.",
+          "details": "Nous collectons les statistiques disponibles des matchs et les données sur les équipes et les compétitions. Nous conservons la date, l’heure et la source des mises à jour."
+        },
+        {
+          "title": "Contrôle qualité",
+          "description": "Nous vérifions l’exhaustivité, les dates et la fiabilité des données.",
+          "details": "Nous vérifions l’actualité, l’exhaustivité et la comparabilité des données. Les informations manquantes ne sont pas considérées comme confirmées."
+        },
+        {
+          "title": "Évaluation par le modèle",
+          "description": "Nous analysons les variables disponibles et les issues possibles.",
+          "details": "Nous analysons les variables disponibles et calculons des estimations pour les événements. Le résultat est interprété comme une probabilité, et non comme une issue garantie."
+        },
+        {
+          "title": "Historique des résultats",
+          "description": "Nous conservons les pronostics publiés et leurs statuts.",
+          "details": "Après publication, nous enregistrons le marché choisi et les conditions. Les paris gagnants, perdants et en attente de règlement restent dans l’historique."
+        }
+      ]
+    },
+    "hero": {
+      "kicker": "PREDICTIQ / À PROPOS DE LA PLATEFORME",
+      "title": "À propos",
+      "description": "<strong>PREDICTIQ</strong> est une plateforme d’analyse sportive qui associe données, technologies et modèles mathématiques pour vous aider à mieux comprendre le sport.",
+      "primaryAction": {
+        "label": "Nos principes",
+        "href": "#principles"
+      },
+      "secondaryAction": {
+        "label": "Notre méthode",
+        "href": "#process"
+      }
+    },
+    "mission": {
+      "title": "Notre mission",
+      "description": "Rendre l’analyse sportive claire et accessible grâce à des outils d’étude des matchs, à des statistiques vérifiables et à des pronostics argumentés, sans promettre de résultats garantis."
+    },
+    "whatWeDo": {
+      "kicker": "FONCTIONNALITÉS DE LA PLATEFORME",
+      "title": "Ce que nous faisons",
+      "subtitle": "Des statistiques de match aux explications des pronostics : tout au même endroit.",
+      "moreLabel": "En savoir plus",
+      "items": [
+        {
+          "title": "Nous analysons les données",
+          "description": "Nous structurons les résultats des matchs, les indicateurs de performance et les informations sur les équipes.",
+          "details": "Nous vérifions l’exhaustivité et l’actualité des informations reçues. Nous ne remplaçons jamais les indicateurs manquants par des valeurs inventées. Nous comparons équipes et championnats à partir d’échantillons comparables."
+        },
+        {
+          "title": "Nous élaborons des pronostics",
+          "description": "Nous utilisons des méthodes mathématiques pour évaluer les issues probables et les scénarios possibles.",
+          "details": "Nous distinguons les probabilités du modèle, les cotes du marché et les résultats réels. Un pronostic reste une estimation probabiliste, et non une promesse de gain."
+        },
+        {
+          "title": "Nous suivons les matchs",
+          "description": "Nous présentons le déroulement du match, les données en direct disponibles et les événements clés.",
+          "details": "Les statistiques sont actualisées au fil de la réception des données du fournisseur. La diffusion vidéo dépend d’une source autorisée ; les diffusions du prototype sont uniquement démonstratives."
+        },
+        {
+          "title": "Nous apportons une vue d’ensemble",
+          "description": "Nous réunissons les résultats, les classements, la forme des équipes et les statistiques xG.",
+          "details": "Nous indiquons la disponibilité de chaque indicateur et le lien entre le pronostic publié et le résultat du match. Si les xG ne sont pas disponibles, nous le précisons clairement."
+        }
+      ]
+    },
+    "process": {
+      "kicker": "APPROCHE ANALYTIQUE",
+      "title": "Comment naît un pronostic",
+      "subtitle": "Un processus clair, de la collecte des données à la vérification du résultat.",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Collecte d’informations",
+          "description": "Nous collectons des données sur les équipes, les matchs et les compétitions."
+        },
+        {
+          "number": "02",
+          "title": "Contrôle qualité",
+          "description": "Nous vérifions l’exhaustivité, les dates et la fiabilité des données."
+        },
+        {
+          "number": "03",
+          "title": "Évaluation par le modèle",
+          "description": "Nous analysons les variables disponibles et les issues possibles."
+        },
+        {
+          "number": "04",
+          "title": "Historique des résultats",
+          "description": "Nous conservons les pronostics publiés et leurs statuts."
+        }
+      ]
+    },
+    "verifiability": {
+      "kicker": "RÉSULTATS PUBLICS",
+      "title": "La vérifiabilité fait partie du produit",
+      "description": "Nous publions les paris avec leurs conditions et leurs statuts : gagné, perdu ou en attente de règlement. L’historique des résultats permet d’évaluer la méthode sur la durée, et non sur un seul match réussi. Tout modèle peut se tromper. PREDICTIQ ne garantit aucun bénéfice et ne remplace pas votre propre évaluation des risques.",
+      "button": {
+        "label": "Historique des pronostics",
+        "href": "/history"
+      }
+    },
+    "cta": {
+      "kicker": "PREDICTIQ / LES DONNÉES AVANT LES SUPPOSITIONS",
+      "title": "Comprenez mieux le jeu",
+      "description": "Comparez les matchs, consultez les statistiques disponibles et examinez les arguments du modèle de pronostic.",
+      "primaryAction": {
+        "label": "Voir les pronostics",
+        "href": "/forecasts"
+      },
+      "secondaryAction": {
+        "label": "Explorer les statistiques",
+        "href": "/stats"
+      }
+    },
+    "principles": {
+      "kicker": "NOTRE APPROCHE",
+      "title": "Nos principes",
+      "subtitle": "La confiance compte plus que les grandes promesses.",
+      "items": [
+        {
+          "title": "Fiabilité",
+          "description": "Nous signalons les limites et vérifions les sources."
+        },
+        {
+          "title": "Transparence",
+          "description": "Nous présentons nos arguments et l’historique de tous les résultats."
+        },
+        {
+          "title": "Actualité des données",
+          "description": "Nous surveillons les dates et heures de mise à jour des données."
+        },
+        {
+          "title": "Simplicité d’utilisation",
+          "description": "Nous vous aidons à passer rapidement des chiffres à leur interprétation."
+        }
+      ]
+    }
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "q1": {
+      "question": "Comment les pronostics sont-ils élaborés ?",
+      "answer": "Nous collectons les statistiques disponibles, vérifions leur qualité, estimons les probabilités à l’aide d’un modèle et expliquons le résultat. Aucun modèle ne peut garantir l’issue d’un match."
+    },
+    "q2": {
+      "question": "Quel est votre taux de réussite ?",
+      "answer": "Le taux de réussite dépend du modèle, de la compétition, du marché et de la période choisis. Le chiffre de 68% sur cette page provient d’une référence de démonstration, et non d’un historique de pronostics vérifié."
+    },
+    "q3": {
+      "question": "Que se passe-t-il lorsqu’un pari est perdu ?",
+      "answer": "Une perte est enregistrée dans les archives avec le résultat et le rendement. Nous ne supprimons pas les pronostics perdants des statistiques. Les règles effectives de règlement et de remboursement seront précisées avant le lancement."
+    },
+    "q4": {
+      "question": "Comment faire confiance aux pronostics ?",
+      "answer": "Évaluez la transparence de la méthode, les dates de publication, les règles de règlement et l’historique complet des gains et des pertes. Un pronostic est une estimation probabiliste, et non une promesse de bénéfice."
+    }
+  },
+  "partnersFaq": {
+    "title": "Questions fréquentes",
+    "q1": {
+      "question": "S’agit-il de publicité d’affiliation ?",
+      "answer": "Lorsque des liens d’affiliation actifs seront ajoutés à la page, ils seront signalés. PREDICTIQ pourra recevoir une rémunération pour les clics ou les inscriptions. Le catalogue actuel est une démonstration sans liens actifs."
+    },
+    "q2": {
+      "question": "Quels bonus peut-on obtenir ?",
+      "answer": "Les conditions des promotions dépendent de l’opérateur, du pays et de la période. Nous ne publions pas encore de montants ni de bonus : ils ne seront ajoutés qu’après vérification des règles, exigences et restrictions en vigueur."
+    },
+    "q3": {
+      "question": "Comment choisir un bookmaker ?",
+      "answer": "Commencez par vérifier si l’opérateur est autorisé dans votre pays. Consultez ensuite les règles, les sports disponibles, les méthodes de dépôt, les conditions de retrait et les outils de jeu responsable. Ne considérez pas un pronostic comme une garantie de gain."
+    },
+    "q4": {
+      "question": "Un lien d’affiliation garantit-il un gain ?",
+      "answer": "Non. Les paris comportent un risque de pertes financières et un lien d’affiliation n’a aucun effet sur le résultat du match ni sur la probabilité d’une issue."
+    }
+  },
+  "cookiePolicy": {
+    "title": "Politique relative aux cookies",
+    "lastUpdate": "Dernière mise à jour :",
+    "whatIsCookies": {
+      "title": "Que sont les cookies ?",
+      "text": "Les cookies sont de petits fichiers texte qu’un site enregistre sur votre appareil pour assurer son bon fonctionnement."
+    },
+    "whatCookiesWeUse": {
+      "title": "Quels cookies utilisons-nous ?",
+      "text": "Le site Stats.net utilise des cookies exclusivement pour l’authentification des utilisateurs.",
+      "table": {
+        "cookie": "Cookie",
+        "purpose": "Finalité",
+        "accessToken": "access_token (httpOnly)",
+        "accessTokenPurpose": "Authentification de l’utilisateur pendant la session",
+        "refreshToken": "refresh_token (httpOnly)",
+        "refreshTokenPurpose": "Renouvellement automatique du jeton d’accès",
+        "note": "Ces cookies sont <strong>techniquement nécessaires</strong>. Sans eux, vous ne pourrez pas vous connecter à votre compte ni utiliser les fonctionnalités nécessitant une authentification."
+      }
+    },
+    "thirdParty": {
+      "title": "Cookies tiers",
+      "text": "Nous n’utilisons pas de cookies tiers, notamment :",
+      "items": [
+        "Google Analytics",
+        "Yandex Metrica",
+        "Pixels publicitaires",
+        "Systèmes de suivi"
+      ]
+    },
+    "howToManage": {
+      "title": "Comment gérer les cookies",
+      "text1": "Vous pouvez désactiver les cookies dans les paramètres de votre navigateur. Veuillez toutefois noter que <strong>la désactivation des cookies vous empêchera de vous connecter à votre compte</strong>.",
+      "text2": "Instructions pour les navigateurs les plus courants :",
+      "links": {
+        "chrome": "Google Chrome",
+        "firefox": "Firefox",
+        "safari": "Safari",
+        "edge": "Microsoft Edge"
+      }
+    },
+    "consent": {
+      "title": "Consentement",
+      "text": "En utilisant notre site, vous acceptez l’utilisation des cookies techniquement nécessaires. Ces cookies ne nécessitent pas de consentement distinct, car ils assurent les fonctionnalités de base du site."
+    },
+    "contacts": {
+      "title": "Contact",
+      "text": "Pour toute question relative aux cookies, vous pouvez nous contacter :",
+      "email": "E-mail: <strong>privacy@stats.net</strong>"
+    }
+  },
+  "privacyPolicy": {
+    "title": "Politique de confidentialité",
+    "lastUpdate": "Dernière mise à jour :",
+    "sections": {
+      "intro": {
+        "title": "1. Introduction",
+        "text": "Stats.net (« nous », « notre » ou « le site ») s’efforce de protéger votre vie privée. La présente Politique de confidentialité décrit comment nous collectons, utilisons et protégeons vos données personnelles conformément à la loi fédérale n° 152-FZ « Sur les données personnelles »."
+      },
+      "whatWeCollect": {
+        "title": "2. Quelles données collectons-nous ?",
+        "subsections": {
+          "userProvided": {
+            "title": "2.1 Données que vous fournissez",
+            "items": [
+              "Adresse e-mail — nécessaire pour créer un compte et accéder aux services",
+              "Nom — utilisé pour la personnalisation (facultatif)",
+              "Mot de passe — conservé sous forme chiffrée"
+            ]
+          },
+          "automatic": {
+            "title": "2.2 Données collectées automatiquement",
+            "items": [
+              "Cookies d’authentification (httpOnly) — utilisés exclusivement pour la gestion des sessions",
+              "Adresse IP — collectée temporairement à des fins de sécurité"
+            ]
+          }
+        }
+      },
+      "howWeUse": {
+        "title": "3. Comment utilisons-nous vos données ?",
+        "items": [
+          "Création et gestion des comptes",
+          "Garantie de la sécurité et de l’authentification",
+          "Respect des obligations envers les utilisateurs"
+        ],
+        "note": "Nous n’utilisons PAS vos données à des fins de marketing, de publicité ou de transmission à des tiers."
+      },
+      "thirdParty": {
+        "title": "4. Transmission de données à des tiers",
+        "text": "Nous ne transmettons pas vos données personnelles à des tiers. Les données d’authentification sont traitées exclusivement sur nos serveurs."
+      },
+      "yourRights": {
+        "title": "5. Vos droits",
+        "text": "Vous avez le droit de :",
+        "items": [
+          "Confirmation du traitement des données",
+          "Accès à vos données",
+          "Rectification des données inexactes",
+          "Effacement des données",
+          "Retrait du consentement au traitement"
+        ],
+        "contactText": "Pour exercer vos droits, adressez une demande à :",
+        "email": "privacy@stats.net"
+      },
+      "retention": {
+        "title": "6. Durée de conservation des données",
+        "text": "Vos données sont conservées tant que votre compte est actif. Après une demande de suppression, les données seront détruites dans un délai de 30 jours, sauf disposition légale contraire."
+      },
+      "security": {
+        "title": "7. Sécurité",
+        "text": "Nous prenons des mesures techniques et organisationnelles pour protéger vos données :",
+        "items": [
+          "Chiffrement des mots de passe",
+          "Cookies httpOnly — protégés contre l’accès via JavaScript",
+          "Connexion HTTPS",
+          "Accès restreint aux données"
+        ]
+      },
+      "children": {
+        "title": "8. Enfants",
+        "text": "Notre site n’est pas destiné aux personnes de moins de 18 ans. Nous ne collectons pas sciemment de données de mineurs. Si vous êtes parent ou tuteur et pensez que votre enfant nous a fourni des données personnelles, veuillez nous contacter."
+      },
+      "contacts": {
+        "title": "9. Coordonnées",
+        "text": "Pour toute question relative à la confidentialité, vous pouvez nous contacter :",
+        "items": ["E-mail: privacy@stats.net", "Assistance : support@stats.net"]
+      }
+    }
+  },
+  "termsOfUse": {
+    "title": "Conditions d’utilisation",
+    "lastUpdate": "Dernière mise à jour :",
+    "sections": {
+      "general": {
+        "title": "1. Dispositions générales",
+        "clauses": [
+          "1.1. Les présentes Conditions d’utilisation (ci-après le « Contrat ») régissent les relations entre Stats.net (ci-après l’« Administration ») et l’utilisateur (ci-après l’« Utilisateur ») lors de l’utilisation de stats.net (ci-après le « Site »).",
+          "1.2. En utilisant le Site, l’Utilisateur confirme avoir pris connaissance des conditions du Contrat et les accepter intégralement.",
+          "1.3. L’Administration se réserve le droit de modifier les conditions du Contrat à tout moment. Les modifications prennent effet dès leur publication."
+        ]
+      },
+      "registration": {
+        "title": "2. Inscription et compte",
+        "clauses": [
+          "2.1. Pour utiliser le Site, l’Utilisateur peut s’inscrire en fournissant son adresse e-mail et son mot de passe.",
+          "2.2. L’Utilisateur est responsable de la sécurité de ses identifiants et de toutes les actions effectuées depuis son compte.",
+          "2.3. L’Administration peut bloquer ou supprimer le compte de l’Utilisateur en cas de violation des conditions du présent Contrat."
+        ]
+      },
+      "userRightsAndDuties": {
+        "title": "3. Droits et obligations de l’Utilisateur",
+        "rights": {
+          "title": "L’Utilisateur a le droit de :",
+          "items": [
+            "Utiliser le Site conformément à sa destination",
+            "Consulter les contenus gratuits du Site",
+            "Contacter l’assistance pour les questions relatives au fonctionnement du Site",
+            "Supprimer son compte à tout moment"
+          ]
+        },
+        "duties": {
+          "title": "L’Utilisateur s’engage à :",
+          "items": [
+            "Fournir des informations exactes lors de l’inscription",
+            "Ne pas perturber le fonctionnement du Site ni utiliser de logiciels malveillants",
+            "Ne pas utiliser le Site à des fins illicites",
+            "Ne pas publier de contenus enfreignant la législation de la Fédération de Russie ou du Brésil",
+            "Ne pas tenter d’accéder sans autorisation aux données d’autres utilisateurs"
+          ]
+        }
+      },
+      "intellectualProperty": {
+        "title": "4. Propriété intellectuelle",
+        "clauses": [
+          "4.1. Tous les contenus publiés sur le Site, notamment les textes, les éléments graphiques, les logos et le design, constituent la propriété intellectuelle de l’Administration.",
+          "4.2. L’Utilisateur ne peut copier, diffuser, modifier ni utiliser les contenus du Site à des fins commerciales sans l’autorisation écrite de l’Administration."
+        ]
+      },
+      "liability": {
+        "title": "5. Responsabilité",
+        "intro": "5.1. L’Administration n’est pas responsable :",
+        "items": [
+          "Le contenu des publications de tiers sur le Site",
+          "Les pertes résultant de l’utilisation ou de l’impossibilité d’utiliser le Site",
+          "Les dysfonctionnements du Site causés par des tiers ou par des circonstances de force majeure",
+          "L’exactitude des pronostics et analyses présentés sur le Site"
+        ],
+        "note": "5.2. L’Administration ne garantit pas que le Site fonctionne sans interruption ni erreur."
+      },
+      "confidentiality": {
+        "title": "6. Confidentialité",
+        "clauses": [
+          "6.1. Le traitement des données personnelles est régi par la",
+          "6.2. L’Administration prend des mesures raisonnables pour protéger les données de l’Utilisateur, mais ne peut garantir une sécurité absolue lors de la transmission d’informations sur Internet."
+        ],
+        "privacyPolicyLink": " Politique de confidentialité"
+      },
+      "final": {
+        "title": "7. Dispositions finales",
+        "clauses": [
+          "7.1. Le présent Contrat est régi par la législation de la Fédération de Russie.",
+          "7.2. Tous les litiges sont réglés par la négociation. À défaut d’accord, ils sont réglés par voie judiciaire au lieu d’établissement de l’Administration.",
+          "7.3. Si une disposition du Contrat est déclarée invalide, les autres dispositions restent en vigueur.",
+          "7.4. Pour contacter l’Administration, utilisez :"
+        ],
+        "email": "support@stats.net"
+      }
+    }
+  },
+  "bonusesRules": {
+    "rulesTitle": "Règles et conditions d’obtention d’un bonus",
+    "rulesDescription": "Chaque bookmaker fixe ses propres conditions d’obtention et de mise des bonus. Tous les détails sont disponibles sur la page dédiée du site ou de l’application du bookmaker.",
+    "howToUseTitle": "Comment bien utiliser les bonus des bookmakers",
+    "howToUseDescription": "Il n’existe pas de stratégie précise pour parier avec des fonds de bonus. On peut seulement recommander de traiter l’argent du bonus comme de l’argent réel déposé sur son compte. L’objectif doit être de remplir les conditions de mise et de transférer la récompense vers le solde principal. Toutefois, si vous pensez ne pas pouvoir remplir ces conditions, utilisez simplement l’argent virtuel pour vous exercer aux paris sportifs et vous familiariser avec les règles de placement des paris et l’interface du bookmaker.",
+    "howToWageringTitle": "Comment remplir les conditions de mise et retirer les fonds de bonus",
+    "howToWageringDescription": "Il n’est pas possible de retirer l’argent du bonus immédiatement après l’avoir reçu. Il faut d’abord remplir les conditions de mise, propres à chaque bookmaker.",
+    "wageringStepsTitle": "Comment remplir les conditions de mise du bonus :",
+    "wageringSteps": [
+      "Consultez les conditions de mise sur la page de la promotion.",
+      "Placez des paris jusqu’à ce que toutes les exigences du bookmaker soient satisfaites.",
+      "Attendez le transfert des bonus vers le solde principal, puis demandez le retrait des gains."
+    ],
+    "wageringNote": "Assurez-vous que le solde de votre compte dépasse le seuil minimal de retrait du bookmaker.",
+    "refusalReasonsTitle": "Pourquoi les bookmakers peuvent refuser d’attribuer des bonus",
+    "refusalReasonsDescription": "Plusieurs raisons peuvent justifier le refus d’attribuer une récompense :",
+    "refusalReasons": [
+      "Il a été établi que le joueur était déjà inscrit chez le bookmaker.",
+      "Le consentement à recevoir le bonus n’a pas été donné lors de l’inscription ou du dépôt (il faut généralement cocher la case correspondante).",
+      "L’utilisateur tente d’obtenir une nouvelle fois la récompense depuis le même compte.",
+      "Le client n’a pas rempli les conditions de la promotion."
+    ],
+    "refusalNote": "Pour connaître la raison du refus d’attribution d’un bonus, contactez le service client du bookmaker."
+  },
+  "ourTeam": {
+    "title": "Notre équipe",
+    "description": "Des analystes et experts professionnels.",
+    "aboutLink": "À propos de notre équipe",
+    "detailsLabel": "L’ÉQUIPE PREDICTIQ",
+    "closeLabel": "Fermer",
+    "moreLabel": "En savoir plus",
+    "items": [
+      {
+        "title": "Des analystes expérimentés",
+        "description": "Plus de 5 ans d’expérience dans l’analyse de mégadonnées sportives.",
+        "details": "Notre équipe réunit des spécialistes des statistiques sportives et de l’analyse quantitative. Les pronostics sont évalués à partir des faits disponibles, et non de simples impressions subjectives du jeu."
+      },
+      {
+        "title": "Statistiques vérifiées",
+        "description": "Nous utilisons des sources de données fiables.",
+        "details": "Nous travaillons uniquement avec des sources vérifiées : rapports officiels de match, bases de données statistiques et données des médias sportifs. Tous les chiffres sont recoupés avant d’être utilisés dans les modèles."
+      },
+      {
+        "title": "Approche individualisée",
+        "description": "Chaque pronostic est précédé d’une analyse approfondie du match.",
+        "details": "Il n’existe pas de pronostic universel. Pour chaque match, nous prenons en compte la forme des équipes, les compositions, la motivation, l’historique des confrontations directes et d’autres facteurs influençant l’issue."
+      },
+      {
+        "title": "Assistance d’experts",
+        "description": "Toujours en contact avec nos abonnés.",
+        "details": "Notre équipe est ouverte au dialogue : nous répondons aux questions des abonnés, expliquons la logique des pronostics et examinons les situations litigieuses. Vous pouvez toujours compter sur un retour de notre part."
+      }
+    ]
+  },
+  "howToChooseBookmaker": {
+    "title": "Comment choisir un bookmaker pour les paris sportifs en ligne",
+    "criteria": [
+      {
+        "title": "Licence",
+        "description": "Le marché russe des paris compte plus de 20 sociétés légales actives depuis au moins plusieurs années. Ainsi, entre un nouveau bookmaker et un opérateur éprouvé, il convient de privilégier le second. Il convient également de ne jouer que chez des bookmakers légaux réglementés par le Service fédéral des impôts de Russie. Vous serez ainsi protégé contre la fraude et pourrez récupérer votre argent en cas de force majeure affectant le bookmaker."
+      },
+      {
+        "title": "Sports",
+        "description": "Une offre normale comprend au moins 20 à 25 sports avant match et plusieurs divisions (ligues) par sport et par pays. Les principales disciplines doivent être présentes : football, hockey sur glace, basketball, volleyball, tennis, MMA et esport. Les meilleurs bookmakers proposent aussi des sports moins courants, comme le football gaélique, le curling et le golf."
+      },
+      {
+        "title": "Paris en direct",
+        "description": "Les paris en direct sont presque aussi populaires que les paris avant match. Il est donc important de proposer une offre en direct étoffée, avec des cotes élevées et des marchés compétitifs. Les principaux bookmakers couvrent en direct plus de 90% des matchs proposés avant match et offrent des fonctionnalités telles que les infographies, les commentaires textuels et les vidéos en direct. La rapidité d’acceptation des paris en direct est également importante. Un bon délai ne dépasse pas 5 à 7 secondes."
+      },
+      {
+        "title": "Cotes",
+        "description": "Il s’agit d’un indicateur essentiel qui influe directement sur la rentabilité du parieur, surtout à long terme. Les cotes sont généralement évaluées en fonction de la marge du bookmaker, c’est-à-dire la commission prélevée sur chaque pari. Une marge normale est d’environ 2 à 3% pour les grands matchs des principaux sports."
+      },
+      {
+        "title": "Diffusions de matchs",
+        "description": "Pouvoir regarder un match en direct sur le site ou l’application du bookmaker est important, surtout pour les parieurs en direct. Les diffusions permettent de mieux évaluer les chances d’un sportif ou d’une équipe et de réagir plus rapidement aux changements durant la rencontre. Lors du choix d’un bookmaker, il convient de considérer la fréquence des diffusions et leur délai."
+      },
+      {
+        "title": "Limites de mise",
+        "description": "Les bookmakers fixent des limites de mise. Plus elles sont larges, plus le joueur peut faire varier ses mises. Une mise minimale de 50 à 100 roubles et une mise maximale de 500 000 roubles ou plus sont considérées comme normales. Les bookmakers appliquent souvent des limites maximales variables : le montant autorisé dépend alors de l’issue choisie."
+      },
+      {
+        "title": "Systèmes de paiement",
+        "description": "La possibilité de déposer et de retirer des fonds de différentes manières est un autre critère essentiel de confort. Les principaux bookmakers proposent les méthodes courantes : portefeuilles électroniques, cartes bancaires, virements, services en ligne, paiements mobiles et dépôts en espèces dans leurs agences ou celles de leurs partenaires."
+      },
+      {
+        "title": "Assistance téléphonique",
+        "description": "L’assistance est très importante pour résoudre des litiges ou clarifier les règles et particularités du bookmaker. Plus les moyens de contact sont nombreux, mieux c’est. La plupart proposent un chat en ligne, une ligne téléphonique et un e-mail."
+      },
+      {
+        "title": "Bonus",
+        "description": "Les bonus d’inscription et les promotions aident les clients débutants comme expérimentés à développer leur activité de pari. Les bonus de bienvenue permettent d’augmenter leur solde et de miser des sommes plus importantes sans risquer leurs propres fonds. Il convient également de considérer les programmes de fidélité qui attribuent des points pour les paris effectués. Ces points peuvent ensuite être échangés contre de l’argent, des paris gratuits et d’autres récompenses."
+      }
+    ]
+  },
+  "bestOdds": {
+    "title": "Plateformes partenaires",
+    "subtitle": "Comparez les fonctionnalités des services sportifs. Les informations sur les partenariats seront disponibles une fois les conditions du programme confirmées.",
+    "items": [
+      {
+        "id": "1xbet",
+        "name": "1xBet",
+        "odds": "1.72"
+      },
+      {
+        "id": "bet365",
+        "name": "bet365",
+        "odds": "1.68"
+      },
+      {
+        "id": "winline",
+        "name": "Winline",
+        "odds": "1.66"
+      },
+      {
+        "id": "pari",
+        "name": "PARI",
+        "odds": "1.64"
+      }
+    ]
+  },
+  "forecastsCreationSteps": {
+    "title": "Comment nous élaborons nos pronostics",
+    "description": "De la collecte de données aux pronostics précis : un processus transparent.",
+    "detailsLabel": "Détails de l’étape",
+    "closeLabel": "Fermer",
+    "stepLabel": "Étape",
+    "moreLabel": "En savoir plus sur cette étape",
+    "ofLabel": "sur",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Collecte de données",
+        "description": "Statistiques, compositions, forme des équipes, confrontations directes et autres facteurs",
+        "details": "Nous collectons les résultats, les indicateurs à domicile et à l’extérieur, les confrontations directes et les informations disponibles sur les compositions. Lorsque les données sont incomplètes, nous signalons les limites et ne présentons pas les informations non confirmées comme des faits."
+      },
+      {
+        "number": "02",
+        "title": "Analyse par IA",
+        "description": "Nos modèles analysent des milliers de paramètres",
+        "details": "Le modèle compare les variables du match, estime les probabilités des événements et identifie les écarts potentiels avec les estimations du marché. Toutes les conclusions restent probabilistes."
+      },
+      {
+        "number": "03",
+        "title": "Évaluation par des experts",
+        "description": "Vérification et ajustement par nos analystes",
+        "details": "Nos analystes vérifient l’exactitude des données et la cohérence du pronostic, tiennent compte des compositions et ne publient pas de conclusions non confirmées sans réserves appropriées."
+      },
+      {
+        "number": "04",
+        "title": "Publication",
+        "description": "Seuls les meilleurs pronostics, avec une justification détaillée",
+        "details": "Chaque pronostic publié indique le match, le marché sélectionné, la cote et l’explication. Une fois le match terminé, le résultat est réglé selon des règles définies à l’avance."
+      }
+    ]
+  },
+  "hero": {
+    "titleStart": "Pronostics sportifs fondés sur des arguments et",
+    "titleEnd": "des données réelles",
+    "description": "Analyse professionnelle, statistiques et compréhension approfondie du jeu : uniquement des conclusions vérifiées et argumentées.",
+    "primaryCta": "Obtenir un pronostic",
+    "secondaryCta": "Comment ça marche ?",
+    "features": [
+      {
+        "icon": "target",
+        "label": "Matchs vérifiés uniquement"
+      },
+      {
+        "icon": "chart",
+        "label": "Statistiques réelles"
+      },
+      {
+        "icon": "headset",
+        "label": "Assistance 24/7"
+      },
+      {
+        "icon": "analytics",
+        "label": "Analyse professionnelle"
+      }
+    ],
+    "matchCard": {
+      "label": "Match phare à pronostiquer",
+      "date": "11 juin 2024 • 22:00",
+      "league": "Angleterre. Premier League",
+      "homeTeam": "Manchester City",
+      "awayTeam": "Arsenal",
+      "predictionLabel": "Notre pronostic",
+      "predictionText": "Victoire de Manchester City et plus de 2,5 buts",
+      "odds": "1.72",
+      "note": "Les statistiques montrent que Manchester City marque 2 à 3 buts par match lors des rencontres à domicile d’Arsenal",
+      "cta": "Voir le pronostic"
+    },
+    "bottomStats": [
+      {
+        "icon": "predictions",
+        "number": "1200+",
+        "label": "Pronostics vérifiés depuis le début"
+      },
+      {
+        "icon": "success",
+        "number": "68%",
+        "label": "Taux moyen de réussite des pronostics"
+      },
+      {
+        "icon": "championships",
+        "number": "6",
+        "label": "Grands championnats"
+      },
+      {
+        "icon": "support",
+        "number": "24/7",
+        "label": "Assistance aux joueurs"
+      }
+    ]
+  },
+  "forecastsAbout": {
+    "sections": [
+      {
+        "id": "intro",
+        "title": "Pronostics football des experts d’Online-Bookmakers.com",
+        "content": "Les pronostics de football seront fructueux si l’analyse avant match repose sur une évaluation rigoureuse et précise. Le portail Online-Bookmakers.com publie quotidiennement les pronostics football d’experts expérimentés. Nous fournissons des informations utiles pour aider à obtenir de bons résultats dans les paris en ligne. Toutes les analyses football sont gratuites et accessibles à chaque utilisateur de notre site."
+      },
+      {
+        "id": "problem",
+        "title": "",
+        "content": "Les amateurs de football qui ne jouent pas chez les bookmakers essaient toujours de prédire le résultat final des matchs les plus intéressants, par simple intérêt sportif. Les parieurs inexpérimentés tentent quant à eux de deviner les résultats en misant de l’argent réel. Les uns comme les autres commettent des erreurs."
+      }
+    ],
+    "highlightText": "Comprendre le football et parier sur le résultat de la finale de la Coupe du monde est une chose. Élaborer des pronostics de qualité en est une autre.",
+    "approachTitle": "Comment travaillent les analystes professionnels",
+    "approachDescription": "Les analystes professionnels connaissent le secret pour battre les bookmakers à long terme. Il réside dans l’étude approfondie des données statistiques et la prise en compte de nombreux facteurs susceptibles d’influencer le résultat d’un événement sportif.",
+    "approachItems": [
+      {
+        "title": "Base de données statistiques",
+        "description": "Utilisation d’une vaste base de données interne de statistiques football et de sources de données privées."
+      },
+      {
+        "title": "Modèle xG",
+        "description": "Élaboration d’un modèle xG (expected goals, buts attendus) précis pour évaluer objectivement le niveau de performance d’une équipe de football."
+      },
+      {
+        "title": "Indicateurs individuels",
+        "description": "Traitement des informations relatives aux performances individuelles des joueurs et aux particularités saisonnières des ligues de football."
+      },
+      {
+        "title": "Suivi des cotes",
+        "description": "Suivi continu de l’évolution des cotes des bookmakers."
+      }
+    ],
+    "factorsTitle": "Ce que les experts prennent en compte pour établir leurs pronostics",
+    "factorsItems": [
+      "Niveau des adversaires",
+      "État de forme actuel des équipes",
+      "Historique des confrontations entre les clubs adverses",
+      "Facteur domicile/extérieur",
+      "Performances individuelles des joueurs clés",
+      "Niveau de motivation pour le match concerné",
+      "Facteurs saisonniers et conditions météorologiques"
+    ],
+    "advantageSections": [
+      {
+        "title": "Pronostics football gratuits ou analyse personnelle ?",
+        "content": "Les chances de gagner un pari sont multipliées lorsque le pronostic avant match est de qualité. Ne lésinez pas sur le temps consacré à une analyse minutieuse. Le résultat en vaut la peine !"
+      },
+      {
+        "title": "Pourquoi faire confiance à nos pronostics",
+        "content": "Mais qu’en est-il des débutants qui ne peuvent pas traiter un grand volume de données statistiques et prendre en compte de nombreux facteurs associés ? La réponse est évidente : utiliser les pronostics gratuits publiés sur Online-Bookmakers.com."
+      }
+    ],
+    "advantageItems": [
+      {
+        "title": "De nombreuses années d’expérience",
+        "description": "L’expérience d’experts plongés dans le monde des paris depuis 2001."
+      },
+      {
+        "title": "Vaste base de données statistiques",
+        "description": "Couvrant pratiquement l’ensemble du football mondial."
+      },
+      {
+        "title": "Spécialisation pointue",
+        "description": "Un département football exclusivement consacré à ce sport."
+      }
+    ],
+    "disclaimer": "Aucun pronostic football avant match, même établi par des professionnels, ne garantit un gain à 100%. Une analyse approfondie des informations statistiques ne fait qu’augmenter la probabilité de réussite d’un pari et peut servir de base à vos propres conclusions. Les meilleurs paris football sont choisis selon le rapport entre le risque et le gain potentiel. Cette approche est optimale à long terme et permet de gagner de l’argent réel grâce aux paris. Gérez correctement votre bankroll, ne jouez pas avec de l’argent emprunté et évaluez les risques potentiels de manière réaliste.",
+    "footballFeaturesTitle": "Particularités du football en matière de paris",
+    "footballFeaturesDescription": "Lorsque vous pariez sur le football, il faut tenir compte des particularités qui le distinguent des autres sports :",
+    "footballFeatures": [
+      {
+        "title": "Faible nombre de buts",
+        "description": "En moyenne, 2 à 3 buts sont marqués par match. Chaque but influe fortement sur l’issue de la rencontre. Les outsiders s’imposent souvent : il peut leur suffire de marquer sans encaisser pour gagner."
+      },
+      {
+        "title": "Influence des arbitres",
+        "description": "L’arbitrage est l’un des sujets les plus sensibles du football. Un arbitre peut gâcher le jeu par des coups de sifflet incessants, casser le rythme et gêner le favori."
+      },
+      {
+        "title": "Dépendance aux conditions météorologiques",
+        "description": "La chaleur, la pluie, la neige et le vent influencent tous le jeu. L’état de la pelouse joue également un rôle important."
+      },
+      {
+        "title": "Matchs truqués",
+        "description": "Le football concentre le plus d’argent, si bien que les matchs truqués y sont plus fréquents que dans les autres sports."
+      },
+      {
+        "title": "Avantage du terrain",
+        "description": "Tous les sportifs sont plus performants à domicile. En Amérique du Sud et en Afrique, l’avantage du terrain est bien plus important qu’en Europe, en Asie et en Amérique du Nord."
+      },
+      {
+        "title": "Système VAR",
+        "description": "L’introduction de la VAR a changé les paris football. Davantage de buts sont annulés, le nombre de penalties a augmenté et les arbitres accordent beaucoup plus de temps additionnel."
+      }
+    ]
+  },
+  "forecastsHero": {
+    "title": "Pronostics football",
+    "description": "Dans cette section, vous trouverez les derniers pronostics de paris football de nos experts. Consultez la page du match pour découvrir l’analyse et les meilleures options de pari."
+  },
+  "footer": {
+    "sections": [
+      {
+        "title": "Navigation",
+        "links": [
+          {
+            "label": "Accueil"
+          },
+          {
+            "label": "Actualités"
+          },
+          {
+            "label": "Pronostics"
+          },
+          {
+            "label": "Résultats"
+          },
+          {
+            "label": "Bonus"
+          }
+        ]
+      },
+      {
+        "title": "Informations légales",
+        "links": [
+          {
+            "label": "Politique de confidentialité"
+          },
+          {
+            "label": "Politique de cookies"
+          },
+          {
+            "label": "Conditions d’utilisation"
+          }
+        ]
+      }
+    ],
+    "copyright": "Football Stats. Tous droits réservés."
+  },
+  "header": {
+    "menuItems": {
+      "home": "Accueil",
+      "forecasts": "Pronostics",
+      "results": "Statistiques",
+      "broadcasts": "Diffusions",
+      "partners": "Partenaires",
+      "about": "À propos",
+      "news": "Blog"
+    },
+    "authButton": "Se connecter",
+    "mobileMenuAriaLabel": "Ouvrir le menu",
+    "closeMenuAriaLabel": "Fermer le menu",
+    "profileAriaLabel": "Profil de l'utilisateur"
+  },
+  "notFound": {
+    "errorCode": "404",
+    "title": "Page introuvable",
+    "description": "Elle a peut-être été déplacée ou l’adresse saisie est incorrecte.",
+    "homeButton": "Retour à l’accueil"
+  },
+  "featuredMatches": {
+    "title": "À la une"
+  },
+  "news": {
+    "title": " Actualités sportives",
+    "link": "Lien"
+  },
+  "standingsTable": {
+    "title": " Classement",
+    "ariaLabel": "Sélectionnez une ligue"
+  },
+  "cookieConsent": {
+    "title": "🍪 Nous utilisons des cookies",
+    "description": "Nous utilisons des cookies pour améliorer le fonctionnement du site, analyser le trafic et personnaliser le contenu. En continuant à utiliser notre site, vous acceptez notre ",
+    "privacyPolicyLink": "politique de confidentialité",
+    "acceptButton": "Tout accepter",
+    "rejectButton": "Uniquement les nécessaires"
+  },
+  "bonusesHero": {
+    "title": "Bonus des bookmakers",
+    "description": "Les bookmakers cherchent à attirer le plus de joueurs possible. Ils améliorent donc leurs fonctionnalités, lancent de grandes campagnes publicitaires et proposent des bonus attractifs. Sur notre portail, découvrez les types de bonus, comment les obtenir, ce que sont les conditions de mise et comment les remplir."
+  },
+  "bonusesTypes": {
+    "title": "Types de bonus des bookmakers",
+    "description": "Les récompenses des bookmakers peuvent être classées en plusieurs types selon leur mode d’obtention et d’utilisation :",
+    "types": [
+      {
+        "name": "Pari gratuit",
+        "description": "Le type de bonus le plus courant : un pari gratuit pour une inscription, l’installation de l’application ou un dépôt. En règle générale, les paris gratuits n’ont pas de conditions de mise ; il suffit de les utiliser une fois sur un événement et de conserver le bénéfice net en cadeau."
+      },
+      {
+        "name": "Bonus de dépôt",
+        "description": "Généralement accordé aux nouveaux clients lors de leur premier dépôt, plus rarement lors des dépôts suivants. La récompense peut représenter de 10% à 500% du montant déposé. Les conditions de mise varient selon les bookmakers et consistent souvent à miser au total plusieurs fois le montant du dépôt."
+      },
+      {
+        "name": "Cashback",
+        "description": "Remboursement d’une partie de l’argent sur le compte du client lorsque certaines conditions sont remplies."
+      },
+      {
+        "name": "Assurance de pari",
+        "description": "Possibilité de placer un pari et de récupérer l’argent ou une partie de la mise en cas de perte."
+      },
+      {
+        "name": "Cotes boostées",
+        "description": "Il s’agit notamment de gains majorés sur certains matchs ou types de paris, d’une marge de 0%, du combiné du jour et d’autres offres de cotes boostées."
+      },
+      {
+        "name": "Cadeau d’anniversaire",
+        "description": "Une récompense spéciale pour l’anniversaire du client."
+      }
+    ],
+    "loyaltyTitle": "Programme de fidélité",
+    "loyaltyText": "Il convient aussi de mentionner les programmes de fidélité : des systèmes de bonus cumulatifs dans lesquels les joueurs reçoivent généralement des points. Ils peuvent les échanger contre différentes récompenses. Pour progresser dans le programme, il faut placer le plus de paris possible."
+  },
+  "matchesList": {
+    "upcomingTitle": "Matchs à venir",
+    "pastTitle": "Matchs passés",
+    "defaultTitle": "Matchs",
+    "emptyState": "Aucun match trouvé",
+    "selectAriaLabel": "Sélectionnez une ligue"
+  },
+  "bonusesList": {
+    "bonusAmountLabel": "Montant du bonus",
+    "minOddsLabel": "Cote min.",
+    "wageringLabel": "Conditions de mise",
+    "termsButton": "Conditions du bonus",
+    "warning": "18+ | Jouez de manière responsable"
+  },
+  "loginForm": {
+    "title": "Connexion à votre compte",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "example@mail.com",
+    "passwordLabel": "Mot de passe",
+    "passwordPlaceholder": "Mot de passe",
+    "submitButton": "Se connecter",
+    "submittingButton": "Connexion en cours...",
+    "registerLink": "Pas de compte ? Inscrivez-vous"
+  },
+  "validation": {
+    "email": {
+      "required": "L’adresse e-mail est obligatoire",
+      "invalid": "Saisissez une adresse e-mail valide"
+    },
+    "password": {
+      "min": "Le mot de passe doit contenir au moins 6 caractères",
+      "uppercase": "Le mot de passe doit contenir au moins une majuscule",
+      "digit": "Le mot de passe doit contenir au moins un chiffre"
+    },
+    "name": {
+      "required": "Le nom est obligatoire",
+      "min": "Le nom doit contenir au moins 2 caractères"
+    },
+    "confirmPassword": {
+      "required": "La confirmation du mot de passe est obligatoire",
+      "match": "Les mots de passe ne correspondent pas"
+    }
+  },
+  "registerForm": {
+    "title": "Inscription",
+    "nameLabel": "Nom",
+    "namePlaceholder": "Saisissez votre nom",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "example@mail.com",
+    "passwordLabel": "Mot de passe",
+    "passwordPlaceholder": "Au moins 6 caractères",
+    "confirmPasswordLabel": "Confirmer le mot de passe",
+    "confirmPasswordPlaceholder": "Ressaisissez votre mot de passe",
+    "submitButton": "S’inscrire",
+    "submittingButton": "Inscription en cours...",
+    "loginLink": "Vous avez déjà un compte ? Connectez-vous"
+  },
+  "reviewsHero": {
+    "title": "Avis sur les bookmakers",
+    "description": "Nous avons recueilli de véritables avis de joueurs sur les bookmakers légaux en Russie. Découvrez lesquels versent honnêtement les gains, à quelle vitesse l’assistance répond et où il vaut vraiment la peine de s’inscrire.",
+    "badge": "Vérifié par la rédaction",
+    "ctaLabel": "Laisser un avis",
+    "stats": [
+      {
+        "number": "200+",
+        "label": "Bookmakers vérifiés"
+      },
+      {
+        "number": "50 000+",
+        "label": "Avis de joueurs"
+      },
+      {
+        "number": "24/7",
+        "label": "Modération des avis"
+      },
+      {
+        "number": "10 ans",
+        "label": "D’expérience dans les paris"
+      }
+    ],
+    "highlights": [
+      {
+        "title": "Bookmakers légaux uniquement",
+        "description": "Nous publions exclusivement des avis sur les bookmakers titulaires d’une licence du Service fédéral des impôts de Russie."
+      },
+      {
+        "title": "Aucun avis artificiel",
+        "description": "Tous les avis sont modérés manuellement et leur authenticité est vérifiée."
+      },
+      {
+        "title": "Expérience réelle des joueurs",
+        "description": "Nous ne rédigeons pas d’avis pour les bookmakers : uniquement des opinions de véritables clients."
+      }
+    ]
+  },
+  "reviewsMethodology": {
+    "title": "Comment nous collectons et vérifions les avis",
+    "description": "Chaque avis sur notre portail est vérifié manuellement. Nous ne publions pas de contenus commandés et ne supprimons pas les critiques : uniquement des opinions vérifiées de véritables joueurs.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Collecte des avis",
+        "description": "Nous recevons les avis des utilisateurs inscrits via un formulaire sur le site et recueillons également des retours dans les communautés spécialisées et sur les plateformes partenaires."
+      },
+      {
+        "number": "02",
+        "title": "Vérification de l’auteur",
+        "description": "Avant publication, nous vérifions que l’auteur a réellement joué chez le bookmaker indiqué : nous analysons son historique d’activité, sa date d’inscription et la présence de données confirmées."
+      },
+      {
+        "number": "03",
+        "title": "Modération du contenu",
+        "description": "Les avis contenant des insultes, de la publicité, des faits inexacts ou des incitations à enfreindre la loi sont rejetés. Nous conservons les opinions positives comme négatives."
+      },
+      {
+        "number": "04",
+        "title": "Publication et mise à jour",
+        "description": "Après vérification, l’avis fait l’objet d’une dernière révision éditoriale puis est publié. Si la situation évolue, l’auteur peut mettre à jour son avis et nous vérifions à nouveau les informations."
+      }
+    ],
+    "note": "Si vous pensez qu’un avis a été publié par erreur ou enfreint les règles, écrivez-nous à support@stats.net et nous réexaminerons sa publication."
+  },
+  "reviewsRating": {
+    "title": "Classement des bookmakers selon les avis des joueurs",
+    "description": "Les notes moyennes reposent sur tous les avis publiés au cours des 12 derniers mois. Plus les avis sont nombreux, plus le bookmaker a de poids dans le classement.",
+    "ratingLabel": "Note",
+    "reviewsLabel": "avis",
+    "bookmakers": [
+      {
+        "rank": 1,
+        "name": "Winline",
+        "rating": 4.8,
+        "reviewsCount": 12480,
+        "summary": "Paiements rapides, vaste choix de marchés et l’une des meilleures sections de paris en direct du marché."
+      },
+      {
+        "rank": 2,
+        "name": "Fonbet",
+        "rating": 4.7,
+        "reviewsCount": 11250,
+        "summary": "Le plus ancien bookmaker légal de Russie, doté d’une solide réputation et d’un vaste réseau de points de paris."
+      },
+      {
+        "rank": 3,
+        "name": "1xStavka",
+        "rating": 4.6,
+        "reviewsCount": 9870,
+        "summary": "Un vaste choix d’événements, des cotes élevées et une application mobile conviviale."
+      },
+      {
+        "rank": 4,
+        "name": "Liga Stavok",
+        "rating": 4.5,
+        "reviewsCount": 8320,
+        "summary": "Des bonus généreux, des analyses de qualité et une plateforme stable."
+      },
+      {
+        "rank": 5,
+        "name": "Leon",
+        "rating": 4.4,
+        "reviewsCount": 7150,
+        "summary": "De bonnes cotes sur les grands événements et un programme de fidélité pratique."
+      }
+    ]
+  },
+  "reviewsList": {
+    "title": "Avis de joueurs",
+    "description": "Des opinions authentiques de clients de bookmakers légaux en Russie. Nous publions les avis positifs comme négatifs, sans censure ni manipulation.",
+    "verifiedLabel": "Vérifié",
+    "emptyState": "Aucun avis pour le moment. Soyez le premier !"
+  },
+  "reviewsLeaveForm": {
+    "title": "Laisser un avis",
+    "description": "Partagez votre expérience avec un bookmaker. Nous publions les avis positifs comme négatifs, sans modération sur commande.",
+    "nameLabel": "Votre nom",
+    "namePlaceholder": "Par exemple, Alexey M.",
+    "bookmakerLabel": "Bookmaker",
+    "bookmakerPlaceholder": "Sélectionnez un bookmaker",
+    "otherBookmakerLabel": "Nom du bookmaker",
+    "otherBookmakerPlaceholder": "Saisissez le nom",
+    "ratingLabel": "Votre note",
+    "textLabel": "Texte de l’avis",
+    "textPlaceholder": "Racontez votre expérience : depuis combien de temps vous jouez, comment se passent les retraits, comment répond l’assistance...",
+    "submitButton": "Envoyer l’avis",
+    "disclaimer": "En cliquant sur « Envoyer », vous acceptez la politique de confidentialité."
+  }
+}

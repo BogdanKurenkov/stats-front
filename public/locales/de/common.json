@@ -1,0 +1,1311 @@
+{
+  "matchResults": {
+    "leagues": {
+      "epl": "Premier League",
+      "laliga": "La Liga",
+      "seriea": "Serie A",
+      "bundesliga": "Bundesliga",
+      "ligue1": "Ligue 1",
+      "brazil": "Brasilien",
+      "argentina": "Argentinien",
+      "libertadores": "Libertadores"
+    },
+    "countries": {
+      "england": "England",
+      "spain": "Spanien",
+      "italy": "Italien",
+      "germany": "Deutschland",
+      "france": "Frankreich",
+      "brazil": "Brasilien",
+      "argentina": "Argentinien",
+      "southAmerica": "Südamerika"
+    },
+    "teams": {
+      "liverpool": "Liverpool",
+      "chelsea": "Chelsea",
+      "atletico": "Atlético",
+      "sevilla": "Sevilla",
+      "juventus": "Juventus",
+      "bologna": "Bologna",
+      "leipzig": "Leipzig",
+      "dortmund": "Borussia Dortmund",
+      "psg": "PSG",
+      "lyon": "Lyon"
+    },
+    "results": {
+      "title": "Spielergebnisse",
+      "subtitle": "Kurze Vorschau beendeter Spiele. Alle Ergebnisse, Tabellen und xG unter «Statistiken».",
+      "filterText": "Historisches Beispiel · Januar 2024 · keine aktuellen Ergebnisse",
+      "filterBtn": "Nach Liga filtern",
+      "matchCenter": "Zum Match-Center",
+      "mobileResultLabel": "Ergebnis nach regulärer Spielzeit",
+      "detailsBtn": "Details →",
+      "table": {
+        "date": "Datum",
+        "tournament": "Turnier",
+        "match": "Spiel",
+        "score": "Ergebnis"
+      }
+    },
+    "leagueFilter": {
+      "all": "Alle Ligen",
+      "placeholder": "Liga wählen",
+      "reset": "Zurücksetzen"
+    }
+  },
+  "upcomingMatches": {
+    "filters": {
+      "all": "Alle Ligen",
+      "epl": "Premier League",
+      "laliga": "La Liga",
+      "seriea": "Serie A",
+      "bundesliga": "Bundesliga",
+      "ligue1": "Ligue 1",
+      "brazil": "Brasilien",
+      "argentina": "Argentinien",
+      "libertadores": "Libertadores"
+    },
+    "leagues": {
+      "epl": "Premier League",
+      "laliga": "La Liga",
+      "seriea": "Serie A",
+      "bundesliga": "Bundesliga",
+      "ligue1": "Ligue 1",
+      "brazil": "Brasilien",
+      "argentina": "Argentinien",
+      "libertadores": "Libertadores"
+    },
+    "countries": {
+      "england": "England",
+      "spain": "Spanien",
+      "italy": "Italien",
+      "germany": "Deutschland",
+      "france": "Frankreich",
+      "brazil": "Brasilien",
+      "argentina": "Argentinien",
+      "southAmerica": "Südamerika"
+    },
+    "teams": {
+      "manCity": "Manchester City",
+      "arsenal": "Arsenal",
+      "chelsea": "Chelsea",
+      "everton": "Everton",
+      "tottenham": "Tottenham",
+      "astonVilla": "Aston Villa",
+      "liverpool": "Liverpool",
+      "brighton": "Brighton",
+      "realMadrid": "Real Madrid",
+      "barcelona": "Barcelona",
+      "atletico": "Atlético",
+      "sevilla": "Sevilla",
+      "villarreal": "Villarreal",
+      "valencia": "Valencia",
+      "inter": "Inter",
+      "milan": "Milan",
+      "juventus": "Juventus",
+      "napoli": "Neapel",
+      "roma": "Rom",
+      "lazio": "Lazio",
+      "bayern": "Bayern",
+      "dortmund": "Borussia Dortmund",
+      "leipzig": "Leipzig",
+      "leverkusen": "Leverkusen",
+      "stuttgart": "Stuttgart",
+      "frankfurt": "Eintracht",
+      "psg": "PSG",
+      "marseille": "Marseille",
+      "lyon": "Lyon",
+      "monaco": "Monaco",
+      "flamengo": "Flamengo",
+      "palmeiras": "Palmeiras",
+      "corinthians": "Corinthians",
+      "saoPaulo": "São Paulo",
+      "bocaJuniors": "Boca Juniors",
+      "riverPlate": "River Plate",
+      "fluminense": "Fluminense",
+      "penarol": "Peñarol"
+    },
+    "mainCard": {
+      "title": "Kommende Spiele",
+      "subtitle": "Nächste Begegnungen und Zugang zum Übertragungsbereich",
+      "action": "Match-Center ↗"
+    },
+    "table": {
+      "date": "Datum",
+      "match": "Spiel",
+      "leagueCountry": "Liga / Land",
+      "broadcast": "Übertragung"
+    },
+    "watch": "Übertragung ansehen",
+    "pagination": "{shown} von {total} angezeigt · Demo",
+    "sideCard": {
+      "title": "Beliebte Ligen",
+      "subtitle": "Wähle eine Meisterschaft, um Spiele zu sehen"
+    },
+    "matchesCount": "{count} Spiele",
+    "note": "Demo-Partien und Quoten aus der Design-Referenz; Termine, Quoten und Video-Verfügbarkeit sind nicht bestätigt. Live-Übertragung ist nicht angebunden."
+  },
+  "partners": {
+    "approach": {
+      "titleStart": "Zuerst",
+      "titleHighlight": "die Information.",
+      "titleEnd": "Dann die Entscheidung.",
+      "subtitle": "Wir versprechen keine sicheren Wetten und empfehlen keine Plattform allein wegen eines Bonus. Vergleichen Sie die Regeln selbst und wählen Sie nur Dienste, die Ihnen zur Verfügung stehen.",
+      "list": [
+        "Prüfen Sie den rechtlichen Status der Plattform in Ihrem Land",
+        "Lesen Sie die Registrierungsbedingungen und die Bedingungen möglicher Angebote",
+        "Setzen Sie persönliche Limits und berücksichtigen Sie das Verlustrisiko",
+        "Unterscheiden Sie analytische Prognosen von Werbung"
+      ]
+    },
+    "steps": {
+      "kicker": "DREI EINFACHE SCHRITTE",
+      "titleStart": "Wie",
+      "titleHighlight": "findet man sich zurecht?",
+      "items": [
+        {
+          "title": "Prüfen Sie die Optionen",
+          "description": "Vergleichen Sie verfügbare Plattformen, Oberflächen, Märkte und Einschränkungen."
+        },
+        {
+          "title": "Prüfen Sie die Regeln",
+          "description": "Prüfen Sie den Status des Anbieters in Ihrem Land sowie seine Anforderungen und Bedingungen."
+        },
+        {
+          "title": "Treffen Sie Ihre Entscheidung",
+          "description": "Registrieren Sie sich nur nach einer bewussten Entscheidung und mit für Sie passenden Limits."
+        }
+      ]
+    }
+  },
+  "forecasts": {
+    "title": "Expertenprognosen",
+    "subtitle": "Analysen und Prognosen unserer Experten",
+    "viewAll": "Alle ansehen",
+    "expertAnalysis": "Expertenanalyse",
+    "readMore": "Mehr lesen",
+    "leagues": {
+      "epl": "Premier League",
+      "laliga": "La Liga",
+      "seriea": "Serie A",
+      "bundesliga": "Bundesliga",
+      "ligue1": "Ligue 1",
+      "brazil": "Brasilien",
+      "argentina": "Argentinien",
+      "libertadores": "Libertadores"
+    },
+    "teams": {
+      "manCity": "Manchester City",
+      "arsenal": "Arsenal",
+      "chelsea": "Chelsea",
+      "everton": "Everton",
+      "tottenham": "Tottenham",
+      "astonVilla": "Aston Villa",
+      "liverpool": "Liverpool",
+      "brighton": "Brighton",
+      "realMadrid": "Real Madrid",
+      "barcelona": "Barcelona",
+      "atletico": "Atlético",
+      "sevilla": "Sevilla",
+      "villarreal": "Villarreal",
+      "valencia": "Valencia",
+      "inter": "Inter",
+      "milan": "Milan",
+      "juventus": "Juventus",
+      "napoli": "Neapel",
+      "roma": "Rom",
+      "lazio": "Lazio",
+      "bayern": "Bayern",
+      "dortmund": "Borussia Dortmund",
+      "leipzig": "Leipzig",
+      "leverkusen": "Leverkusen",
+      "stuttgart": "Stuttgart",
+      "frankfurt": "Eintracht",
+      "psg": "PSG",
+      "marseille": "Marseille",
+      "lyon": "Lyon",
+      "monaco": "Monaco",
+      "flamengo": "Flamengo",
+      "palmeiras": "Palmeiras",
+      "corinthians": "Corinthians",
+      "saoPaulo": "São Paulo",
+      "bocaJuniors": "Boca Juniors",
+      "riverPlate": "River Plate",
+      "fluminense": "Fluminense",
+      "penarol": "Peñarol"
+    },
+    "predictions": {
+      "homeWin": "Heimsieg",
+      "awayWin": "Auswärtssieg",
+      "draw": "Unentschieden",
+      "bothScore": "Beide Teams treffen",
+      "over25": "Über 2,5 Tore",
+      "over35": "Über 3,5 Tore",
+      "under25": "Unter 2,5 Tore"
+    },
+    "results": {
+      "win": "Gewonnen",
+      "lose": "Verloren",
+      "return": "Zurückerstattet"
+    },
+    "descriptions": {
+      "manCityArsenalDesc": "City dominiert zu Hause, aber Arsenal ist in starker Form. Wir erwarten ein ausgeglichenes Spiel mit Toren.",
+      "realBarcaDesc": "El Clásico ist immer unvorhersehbar. Beide Teams haben starke Angriffe und wackelige Abwehrreihen.",
+      "interMilanDesc": "Derby della Madonnina. Defensive Teams, viele Remis und enge Spiele in der Vergangenheit."
+    },
+    "logic": {
+      "form": "Aktuelle Form: 4 Siege aus den letzten 5 Spielen für die Heimmannschaft.",
+      "h2h": "Direkter Vergleich: ausgeglichen in den letzten 5 Duellen.",
+      "injuries": "Wichtige Ausfälle in der Abwehr der Gäste.",
+      "motivation": "Hohe Motivation: Das Derby entscheidet über die Tabellenposition.",
+      "defense": "Beide Abwehrreihen gehören zu den stabilsten der Liga."
+    },
+    "history": {
+      "title": "Prognose-Verlauf",
+      "subtitle": "Beispiele abgerechneter Prognosen. Aktuelle Status, Units und ROI unter «Prognosen».",
+      "filterText": "Beispiel historischer Wetten vom Januar 2024 · Für vollständigen ROI «Prognosen» öffnen",
+      "filterBtn": "Ergebnisse filtern",
+      "filters": {
+        "all": "Alle",
+        "reset": "Zurücksetzen"
+      },
+      "table": {
+        "date": "Datum",
+        "match": "Spiel",
+        "prediction": "Prognose",
+        "coef": "Quote",
+        "result": "Ergebnis",
+        "income": "Ertrag"
+      },
+      "mobileIncomeLabel": "Rendite bei 1 Unit Einsatz",
+      "banner": {
+        "title": "Vollständiger Verlauf und ROI",
+        "text": "Sieh dir abgerechnete Ergebnisse, Gewinn in Units und den Renditeverlauf für den gewählten Zeitraum an.",
+        "btn": "Prognose-Statistiken ansehen"
+      }
+    },
+    "modal": {
+      "title": "Prognose-Details",
+      "marketLabel": "Markt",
+      "coefficientLabel": "Quote",
+      "logicTitle": "Logik der Prognose",
+      "logicItems": [],
+      "disclaimer": "Prognosen sind Expertenmeinungen und garantieren keine Ergebnisse. Wetten Sie verantwortungsvoll.",
+      "addToFavorites": "Zu Favoriten hinzufügen"
+    }
+  },
+  "about": {
+    "howForecastIsBorn": {
+      "kicker": "ANALYTISCHER ANSATZ",
+      "title": "Wie eine Prognose entsteht",
+      "subtitle": "Ein klarer Ablauf von der Datenerfassung bis zur Ergebnisprüfung.",
+      "items": [
+        {
+          "title": "Informationsbeschaffung",
+          "description": "Wir erfassen Daten zu Mannschaften, Spielen und Wettbewerben.",
+          "details": "Wir erfassen verfügbare Spielstatistiken sowie Daten zu Teams und Wettbewerben. Zeitpunkt und Quelle der Aktualisierungen werden gespeichert."
+        },
+        {
+          "title": "Qualitätskontrolle",
+          "description": "Wir prüfen die Vollständigkeit, Datumsangaben und Zuverlässigkeit der Datensätze.",
+          "details": "Wir prüfen Aktualität, Vollständigkeit und Vergleichbarkeit der Datensätze. Fehlende Informationen gelten nicht als bestätigt."
+        },
+        {
+          "title": "Modellbewertung",
+          "description": "Wir analysieren verfügbare Merkmale und mögliche Spielausgänge.",
+          "details": "Wir analysieren die verfügbaren Merkmale und berechnen Schätzwerte für Ereignisse. Das Ergebnis wird als Wahrscheinlichkeit und nicht als garantierter Ausgang interpretiert."
+        },
+        {
+          "title": "Ergebnishistorie",
+          "description": "Wir speichern veröffentlichte Prognosen und deren Status.",
+          "details": "Nach der Veröffentlichung erfassen wir den ausgewählten Markt und die Bedingungen. Gewinne, Verluste und noch nicht abgerechnete Einträge bleiben im Verlauf erhalten."
+        }
+      ]
+    },
+    "hero": {
+      "kicker": "PREDICTIQ / ÜBER DIE PLATTFORM",
+      "title": "Über uns",
+      "description": "<strong>PREDICTIQ</strong> ist eine Plattform für Sportanalysen, die Daten, Technologie und mathematische Modelle verbindet, damit Sie Sport besser verstehen können.",
+      "primaryAction": {
+        "label": "Unsere Grundsätze",
+        "href": "#principles"
+      },
+      "secondaryAction": {
+        "label": "So arbeiten wir",
+        "href": "#process"
+      }
+    },
+    "mission": {
+      "title": "Unsere Mission",
+      "description": "Sportanalysen verständlich und zugänglich machen: mit Werkzeugen zur Spielanalyse, überprüfbaren Statistiken und fundierten Prognosen – ohne garantierte Ergebnisse zu versprechen."
+    },
+    "whatWeDo": {
+      "kicker": "FUNKTIONEN DER PLATTFORM",
+      "title": "Was wir tun",
+      "subtitle": "Von Spielstatistiken bis zur Prognosebegründung – alles an einem Ort.",
+      "moreLabel": "Mehr erfahren",
+      "items": [
+        {
+          "title": "Wir analysieren Daten",
+          "description": "Wir strukturieren Spielergebnisse, Leistungskennzahlen und Mannschaftsinformationen.",
+          "details": "Wir prüfen eingehende Daten auf Vollständigkeit und Aktualität. Fehlende Kennzahlen werden nie durch erfundene Werte ersetzt. Mannschaften und Wettbewerbe vergleichen wir anhand vergleichbarer Stichproben."
+        },
+        {
+          "title": "Wir erstellen Prognosen",
+          "description": "Wir nutzen mathematische Methoden, um wahrscheinliche Spielausgänge und mögliche Szenarien zu bewerten.",
+          "details": "Wir unterscheiden Modellwahrscheinlichkeiten, Marktquoten und tatsächliche Ergebnisse. Eine Prognose bleibt eine Wahrscheinlichkeitsschätzung und ist kein Gewinnversprechen."
+        },
+        {
+          "title": "Wir verfolgen Spiele",
+          "description": "Wir zeigen den Spielverlauf, verfügbare Live-Daten und wichtige Ereignisse.",
+          "details": "Die Statistiken werden aktualisiert, sobald Daten vom Anbieter eintreffen. Videoübertragungen setzen eine lizenzierte Quelle voraus; Übertragungen im Prototyp dienen nur der Demonstration."
+        },
+        {
+          "title": "Wir liefern den gesamten Kontext",
+          "description": "Wir vereinen Ergebnisse, Tabellen, Mannschaftsform und xG-Statistiken.",
+          "details": "Wir zeigen die Verfügbarkeit jeder Kennzahl und den Zusammenhang zwischen veröffentlichter Prognose und Spielergebnis. Wenn keine xG-Daten vorliegen, weisen wir ausdrücklich darauf hin."
+        }
+      ]
+    },
+    "process": {
+      "kicker": "ANALYTISCHER ANSATZ",
+      "title": "Wie eine Prognose entsteht",
+      "subtitle": "Ein klarer Ablauf von der Datenerfassung bis zur Ergebnisprüfung.",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Informationsbeschaffung",
+          "description": "Wir erfassen Daten zu Mannschaften, Spielen und Wettbewerben."
+        },
+        {
+          "number": "02",
+          "title": "Qualitätskontrolle",
+          "description": "Wir prüfen die Vollständigkeit, Datumsangaben und Zuverlässigkeit der Datensätze."
+        },
+        {
+          "number": "03",
+          "title": "Modellbewertung",
+          "description": "Wir analysieren verfügbare Merkmale und mögliche Spielausgänge."
+        },
+        {
+          "number": "04",
+          "title": "Ergebnishistorie",
+          "description": "Wir speichern veröffentlichte Prognosen und deren Status."
+        }
+      ]
+    },
+    "verifiability": {
+      "kicker": "ÖFFENTLICHE ERGEBNISSE",
+      "title": "Überprüfbarkeit ist Teil des Produkts",
+      "description": "Wir veröffentlichen Wetten mit ihren Bedingungen und Status: gewonnen, verloren oder noch nicht abgerechnet. Die Ergebnishistorie ermöglicht es, unseren Ansatz langfristig zu bewerten, statt nur anhand eines erfolgreichen Spiels. Jedes Modell kann Fehler machen. PREDICTIQ garantiert keine Gewinne und ersetzt keine eigenständige Risikobewertung.",
+      "button": {
+        "label": "Prognosehistorie",
+        "href": "/history"
+      }
+    },
+    "cta": {
+      "kicker": "PREDICTIQ / DATEN STATT VERMUTUNGEN",
+      "title": "Das Spiel besser verstehen",
+      "description": "Vergleichen Sie Spiele, sehen Sie verfügbare Statistiken ein und erkunden Sie die Begründungen des Prognosemodells.",
+      "primaryAction": {
+        "label": "Prognosen ansehen",
+        "href": "/forecasts"
+      },
+      "secondaryAction": {
+        "label": "Statistiken erkunden",
+        "href": "/stats"
+      }
+    },
+    "principles": {
+      "kicker": "UNSER ANSATZ",
+      "title": "Unsere Grundsätze",
+      "subtitle": "Vertrauen ist wichtiger als große Versprechen.",
+      "items": [
+        {
+          "title": "Zuverlässigkeit",
+          "description": "Wir weisen auf Einschränkungen hin und prüfen Quellen."
+        },
+        {
+          "title": "Transparenz",
+          "description": "Wir zeigen unsere Begründungen und die Historie aller Ergebnisse."
+        },
+        {
+          "title": "Aktualität",
+          "description": "Wir überwachen den Zeitpunkt der Datenaktualisierung."
+        },
+        {
+          "title": "Benutzerfreundlichkeit",
+          "description": "Wir helfen Ihnen, Zahlen schnell in Erkenntnisse umzusetzen."
+        }
+      ]
+    }
+  },
+  "faq": {
+    "title": "Häufig gestellte Fragen",
+    "q1": {
+      "question": "Wie werden Prognosen erstellt?",
+      "answer": "Wir erfassen verfügbare Statistiken, prüfen ihre Qualität, schätzen Wahrscheinlichkeiten mithilfe eines Modells und erklären das Ergebnis. Kein Modell kann den Ausgang eines Spiels garantieren."
+    },
+    "q2": {
+      "question": "Wie hoch ist Ihre Trefferquote?",
+      "answer": "Die Trefferquote hängt vom gewählten Modell, Wettbewerb, Markt und Zeitraum ab. Die Angabe von 68% auf dieser Seite stammt aus einer Demovorlage, nicht aus einem geprüften Prognoseverlauf."
+    },
+    "q3": {
+      "question": "Was passiert bei einer verlorenen Wette?",
+      "answer": "Ein Verlust wird zusammen mit dem Ergebnis und der Rendite im Archiv erfasst. Fehlgeschlagene Prognosen werden nicht aus der Statistik entfernt. Die tatsächlichen Abrechnungs- und Erstattungsregeln werden vor dem Start erläutert."
+    },
+    "q4": {
+      "question": "Wie kann ich den Prognosen vertrauen?",
+      "answer": "Achten Sie auf die Transparenz der Methodik, Veröffentlichungsdaten, Abrechnungsregeln und die vollständige Historie von Gewinnen und Verlusten. Eine Prognose ist eine Wahrscheinlichkeitsschätzung, kein Gewinnversprechen."
+    }
+  },
+  "partnersFaq": {
+    "title": "Häufig gestellte Fragen",
+    "q1": {
+      "question": "Handelt es sich um Affiliate-Werbung?",
+      "answer": "Sobald aktive Affiliate-Links auf der Seite erscheinen, werden sie gekennzeichnet. PREDICTIQ kann eine Vergütung für Klicks oder Registrierungen erhalten. Derzeit wird ein Demokatalog ohne aktive Links angezeigt."
+    },
+    "q2": {
+      "question": "Welche Boni sind verfügbar?",
+      "answer": "Die Aktionsbedingungen hängen vom Anbieter, Land und Zeitpunkt ab. Derzeit veröffentlichen wir keine Beträge oder Boni: Sie werden erst nach Prüfung der geltenden Regeln, Anforderungen und Einschränkungen ergänzt."
+    },
+    "q3": {
+      "question": "Wie wählt man einen Buchmacher aus?",
+      "answer": "Prüfen Sie zunächst, ob der Anbieter in Ihrem Land zugelassen ist. Informieren Sie sich dann über Regeln, verfügbare Sportarten, Einzahlungsmethoden, Auszahlungsbedingungen und Hilfsmittel für verantwortungsvolles Spielen. Betrachten Sie eine Prognose nicht als Gewinngarantie."
+    },
+    "q4": {
+      "question": "Garantiert ein Affiliate-Link einen Gewinn?",
+      "answer": "Nein. Wetten sind mit dem Risiko finanzieller Verluste verbunden. Ein Affiliate-Link hat keinen Einfluss auf das Spielergebnis oder die Wahrscheinlichkeit eines Ausgangs."
+    }
+  },
+  "cookiePolicy": {
+    "title": "Cookie-Richtlinie",
+    "lastUpdate": "Letzte Aktualisierung:",
+    "whatIsCookies": {
+      "title": "Was sind Cookies?",
+      "text": "Cookies sind kleine Textdateien, die eine Website auf Ihrem Gerät speichert, um ihre ordnungsgemäße Funktion sicherzustellen."
+    },
+    "whatCookiesWeUse": {
+      "title": "Welche Cookies wir verwenden",
+      "text": "Stats.net verwendet Cookies ausschließlich zur Authentifizierung von Nutzern.",
+      "table": {
+        "cookie": "Cookie",
+        "purpose": "Zweck",
+        "accessToken": "access_token (httpOnly)",
+        "accessTokenPurpose": "Authentifizierung des Nutzers während der Sitzung",
+        "refreshToken": "refresh_token (httpOnly)",
+        "refreshTokenPurpose": "Automatische Erneuerung des Zugriffstokens",
+        "note": "Diese Cookies sind <strong>technisch notwendig</strong>. Ohne sie können Sie sich nicht bei Ihrem Konto anmelden oder Funktionen nutzen, die eine Authentifizierung erfordern."
+      }
+    },
+    "thirdParty": {
+      "title": "Cookies von Drittanbietern",
+      "text": "Wir verwenden keine Cookies von Drittanbietern, darunter:",
+      "items": [
+        "Google Analytics",
+        "Yandex Metrica",
+        "Werbepixel",
+        "Tracking-Systeme"
+      ]
+    },
+    "howToManage": {
+      "title": "So verwalten Sie Cookies",
+      "text1": "Sie können Cookies in Ihren Browsereinstellungen deaktivieren. Bitte beachten Sie jedoch, dass <strong>Sie sich bei deaktivierten Cookies nicht bei Ihrem Konto anmelden können</strong>.",
+      "text2": "Anleitungen für gängige Browser:",
+      "links": {
+        "chrome": "Google Chrome",
+        "firefox": "Firefox",
+        "safari": "Safari",
+        "edge": "Microsoft Edge"
+      }
+    },
+    "consent": {
+      "title": "Einwilligung",
+      "text": "Mit der Nutzung unserer Website stimmen Sie der Verwendung technisch notwendiger Cookies zu. Diese Cookies erfordern keine gesonderte Einwilligung, da sie die Grundfunktionen der Website gewährleisten."
+    },
+    "contacts": {
+      "title": "Kontakt",
+      "text": "Bei Fragen zu Cookies können Sie uns kontaktieren:",
+      "email": "E-Mail: <strong>privacy@stats.net</strong>"
+    }
+  },
+  "privacyPolicy": {
+    "title": "Datenschutzerklärung",
+    "lastUpdate": "Letzte Aktualisierung:",
+    "sections": {
+      "intro": {
+        "title": "1. Einleitung",
+        "text": "Stats.net („wir“, „uns“ oder „die Website“) ist bestrebt, Ihre Privatsphäre zu schützen. Diese Datenschutzerklärung beschreibt, wie wir Ihre personenbezogenen Daten gemäß dem Föderalen Gesetz Nr. 152-FZ „Über personenbezogene Daten“ erheben, nutzen und schützen."
+      },
+      "whatWeCollect": {
+        "title": "2. Welche Daten wir erheben",
+        "subsections": {
+          "userProvided": {
+            "title": "2.1 Von Ihnen bereitgestellte Daten",
+            "items": [
+              "E-Mail-Adresse — erforderlich zur Kontoerstellung und zum Zugriff auf Dienste",
+              "Name — zur Personalisierung (optional)",
+              "Passwort — wird verschlüsselt gespeichert"
+            ]
+          },
+          "automatic": {
+            "title": "2.2 Automatisch erhobene Daten",
+            "items": [
+              "Authentifizierungs-Cookies (httpOnly) — ausschließlich zur Sitzungsverwaltung",
+              "IP-Adresse — wird vorübergehend zu Sicherheitszwecken erhoben"
+            ]
+          }
+        }
+      },
+      "howWeUse": {
+        "title": "3. Wie wir Ihre Daten nutzen",
+        "items": [
+          "Erstellung und Verwaltung von Konten",
+          "Gewährleistung von Sicherheit und Authentifizierung",
+          "Erfüllung von Verpflichtungen gegenüber Nutzern"
+        ],
+        "note": "Wir verwenden Ihre Daten NICHT für Marketing, Werbung oder die Weitergabe an Dritte."
+      },
+      "thirdParty": {
+        "title": "4. Weitergabe von Daten an Dritte",
+        "text": "Wir geben Ihre personenbezogenen Daten nicht an Dritte weiter. Authentifizierungsdaten werden ausschließlich auf unseren Servern verarbeitet."
+      },
+      "yourRights": {
+        "title": "5. Ihre Rechte",
+        "text": "Sie haben das Recht auf:",
+        "items": [
+          "Bestätigung der Datenverarbeitung",
+          "Zugang zu Ihren Daten",
+          "Berichtigung unrichtiger Daten",
+          "Löschung von Daten",
+          "Widerruf der Einwilligung zur Verarbeitung"
+        ],
+        "contactText": "Um Ihre Rechte auszuüben, senden Sie eine Anfrage an:",
+        "email": "privacy@stats.net"
+      },
+      "retention": {
+        "title": "6. Aufbewahrungsdauer der Daten",
+        "text": "Ihre Daten werden gespeichert, solange Ihr Konto aktiv ist. Nach einem Löschantrag werden die Daten innerhalb von 30 Tagen vernichtet, sofern gesetzlich nichts anderes vorgeschrieben ist."
+      },
+      "security": {
+        "title": "7. Sicherheit",
+        "text": "Wir ergreifen technische und organisatorische Maßnahmen zum Schutz Ihrer Daten:",
+        "items": [
+          "Passwortverschlüsselung",
+          "httpOnly-Cookies — vor Zugriff über JavaScript geschützt",
+          "HTTPS-Verbindung",
+          "Beschränkter Datenzugriff"
+        ]
+      },
+      "children": {
+        "title": "8. Kinder",
+        "text": "Unsere Website richtet sich nicht an Personen unter 18 Jahren. Wir erheben nicht wissentlich Daten von Minderjährigen. Wenn Sie Elternteil oder Erziehungsberechtigter sind und glauben, dass Ihr Kind uns personenbezogene Daten übermittelt hat, kontaktieren Sie uns bitte."
+      },
+      "contacts": {
+        "title": "9. Kontakt",
+        "text": "Bei Fragen zum Datenschutz können Sie uns kontaktieren:",
+        "items": [
+          "E-Mail: privacy@stats.net",
+          "Kundendienst: support@stats.net"
+        ]
+      }
+    }
+  },
+  "termsOfUse": {
+    "title": "Nutzungsbedingungen",
+    "lastUpdate": "Letzte Aktualisierung:",
+    "sections": {
+      "general": {
+        "title": "1. Allgemeine Bestimmungen",
+        "clauses": [
+          "1.1. Diese Nutzungsvereinbarung (nachfolgend „Vereinbarung“) regelt das Verhältnis zwischen Stats.net (nachfolgend „Betreiber“) und dem Nutzer (nachfolgend „Nutzer“) bei der Nutzung von stats.net (nachfolgend „Website“).",
+          "1.2. Durch die Nutzung der Website bestätigt der Nutzer, die Bedingungen der Vereinbarung zur Kenntnis genommen zu haben und sie vollständig zu akzeptieren.",
+          "1.3. Der Betreiber behält sich das Recht vor, die Bedingungen der Vereinbarung jederzeit zu ändern. Änderungen treten mit ihrer Veröffentlichung in Kraft."
+        ]
+      },
+      "registration": {
+        "title": "2. Registrierung und Benutzerkonto",
+        "clauses": [
+          "2.1. Zur Nutzung der Website kann sich der Nutzer mit seiner E-Mail-Adresse und einem Passwort registrieren.",
+          "2.2. Der Nutzer ist für die Sicherheit seiner Zugangsdaten und alle über sein Konto ausgeführten Handlungen verantwortlich.",
+          "2.3. Der Betreiber ist berechtigt, das Konto des Nutzers bei einem Verstoß gegen die Bedingungen dieser Vereinbarung zu sperren oder zu löschen."
+        ]
+      },
+      "userRightsAndDuties": {
+        "title": "3. Rechte und Pflichten des Nutzers",
+        "rights": {
+          "title": "Der Nutzer ist berechtigt:",
+          "items": [
+            "Die Website bestimmungsgemäß zu nutzen",
+            "Kostenlose Inhalte der Website anzusehen",
+            "Den Kundendienst bei Fragen zur Funktion der Website zu kontaktieren",
+            "Sein Konto jederzeit zu löschen"
+          ]
+        },
+        "duties": {
+          "title": "Der Nutzer verpflichtet sich:",
+          "items": [
+            "Bei der Registrierung wahrheitsgemäße Angaben zu machen",
+            "Den Betrieb der Website nicht zu stören und keine Schadsoftware zu verwenden",
+            "Die Website nicht für illegale Aktivitäten zu nutzen",
+            "Keine Materialien zu veröffentlichen, die gegen die Gesetze der Russischen Föderation oder Brasiliens verstoßen",
+            "Nicht zu versuchen, unbefugt auf Daten anderer Nutzer zuzugreifen"
+          ]
+        }
+      },
+      "intellectualProperty": {
+        "title": "4. Geistiges Eigentum",
+        "clauses": [
+          "4.1. Alle auf der Website veröffentlichten Materialien, einschließlich Texte, Grafiken, Logos und Design, sind geistiges Eigentum des Betreibers.",
+          "4.2. Der Nutzer ist nicht berechtigt, Materialien der Website ohne schriftliche Genehmigung des Betreibers zu kopieren, zu verbreiten, zu verändern oder für kommerzielle Zwecke zu nutzen."
+        ]
+      },
+      "liability": {
+        "title": "5. Haftung",
+        "intro": "5.1. Der Betreiber haftet nicht für:",
+        "items": [
+          "Den Inhalt von Materialien, die Dritte auf der Website veröffentlichen",
+          "Verluste, die durch die Nutzung oder Nichtnutzbarkeit der Website entstehen",
+          "Störungen der Website durch Dritte oder höhere Gewalt",
+          "Die Richtigkeit der auf der Website bereitgestellten Prognosen und Analysen"
+        ],
+        "note": "5.2. Der Betreiber garantiert keinen unterbrechungs- oder fehlerfreien Betrieb der Website."
+      },
+      "confidentiality": {
+        "title": "6. Datenschutz",
+        "clauses": [
+          "6.1. Die Verarbeitung personenbezogener Daten richtet sich nach der",
+          "6.2. Der Betreiber ergreift angemessene Maßnahmen zum Schutz der Nutzerdaten, kann jedoch keine absolute Sicherheit bei der Übertragung von Informationen über das Internet garantieren."
+        ],
+        "privacyPolicyLink": " Datenschutzerklärung"
+      },
+      "final": {
+        "title": "7. Schlussbestimmungen",
+        "clauses": [
+          "7.1. Diese Vereinbarung unterliegt dem Recht der Russischen Föderation.",
+          "7.2. Alle Streitigkeiten werden durch Verhandlungen beigelegt. Kommt keine Einigung zustande, erfolgt die gerichtliche Klärung am Sitz des Betreibers.",
+          "7.3. Wird eine Bestimmung der Vereinbarung für unwirksam erklärt, bleiben die übrigen Bestimmungen in Kraft.",
+          "7.4. Zur Kontaktaufnahme mit dem Betreiber verwenden Sie:"
+        ],
+        "email": "support@stats.net"
+      }
+    }
+  },
+  "bonusesRules": {
+    "rulesTitle": "Regeln und Bedingungen für den Erhalt eines Bonus",
+    "rulesDescription": "Jeder Buchmacher legt eigene Anforderungen für den Erhalt und das Umsetzen von Boni fest. Alle Einzelheiten finden Sie auf der entsprechenden Seite der Website oder in der App des Buchmachers.",
+    "howToUseTitle": "So nutzen Sie Buchmacherboni richtig",
+    "howToUseDescription": "Es gibt keine eindeutige Strategie für Wetten mit Bonusguthaben. Es lässt sich lediglich empfehlen, Bonusgeld wie tatsächlich auf das Konto eingezahltes Geld zu behandeln. Ziel sollte es sein, die Umsatzbedingungen zu erfüllen und die Prämie auf das Hauptguthaben zu übertragen. Wenn Sie jedoch glauben, die Bedingungen nicht erfüllen zu können, nutzen Sie das virtuelle Geld lediglich, um Sportwetten zu üben und die Wettregeln sowie die Oberfläche des Buchmachers kennenzulernen.",
+    "howToWageringTitle": "So erfüllen Sie Umsatzbedingungen und zahlen Bonusguthaben aus",
+    "howToWageringDescription": "Bonusgeld kann nicht unmittelbar nach Erhalt ausgezahlt werden. Zunächst müssen die Umsatzbedingungen des jeweiligen Buchmachers erfüllt werden.",
+    "wageringStepsTitle": "So erfüllen Sie die Bonus-Umsatzbedingungen:",
+    "wageringSteps": [
+      "Lesen Sie die Umsatzbedingungen auf der Aktionsseite.",
+      "Platzieren Sie Wetten, bis alle Anforderungen des Buchmachers erfüllt sind.",
+      "Warten Sie auf die Übertragung der Boni auf das Hauptguthaben und beantragen Sie die Auszahlung der Gewinne."
+    ],
+    "wageringNote": "Achten Sie darauf, dass Ihr Kontoguthaben den Mindestauszahlungsbetrag des Buchmachers übersteigt.",
+    "refusalReasonsTitle": "Warum Buchmacher die Gutschrift von Boni ablehnen können",
+    "refusalReasonsDescription": "Die Gutschrift einer Prämie kann aus mehreren Gründen verweigert werden:",
+    "refusalReasons": [
+      "Es wurde festgestellt, dass der Spieler bereits beim Buchmacher registriert war.",
+      "Bei der Registrierung oder Einzahlung wurde keine Zustimmung zum Erhalt des Bonus erteilt (in der Regel muss das entsprechende Kontrollkästchen aktiviert werden).",
+      "Der Nutzer versucht, die Prämie erneut über dasselbe Konto zu erhalten.",
+      "Der Kunde hat die Aktionsbedingungen nicht erfüllt."
+    ],
+    "refusalNote": "Wenden Sie sich an den Kundendienst des Buchmachers, um den Grund für die verweigerte Bonusgutschrift zu erfahren."
+  },
+  "ourTeam": {
+    "title": "Unser Team",
+    "description": "Professionelle Analysten und Experten.",
+    "aboutLink": "Über unser Team",
+    "detailsLabel": "DAS PREDICTIQ-TEAM",
+    "closeLabel": "Schließen",
+    "moreLabel": "Mehr erfahren",
+    "items": [
+      {
+        "title": "Erfahrene Analysten",
+        "description": "Über 5 Jahre Erfahrung in der Analyse großer Datenmengen im Sport.",
+        "details": "Unser Team vereint Fachleute für Sportstatistik und quantitative Analyse. Prognosen werden anhand verfügbarer Fakten bewertet, nicht nur anhand subjektiver Eindrücke vom Spiel."
+      },
+      {
+        "title": "Geprüfte Statistiken",
+        "description": "Wir nutzen zuverlässige Datenquellen.",
+        "details": "Wir arbeiten nur mit geprüften Quellen: offiziellen Spielberichten, statistischen Datenbanken und Daten aus Sportmedien. Alle Zahlen werden vor der Verwendung in den Modellen abgeglichen."
+      },
+      {
+        "title": "Individueller Ansatz",
+        "description": "Jeder Prognose geht eine eingehende Spielanalyse voraus.",
+        "details": "Es gibt keine allgemeingültigen Prognosen. Für jedes Spiel berücksichtigen wir Mannschaftsform, Aufstellungen, Motivation, direkte Duelle und weitere Faktoren, die den Spielausgang beeinflussen."
+      },
+      {
+        "title": "Experten-Support",
+        "description": "Immer im Austausch mit unseren Abonnenten.",
+        "details": "Unser Team ist offen für den Austausch: Wir beantworten Fragen von Abonnenten, erklären unsere Prognosen und prüfen strittige Situationen. Sie können jederzeit mit einer Rückmeldung rechnen."
+      }
+    ]
+  },
+  "howToChooseBookmaker": {
+    "title": "So wählen Sie einen Buchmacher für Online-Sportwetten aus",
+    "criteria": [
+      {
+        "title": "Lizenz",
+        "description": "Auf dem russischen Wettmarkt gibt es mehr als 20 legale Unternehmen, die seit mindestens mehreren Jahren tätig sind. Bei der Wahl zwischen einem neuen und einem etablierten Buchmacher sollte daher letzterer bevorzugt werden. Zudem sollte man nur legale Buchmacher nutzen, die vom Föderalen Steuerdienst Russlands reguliert werden. So sind Sie vor Betrug geschützt und können auch bei höherer Gewalt aufseiten des Buchmachers Ihr Geld erhalten."
+      },
+      {
+        "title": "Sportarten",
+        "description": "Als angemessen gelten mindestens 20–25 Sportarten im Vorab-Wettangebot und mehrere Spielklassen (Ligen) je Sportart und Land. Wichtig sind alle großen Disziplinen: Fußball, Eishockey, Basketball, Volleyball, Tennis, MMA und E-Sport. Führende Buchmacher bieten auch weniger verbreitete Sportarten wie Gaelic Football, Curling und Golf an."
+      },
+      {
+        "title": "Live-Wetten",
+        "description": "Live-Wetten sind fast so beliebt wie Vorab-Wetten. Daher sind ein umfangreiches Live-Angebot mit hohen Quoten und wettbewerbsfähigen Wettmärkten wichtig. Führende Buchmacher bieten mehr als 90% der Vorab-Spiele auch live an und stellen Funktionen wie Infografiken, Liveticker und Videostreams bereit. Ein weiteres Kriterium ist die Annahmegeschwindigkeit von Live-Wetten. Als guter Richtwert gelten höchstens 5–7 Sekunden."
+      },
+      {
+        "title": "Quoten",
+        "description": "Dies ist eine zentrale Kennzahl, die sich insbesondere langfristig direkt auf die Rentabilität des Spielers auswirkt. Quoten werden üblicherweise anhand der Buchmachermarge bewertet, also der Provision, die der Buchmacher bei jeder Wette einbehält. Bei Top-Spielen der wichtigsten Sportarten gilt eine Marge von etwa 2–3% als normal."
+      },
+      {
+        "title": "Spielübertragungen",
+        "description": "Spiele live auf der Website oder in der App des Buchmachers ansehen zu können, ist besonders für Live-Wetter wichtig. Übertragungen ermöglichen eine bessere Einschätzung der Chancen eines Sportlers oder Teams und schnellere Reaktionen auf Veränderungen im Spiel. Achten Sie bei der Wahl des Buchmachers auf die Häufigkeit der Übertragungen und die Sendeverzögerung."
+      },
+      {
+        "title": "Einsatzlimits",
+        "description": "Buchmacher begrenzen die Einsatzhöhe. Je größer die Spanne, desto flexibler können Spieler ihre Einsätze variieren. Als üblich gelten ein Mindesteinsatz von 50–100 Rubel und ein Höchsteinsatz von 500.000 Rubel oder mehr. Häufig gelten variable Höchsteinsätze, bei denen der zulässige Betrag vom konkreten Ausgang abhängt."
+      },
+      {
+        "title": "Zahlungssysteme",
+        "description": "Verschiedene Ein- und Auszahlungsmöglichkeiten sind ein weiterer wichtiger Komfortfaktor. Führende Buchmacher bieten die gängigen Zahlungsarten an: Online-Geldbörsen, Bankkarten, Überweisungen, Internetdienste, mobile Zahlungen und Bareinzahlungen in eigenen Filialen oder bei Partnern."
+      },
+      {
+        "title": "Support-Hotline",
+        "description": "Der Kundendienst ist wichtig, um Streitfragen zu klären oder Regeln und Besonderheiten des Buchmachers zu verstehen. Je mehr Kontaktmöglichkeiten bestehen, desto besser. Die meisten Buchmacher bieten Online-Chat, Hotline und E-Mail an."
+      },
+      {
+        "title": "Boni",
+        "description": "Registrierungsboni und Aktionen unterstützen sowohl Einsteiger als auch erfahrene Kunden bei ihrer Wettaktivität. Willkommensboni ermöglichen es, das Guthaben zu erhöhen und größere Einsätze zu tätigen, ohne eigene Mittel zu riskieren. Achten Sie auch auf Treueprogramme, bei denen aktive Spieler Punkte sammeln. Diese können später gegen Geld, Gratiswetten und weitere Prämien eingetauscht werden."
+      }
+    ]
+  },
+  "bestOdds": {
+    "title": "Partnerplattformen",
+    "subtitle": "Vergleichen Sie die Funktionen von Sportdiensten. Informationen zur Zusammenarbeit werden nach Bestätigung der Bedingungen des Partnerprogramms veröffentlicht.",
+    "items": [
+      {
+        "id": "1xbet",
+        "name": "1xBet",
+        "odds": "1.72"
+      },
+      {
+        "id": "bet365",
+        "name": "bet365",
+        "odds": "1.68"
+      },
+      {
+        "id": "winline",
+        "name": "Winline",
+        "odds": "1.66"
+      },
+      {
+        "id": "pari",
+        "name": "PARI",
+        "odds": "1.64"
+      }
+    ]
+  },
+  "forecastsCreationSteps": {
+    "title": "Wie wir Prognosen erstellen",
+    "description": "Von der Datenerfassung bis zu präzisen Prognosen – ein transparenter Prozess.",
+    "detailsLabel": "Details zum Schritt",
+    "closeLabel": "Schließen",
+    "stepLabel": "Schritt",
+    "moreLabel": "Mehr über diesen Schritt",
+    "ofLabel": "von",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Datenerfassung",
+        "description": "Statistiken, Aufstellungen, Mannschaftsform, direkte Duelle und weitere Faktoren",
+        "details": "Wir erfassen Ergebnisse, Leistungskennzahlen von Heim- und Auswärtsspielen, direkte Duelle und verfügbare Aufstellungsinformationen. Bei unvollständigen Daten weisen wir auf Einschränkungen hin und stellen Unbestätigtes nicht als Tatsache dar."
+      },
+      {
+        "number": "02",
+        "title": "KI-Analyse",
+        "description": "Unsere Modelle analysieren Tausende Parameter",
+        "details": "Das Modell vergleicht Spielmerkmale, schätzt Ereigniswahrscheinlichkeiten und erkennt mögliche Abweichungen von der Markteinschätzung. Alle Schlussfolgerungen bleiben probabilistisch."
+      },
+      {
+        "number": "03",
+        "title": "Expertenbewertung",
+        "description": "Überprüfung und Anpassung durch unsere Analysten",
+        "details": "Unsere Analysten prüfen die Richtigkeit der Daten und die Plausibilität der Prognose, berücksichtigen die Aufstellungen und veröffentlichen unbestätigte Schlussfolgerungen nicht ohne entsprechende Hinweise."
+      },
+      {
+        "number": "04",
+        "title": "Veröffentlichung",
+        "description": "Nur die besten Prognosen mit ausführlicher Begründung",
+        "details": "Jede veröffentlichte Prognose enthält das Spiel, den gewählten Wettmarkt, die Quote und eine Begründung. Nach Spielende wird das Ergebnis nach vorab festgelegten Regeln abgerechnet."
+      }
+    ]
+  },
+  "hero": {
+    "titleStart": "Sportprognosen mit Argumenten und",
+    "titleEnd": "realen Daten",
+    "description": "Professionelle Analysen, Statistiken und ein tiefes Verständnis des Spiels – nur überprüfte und fundierte Schlussfolgerungen.",
+    "primaryCta": "Prognose erhalten",
+    "secondaryCta": "Wie funktioniert es?",
+    "features": [
+      {
+        "icon": "target",
+        "label": "Nur geprüfte Spiele"
+      },
+      {
+        "icon": "chart",
+        "label": "Echte Statistiken"
+      },
+      {
+        "icon": "headset",
+        "label": "24/7-Support"
+      },
+      {
+        "icon": "analytics",
+        "label": "Professionelle Analysen"
+      }
+    ],
+    "matchCard": {
+      "label": "Top-Spiel für die Prognose",
+      "date": "11. Juni 2024 • 22:00",
+      "league": "England. Premier League",
+      "homeTeam": "Manchester City",
+      "awayTeam": "Arsenal",
+      "predictionLabel": "Unsere Prognose",
+      "predictionText": "Sieg Manchester City und über 2,5 Tore",
+      "odds": "1.72",
+      "note": "Statistiken zeigen, dass Manchester City bei Heimspielen von Arsenal 2–3 Tore pro Spiel erzielt",
+      "cta": "Prognose ansehen"
+    },
+    "bottomStats": [
+      {
+        "icon": "predictions",
+        "number": "1200+",
+        "label": "Geprüfte Prognosen insgesamt"
+      },
+      {
+        "icon": "success",
+        "number": "68%",
+        "label": "Durchschnittliche Trefferquote der Prognosen"
+      },
+      {
+        "icon": "championships",
+        "number": "6",
+        "label": "Top-Ligen"
+      },
+      {
+        "icon": "support",
+        "number": "24/7",
+        "label": "Spieler-Support"
+      }
+    ]
+  },
+  "forecastsAbout": {
+    "sections": [
+      {
+        "id": "intro",
+        "title": "Fußballprognosen der Experten von Online-Bookmakers.com",
+        "content": "Fußballprognosen sind erfolgreich, wenn die Spielanalyse auf fundierten und präzisen Auswertungen beruht. Auf Online-Bookmakers.com veröffentlichen erfahrene Experten täglich Fußballprognosen. Wir stellen nützliche Informationen bereit, die zu guten Ergebnissen bei Online-Wetten beitragen sollen. Alle Fußballanalysen sind kostenlos und für jeden Nutzer unserer Website zugänglich."
+      },
+      {
+        "id": "problem",
+        "title": "",
+        "content": "Fußballfans, die nicht bei Buchmachern wetten, versuchen aus rein sportlichem Interesse stets, den Endstand der interessantesten Spiele vorherzusagen. Unerfahrene Wettspieler hingegen versuchen, Fußballergebnisse zu erraten, und setzen dabei echtes Geld aufs Spiel. Beide Gruppen machen Fehler."
+      }
+    ],
+    "highlightText": "Sich mit Fußball auszukennen und auf das Ergebnis des WM-Finales zu wetten, ist das eine. Hochwertige Prognosen zu erstellen, ist etwas ganz anderes.",
+    "approachTitle": "So arbeiten professionelle Analysten",
+    "approachDescription": "Professionelle Analysten kennen das Geheimnis, wie man Buchmacher langfristig schlagen kann. Es liegt in der eingehenden Analyse statistischer Daten und der Berücksichtigung zahlreicher Begleitfaktoren, die das Ergebnis eines Sportereignisses beeinflussen können.",
+    "approachItems": [
+      {
+        "title": "Statistikdatenbank",
+        "description": "Arbeit mit einer umfangreichen eigenen Fußballstatistikdatenbank und nicht öffentlichen Datenquellen."
+      },
+      {
+        "title": "xG-Modell",
+        "description": "Erstellung eines präzisen xG-Modells (expected goals, erwartete Tore), um den Leistungsstand einer Fußballmannschaft objektiv zu bewerten."
+      },
+      {
+        "title": "Individuelle Leistungskennzahlen",
+        "description": "Verarbeitung von Informationen zu individuellen Spielerleistungen und saisonalen Besonderheiten von Fußballligen."
+      },
+      {
+        "title": "Quotenüberwachung",
+        "description": "Kontinuierliche Überwachung der Quotenbewegungen bei Buchmachern."
+      }
+    ],
+    "factorsTitle": "Was Experten bei der Erstellung von Prognosen berücksichtigen",
+    "factorsItems": [
+      "Spielstärke der Gegner",
+      "Aktueller Zustand der Teams",
+      "Historie der Begegnungen zwischen den gegnerischen Vereinen",
+      "Heim- und Auswärtsfaktor",
+      "Individuelle Leistungen der Schlüsselspieler",
+      "Motivation für das jeweilige Spiel",
+      "Saisonale Faktoren und Wetterbedingungen"
+    ],
+    "advantageSections": [
+      {
+        "title": "Kostenlose Fußballprognosen oder eigene Analyse?",
+        "content": "Die Gewinnwahrscheinlichkeit einer Wette steigt um ein Vielfaches, wenn die Vorab-Prognose hochwertig ist. Sparen Sie nicht an der Zeit für sorgfältige Analysen. Das Ergebnis lohnt sich!"
+      },
+      {
+        "title": "Warum Sie unseren Prognosen vertrauen können",
+        "content": "Was aber ist mit Einsteigern, die große Mengen statistischer Daten nicht verarbeiten und zahlreiche Begleitfaktoren nicht berücksichtigen können? Die Antwort liegt auf der Hand: die kostenlosen Prognosen auf Online-Bookmakers.com nutzen."
+      }
+    ],
+    "advantageItems": [
+      {
+        "title": "Langjährige Erfahrung",
+        "description": "Erfahrung von Experten, die seit 2001 in der Wettbranche tätig sind."
+      },
+      {
+        "title": "Umfangreiche Statistikdatenbank",
+        "description": "Die praktisch den gesamten weltweiten Fußball abdeckt."
+      },
+      {
+        "title": "Gezielte Spezialisierung",
+        "description": "Eine Fußballabteilung, die sich ausschließlich auf diese Sportart konzentriert."
+      }
+    ],
+    "disclaimer": "Keine Fußballprognose vor dem Spiel, auch wenn sie von Profis erstellt wurde, ist eine 100%ige Gewinngarantie. Eine umfassende Analyse statistischer Informationen erhöht lediglich die Wahrscheinlichkeit eines Wettgewinns und kann als Grundlage für eigene Schlussfolgerungen dienen. Die besten Fußballwetten werden anhand des Verhältnisses von Risiko und möglichem Gewinn ausgewählt. Dieser Ansatz ist langfristig optimal und ermöglicht es, mit Wetten echtes Geld zu verdienen. Betreiben Sie solides Bankroll-Management, spielen Sie nicht mit geliehenem Geld und schätzen Sie mögliche Risiken realistisch ein.",
+    "footballFeaturesTitle": "Besonderheiten von Fußball als Wettsport",
+    "footballFeaturesDescription": "Bei Fußballwetten sind die Besonderheiten zu berücksichtigen, die diese Sportart von anderen unterscheiden:",
+    "footballFeatures": [
+      {
+        "title": "Wenige Tore",
+        "description": "Im Durchschnitt fallen pro Spiel 2–3 Tore. Jedes Tor beeinflusst den Ausgang erheblich. Außenseiter gewinnen häufig: Ein Tor zu erzielen und keines zu kassieren, kann für einen Sieg ausreichen."
+      },
+      {
+        "title": "Einfluss der Schiedsrichter",
+        "description": "Schiedsrichterentscheidungen gehören zu den umstrittensten Themen im Fußball. Ständige Pfiffe können den Spielfluss zerstören, das Tempo unterbrechen und den Favoriten behindern."
+      },
+      {
+        "title": "Wetterabhängigkeit",
+        "description": "Hitze, Regen, Schnee und Wind beeinflussen das Spiel. Auch der Zustand des Rasens spielt eine wichtige Rolle."
+      },
+      {
+        "title": "Spielmanipulation",
+        "description": "Im Fußball ist am meisten Geld im Spiel, weshalb Spielmanipulationen häufiger vorkommen als in anderen Sportarten."
+      },
+      {
+        "title": "Heimvorteil",
+        "description": "Alle Sportler zeigen zu Hause bessere Leistungen. In Südamerika und Afrika ist der Heimvorteil deutlich größer als in Europa, Asien und Nordamerika."
+      },
+      {
+        "title": "VAR-System",
+        "description": "Die Einführung des VAR hat Fußballwetten verändert. Mehr Tore werden aberkannt, die Zahl der Elfmeter ist gestiegen, und Schiedsrichter lassen deutlich länger nachspielen."
+      }
+    ]
+  },
+  "forecastsHero": {
+    "title": "Fußballprognosen",
+    "description": "In diesem Bereich finden Sie die neuesten Fußballwettprognosen unserer Experten. Auf der Spielseite finden Sie die Analyse und die besten Wettoptionen."
+  },
+  "footer": {
+    "sections": [
+      {
+        "title": "Navigation",
+        "links": [
+          {
+            "label": "Startseite"
+          },
+          {
+            "label": "Nachrichten"
+          },
+          {
+            "label": "Prognosen"
+          },
+          {
+            "label": "Ergebnisse"
+          },
+          {
+            "label": "Boni"
+          }
+        ]
+      },
+      {
+        "title": "Rechtliche Informationen",
+        "links": [
+          {
+            "label": "Datenschutzerklärung"
+          },
+          {
+            "label": "Cookie-Richtlinie"
+          },
+          {
+            "label": "Nutzungsbedingungen"
+          }
+        ]
+      }
+    ],
+    "copyright": "Football Stats. Alle Rechte vorbehalten."
+  },
+  "header": {
+    "menuItems": {
+      "home": "Startseite",
+      "forecasts": "Prognosen",
+      "results": "Statistiken",
+      "broadcasts": "Übertragungen",
+      "partners": "Partner",
+      "about": "Über uns",
+      "news": "Blog"
+    },
+    "authButton": "Anmelden",
+    "mobileMenuAriaLabel": "Menü öffnen",
+    "closeMenuAriaLabel": "Menü schließen",
+    "profileAriaLabel": "Benutzerprofil"
+  },
+  "notFound": {
+    "errorCode": "404",
+    "title": "Seite nicht gefunden",
+    "description": "Die Seite wurde möglicherweise verschoben oder Sie haben eine falsche Adresse eingegeben.",
+    "homeButton": "Zur Startseite"
+  },
+  "featuredMatches": {
+    "title": "Im Fokus"
+  },
+  "news": {
+    "title": " Sportnachrichten",
+    "link": "Link"
+  },
+  "standingsTable": {
+    "title": " Tabelle",
+    "ariaLabel": "Liga auswählen"
+  },
+  "cookieConsent": {
+    "title": "🍪 Wir verwenden Cookies",
+    "description": "Wir verwenden Cookies, um die Funktion der Website zu verbessern, den Datenverkehr zu analysieren und Inhalte zu personalisieren. Durch die weitere Nutzung unserer Website erklären Sie sich einverstanden mit unserer ",
+    "privacyPolicyLink": "Datenschutzerklärung",
+    "acceptButton": "Alle akzeptieren",
+    "rejectButton": "Nur notwendige"
+  },
+  "bonusesHero": {
+    "title": "Buchmacherboni",
+    "description": "Buchmacher möchten möglichst viele Spieler gewinnen. Daher verbessern sie ihre Funktionen, starten umfangreiche Werbekampagnen und bieten attraktive Boni an. Auf unserem Portal erfahren Sie, welche Buchmacherboni es gibt, wie man sie erhält, was Umsatzbedingungen sind und wie sie erfüllt werden."
+  },
+  "bonusesTypes": {
+    "title": "Arten von Buchmacherboni",
+    "description": "Prämien von Buchmachern lassen sich je nach Art des Erhalts und der Nutzung in mehrere Kategorien einteilen:",
+    "types": [
+      {
+        "name": "Gratiswette",
+        "description": "Die häufigste Bonusart: eine Gratiswette für die Registrierung, App-Installation oder Einzahlung. In der Regel bestehen keine Umsatzbedingungen für Gratiswetten; es genügt, sie einmal auf ein beliebiges Ereignis zu setzen und den Nettogewinn als Geschenk zu erhalten."
+      },
+      {
+        "name": "Einzahlungsbonus",
+        "description": "Wird neuen Kunden normalerweise bei der ersten, seltener bei späteren Einzahlungen gewährt. Die Prämie kann zwischen 10% und 500% des Einzahlungsbetrags liegen. Die Umsatzbedingungen variieren je nach Buchmacher und verlangen häufig Wetten in Höhe eines Mehrfachen der Einzahlung."
+      },
+      {
+        "name": "Cashback",
+        "description": "Rückerstattung eines Teils des Geldes auf das Kundenkonto bei Erfüllung bestimmter Bedingungen."
+      },
+      {
+        "name": "Wettversicherung",
+        "description": "Die Möglichkeit, bei einer verlorenen Wette das Geld oder einen Teil des Einsatzes zurückzuerhalten."
+      },
+      {
+        "name": "Erhöhte Quoten",
+        "description": "Dazu gehören höhere Gewinne für bestimmte Spiele oder Wettarten, 0% Marge, die Kombiwette des Tages und weitere Angebote mit erhöhten Quoten."
+      },
+      {
+        "name": "Geburtstagsgeschenk",
+        "description": "Eine besondere Prämie zum Geburtstag des Kunden."
+      }
+    ],
+    "loyaltyTitle": "Treueprogramm",
+    "loyaltyText": "Gesondert erwähnenswert sind Treueprogramme: kumulative Bonussysteme, in denen Spieler üblicherweise Punkte erhalten. Diese können gegen verschiedene Prämien eingetauscht werden. Um im Treueprogramm aufzusteigen, müssen möglichst viele Wetten platziert werden."
+  },
+  "matchesList": {
+    "upcomingTitle": "Kommende Spiele",
+    "pastTitle": "Vergangene Spiele",
+    "defaultTitle": "Spiele",
+    "emptyState": "Keine Spiele gefunden",
+    "selectAriaLabel": "Liga auswählen"
+  },
+  "bonusesList": {
+    "bonusAmountLabel": "Bonusbetrag",
+    "minOddsLabel": "Mindestquote",
+    "wageringLabel": "Umsatzbedingungen",
+    "termsButton": "Bonusbedingungen",
+    "warning": "18+ | Spielen Sie verantwortungsbewusst"
+  },
+  "loginForm": {
+    "title": "Bei Ihrem Konto anmelden",
+    "emailLabel": "E-Mail",
+    "emailPlaceholder": "example@mail.com",
+    "passwordLabel": "Passwort",
+    "passwordPlaceholder": "Passwort",
+    "submitButton": "Anmelden",
+    "submittingButton": "Anmeldung läuft...",
+    "registerLink": "Noch kein Konto? Registrieren"
+  },
+  "validation": {
+    "email": {
+      "required": "E-Mail-Adresse ist erforderlich",
+      "invalid": "Geben Sie eine gültige E-Mail-Adresse ein"
+    },
+    "password": {
+      "min": "Das Passwort muss mindestens 6 Zeichen enthalten",
+      "uppercase": "Das Passwort muss mindestens einen Großbuchstaben enthalten",
+      "digit": "Das Passwort muss mindestens eine Ziffer enthalten"
+    },
+    "name": {
+      "required": "Name ist erforderlich",
+      "min": "Der Name muss mindestens 2 Zeichen enthalten"
+    },
+    "confirmPassword": {
+      "required": "Die Passwortbestätigung ist erforderlich",
+      "match": "Die Passwörter stimmen nicht überein"
+    }
+  },
+  "registerForm": {
+    "title": "Registrierung",
+    "nameLabel": "Name",
+    "namePlaceholder": "Geben Sie Ihren Namen ein",
+    "emailLabel": "E-Mail",
+    "emailPlaceholder": "example@mail.com",
+    "passwordLabel": "Passwort",
+    "passwordPlaceholder": "Mindestens 6 Zeichen",
+    "confirmPasswordLabel": "Passwort bestätigen",
+    "confirmPasswordPlaceholder": "Passwort erneut eingeben",
+    "submitButton": "Registrieren",
+    "submittingButton": "Registrierung läuft...",
+    "loginLink": "Bereits ein Konto? Anmelden"
+  },
+  "reviewsHero": {
+    "title": "Buchmacherbewertungen",
+    "description": "Wir haben echte Spielerbewertungen legaler Buchmacher in Russland gesammelt. Erfahren Sie, welche Buchmacher Gewinne zuverlässig auszahlen, wie schnell der Support reagiert und wo sich eine Registrierung wirklich lohnt.",
+    "badge": "Redaktionell geprüft",
+    "ctaLabel": "Bewertung abgeben",
+    "stats": [
+      {
+        "number": "200+",
+        "label": "Geprüfte Buchmacher"
+      },
+      {
+        "number": "50 000+",
+        "label": "Spielerbewertungen"
+      },
+      {
+        "number": "24/7",
+        "label": "Moderation von Bewertungen"
+      },
+      {
+        "number": "10 Jahre",
+        "label": "Erfahrung mit Sportwetten"
+      }
+    ],
+    "highlights": [
+      {
+        "title": "Nur legale Buchmacher",
+        "description": "Wir veröffentlichen ausschließlich Bewertungen von Buchmachern mit einer Lizenz des Föderalen Steuerdienstes Russlands."
+      },
+      {
+        "title": "Keine manipulierten Bewertungen",
+        "description": "Alle Bewertungen werden manuell moderiert und auf Echtheit geprüft."
+      },
+      {
+        "title": "Echte Spielererfahrungen",
+        "description": "Wir schreiben keine Bewertungen im Auftrag von Buchmachern — nur Meinungen echter Kunden."
+      }
+    ]
+  },
+  "reviewsMethodology": {
+    "title": "So sammeln und prüfen wir Bewertungen",
+    "description": "Jede Bewertung auf unserem Portal wird manuell geprüft. Wir veröffentlichen keine Auftragsinhalte und löschen keine Kritik — nur bestätigte Meinungen echter Spieler.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Erfassung von Bewertungen",
+        "description": "Wir nehmen Bewertungen registrierter Nutzer über ein Formular auf der Website entgegen und sammeln auch Rückmeldungen in thematischen Communitys und auf Partnerplattformen."
+      },
+      {
+        "number": "02",
+        "title": "Überprüfung der Urheberschaft",
+        "description": "Vor der Veröffentlichung prüfen wir, ob der Verfasser tatsächlich beim genannten Buchmacher gespielt hat: Wir analysieren den Aktivitätsverlauf, das Registrierungsdatum und das Vorliegen bestätigter Daten."
+      },
+      {
+        "number": "03",
+        "title": "Inhaltsmoderation",
+        "description": "Bewertungen mit Beleidigungen, Werbung, falschen Tatsachen oder Aufrufen zu Gesetzesverstößen werden abgelehnt. Wir behalten sowohl positive als auch negative Meinungen bei."
+      },
+      {
+        "number": "04",
+        "title": "Veröffentlichung und Aktualisierung",
+        "description": "Nach der Prüfung wird die Bewertung abschließend redigiert und veröffentlicht. Ändert sich die Situation, kann der Verfasser seine Bewertung aktualisieren, und wir überprüfen die Informationen erneut."
+      }
+    ],
+    "note": "Wenn Sie der Meinung sind, dass eine Bewertung irrtümlich veröffentlicht wurde oder gegen die Regeln verstößt, schreiben Sie uns an support@stats.net. Wir werden die Veröffentlichung überprüfen."
+  },
+  "reviewsRating": {
+    "title": "Buchmacherrangliste nach Spielerbewertungen",
+    "description": "Die Durchschnittsbewertungen basieren auf allen in den letzten 12 Monaten veröffentlichten Bewertungen. Je mehr Bewertungen vorliegen, desto größer ist das Gewicht des Buchmachers in der Rangliste.",
+    "ratingLabel": "Bewertung",
+    "reviewsLabel": "Bewertungen",
+    "bookmakers": [
+      {
+        "rank": 1,
+        "name": "Winline",
+        "rating": 4.8,
+        "reviewsCount": 12480,
+        "summary": "Schnelle Auszahlungen, ein breites Wettangebot und einer der besten Live-Wettbereiche auf dem Markt."
+      },
+      {
+        "rank": 2,
+        "name": "Fonbet",
+        "rating": 4.7,
+        "reviewsCount": 11250,
+        "summary": "Russlands ältester legaler Buchmacher mit zuverlässigem Ruf und einem umfangreichen Netz von Wettannahmestellen."
+      },
+      {
+        "rank": 3,
+        "name": "1xStavka",
+        "rating": 4.6,
+        "reviewsCount": 9870,
+        "summary": "Eine riesige Auswahl an Ereignissen, hohe Quoten und eine benutzerfreundliche mobile App."
+      },
+      {
+        "rank": 4,
+        "name": "Liga Stavok",
+        "rating": 4.5,
+        "reviewsCount": 8320,
+        "summary": "Großzügige Boni, hochwertige Analysen und ein stabiler Plattformbetrieb."
+      },
+      {
+        "rank": 5,
+        "name": "Leon",
+        "rating": 4.4,
+        "reviewsCount": 7150,
+        "summary": "Gute Quoten bei Top-Ereignissen und ein praktisches Treueprogramm."
+      }
+    ]
+  },
+  "reviewsList": {
+    "title": "Spielerbewertungen",
+    "description": "Echte Meinungen von Kunden legaler Buchmacher in Russland. Wir veröffentlichen positive und negative Bewertungen — ohne Zensur oder Manipulation.",
+    "verifiedLabel": "Verifiziert",
+    "emptyState": "Noch keine Bewertungen. Seien Sie der Erste!"
+  },
+  "reviewsLeaveForm": {
+    "title": "Bewertung abgeben",
+    "description": "Teilen Sie Ihre Erfahrungen mit einem Buchmacher. Wir veröffentlichen positive und negative Bewertungen — ohne Moderation im Auftrag Dritter.",
+    "nameLabel": "Ihr Name",
+    "namePlaceholder": "Zum Beispiel Alexey M.",
+    "bookmakerLabel": "Buchmacher",
+    "bookmakerPlaceholder": "Buchmacher auswählen",
+    "otherBookmakerLabel": "Name des Buchmachers",
+    "otherBookmakerPlaceholder": "Namen eingeben",
+    "ratingLabel": "Ihre Bewertung",
+    "textLabel": "Bewertungstext",
+    "textPlaceholder": "Berichten Sie über Ihre Erfahrungen: Wie lange spielen Sie schon, wie funktionieren Auszahlungen, wie reagiert der Support ...",
+    "submitButton": "Bewertung senden",
+    "disclaimer": "Indem Sie auf „Senden“ klicken, stimmen Sie der Datenschutzerklärung zu."
+  }
+}

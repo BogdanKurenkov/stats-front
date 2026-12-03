@@ -10,7 +10,7 @@ const nextConfig: NextConfig = {
     },
   },
   i18n: {
-    locales: ["pt", "en", "es", "ru"],
+    locales: ["pt", "en", "es", "fr", "de"],
     defaultLocale: "pt",
     localeDetection: false,
   },

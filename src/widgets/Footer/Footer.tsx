@@ -1,4 +1,4 @@
-import type { FC } from "react";
+import type { FC, SVGProps } from "react";
 
 import { Container, Logo } from "@/shared";
 
@@ -25,41 +25,39 @@ import {
   SocialList,
 } from "./Footer.styled";
 
-import { Instagram, Send, Youtube } from "lucide-react";
+import { Instagram, Send } from "lucide-react";
 
-const VkIcon: FC<{ size?: number }> = ({ size = 20 }) => (
+export const WhatsAppIcon: FC<SVGProps<SVGSVGElement>> = (props) => (
   <svg
-    width={size}
-    height={size}
-    viewBox="0 0 24 24"
-    fill="currentColor"
     xmlns="http://www.w3.org/2000/svg"
-  >
-    <path d="M13.162 18.994c.609 0 .858-.406.851-.915-.031-1.917.714-2.949 2.059-1.604 1.488 1.488 1.796 2.519 3.603 2.519h3.2c.808 0 1.126-.26 1.126-.668 0-.863-1.421-2.386-2.625-3.504-1.686-1.565-1.765-1.602-.313-3.486 1.801-2.339 4.157-5.336 2.073-5.336h-3.981c-.772 0-.828.435-1.103 1.083-.995 2.347-2.886 5.387-3.604 4.922-.751-.485-.407-2.406-.35-5.261.015-.754.011-1.271-1.141-1.539-.629-.145-1.241-.205-1.809-.205-2.273 0-3.841.953-2.95 1.119 1.571.293 1.42 3.692 1.054 5.16-.638 2.556-3.036-2.024-4.035-4.305-.241-.548-.315-.974-1.175-.974H.831c-.492 0-.787.16-.787.516 0 .602 2.96 6.72 5.786 9.77 2.756 2.975 5.48 2.708 7.332 2.708z" />
-  </svg>
-);
-
-const TiktokIcon: FC<{ size?: number }> = ({ size = 20 }) => (
-  <svg
-    width={size}
-    height={size}
+    width="24"
+    height="24"
     viewBox="0 0 24 24"
     fill="none"
     stroke="currentColor"
     strokeWidth="2"
     strokeLinecap="round"
     strokeLinejoin="round"
+    aria-hidden="true"
+    {...props}
   >
-    <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+    <path d="M3 21l1.65-4.95A8.96 8.96 0 0 1 3 12a9 9 0 1 1 9 9 8.96 8.96 0 0 1-4.05-.95L3 21z" />
+    <path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 1a5.5 5.5 0 0 1-2-2l1-1-1-2-1.5 1z" />
   </svg>
 );
 
 const SOCIAL_LINKS = [
-  { label: "ВКонтакте", href: "https://vk.com", icon: VkIcon },
-  { label: "Telegram", href: "https://t.me", icon: Send },
-  { label: "YouTube", href: "https://youtube.com", icon: Youtube },
-  { label: "Instagram", href: "https://instagram.com", icon: Instagram },
-  { label: "TikTok", href: "https://tiktok.com", icon: TiktokIcon },
+  { label: "Telegram", href: "https://t.me/predictiq_oficial", icon: Send },
+  {
+    label: "WhatsApp",
+    href: "https://wa.me/5511999999999",
+    icon: WhatsAppIcon,
+  },
+  {
+    label: "Instagram",
+    href: "https://www.instagram.com/predictiq_official?lqvp=MWo4bHlib2g1cm90eg%3D%3D&utm_source=qr",
+    icon: Instagram,
+  },
 ];
 
 const currentYear = new Date().getFullYear();
@@ -72,8 +70,8 @@ export const Footer: FC = () => {
           <LogoWrapper>
             <Logo />
             <Description>
-              Профессиональная аналитика спортивных событий, точные прогнозы и
-              актуальная статистика для универсальных решений.
+              Спортивные прогнозы, статистика и трансляции — всё для
+              осмысленного анализа матчей.
             </Description>
           </LogoWrapper>
           <SocialList>
@@ -152,7 +150,7 @@ export const Footer: FC = () => {
       <Container>
         <FooterBottom>
           <Copyright size="sm">
-            © {currentYear} Football Stats. Все права защищены.
+            © {currentYear} PREDICTIQ. Все права защищены.
           </Copyright>
           <Disclaimer size="sm">
             18+ · Играйте ответственно · Только для совершеннолетних

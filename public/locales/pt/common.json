@@ -1,315 +1,517 @@
 {
+  "matchResults": {
+    "leagues": {
+      "epl": "Premier League",
+      "laliga": "La Liga",
+      "seriea": "Serie A",
+      "bundesliga": "Bundesliga",
+      "ligue1": "Ligue 1",
+      "brazil": "Brasil",
+      "argentina": "Argentina",
+      "libertadores": "Libertadores"
+    },
+    "countries": {
+      "england": "Inglaterra",
+      "spain": "Espanha",
+      "italy": "Itália",
+      "germany": "Alemanha",
+      "france": "França",
+      "brazil": "Brasil",
+      "argentina": "Argentina",
+      "southAmerica": "América do Sul"
+    },
+    "teams": {
+      "liverpool": "Liverpool",
+      "chelsea": "Chelsea",
+      "atletico": "Atlético",
+      "sevilla": "Sevilla",
+      "juventus": "Juventus",
+      "bologna": "Bolonha",
+      "leipzig": "Leipzig",
+      "dortmund": "Borussia Dortmund",
+      "psg": "PSG",
+      "lyon": "Lyon"
+    },
+    "results": {
+      "title": "Resultados dos jogos",
+      "subtitle": "Prévia curta de partidas encerradas. Todos os resultados, tabelas e xG estão em «Estatísticas».",
+      "filterText": "Exemplo histórico · janeiro de 2024 · não são resultados atuais",
+      "filterBtn": "Filtrar por liga",
+      "matchCenter": "Ir para o centro de jogos",
+      "mobileResultLabel": "Resultado no tempo regulamentar",
+      "detailsBtn": "Detalhes →",
+      "table": {
+        "date": "Data",
+        "tournament": "Torneio",
+        "match": "Jogo",
+        "score": "Placar"
+      }
+    },
+    "leagueFilter": {
+      "all": "Todas as ligas",
+      "placeholder": "Escolha uma liga",
+      "reset": "Redefinir"
+    }
+  },
+  "upcomingMatches": {
+    "filters": {
+      "all": "Todas as ligas",
+      "epl": "Premier League",
+      "laliga": "La Liga",
+      "seriea": "Serie A",
+      "bundesliga": "Bundesliga",
+      "ligue1": "Ligue 1",
+      "brazil": "Brasil",
+      "argentina": "Argentina",
+      "libertadores": "Libertadores"
+    },
+    "leagues": {
+      "epl": "Premier League",
+      "laliga": "La Liga",
+      "seriea": "Serie A",
+      "bundesliga": "Bundesliga",
+      "ligue1": "Ligue 1",
+      "brazil": "Brasil",
+      "argentina": "Argentina",
+      "libertadores": "Libertadores"
+    },
+    "countries": {
+      "england": "Inglaterra",
+      "spain": "Espanha",
+      "italy": "Itália",
+      "germany": "Alemanha",
+      "france": "França",
+      "brazil": "Brasil",
+      "argentina": "Argentina",
+      "southAmerica": "América do Sul"
+    },
+    "teams": {
+      "manCity": "Manchester City",
+      "arsenal": "Arsenal",
+      "chelsea": "Chelsea",
+      "everton": "Everton",
+      "tottenham": "Tottenham",
+      "astonVilla": "Aston Villa",
+      "liverpool": "Liverpool",
+      "brighton": "Brighton",
+      "realMadrid": "Real Madrid",
+      "barcelona": "Barcelona",
+      "atletico": "Atlético",
+      "sevilla": "Sevilla",
+      "villarreal": "Villarreal",
+      "valencia": "Valência",
+      "inter": "Inter",
+      "milan": "Milan",
+      "juventus": "Juventus",
+      "napoli": "Napoli",
+      "roma": "Roma",
+      "lazio": "Lazio",
+      "bayern": "Bayern",
+      "dortmund": "Borussia Dortmund",
+      "leipzig": "Leipzig",
+      "leverkusen": "Leverkusen",
+      "stuttgart": "Stuttgart",
+      "frankfurt": "Eintracht",
+      "psg": "PSG",
+      "marseille": "Marselha",
+      "lyon": "Lyon",
+      "monaco": "Mônaco",
+      "flamengo": "Flamengo",
+      "palmeiras": "Palmeiras",
+      "corinthians": "Corinthians",
+      "saoPaulo": "São Paulo",
+      "bocaJuniors": "Boca Juniors",
+      "riverPlate": "River Plate",
+      "fluminense": "Fluminense",
+      "penarol": "Peñarol"
+    },
+    "mainCard": {
+      "title": "Próximos jogos",
+      "subtitle": "Próximos confrontos e acesso à seção de transmissões",
+      "action": "Central de jogos ↗"
+    },
+    "table": {
+      "date": "Data",
+      "match": "Jogo",
+      "leagueCountry": "Liga / País",
+      "broadcast": "Transmissão"
+    },
+    "watch": "Assistir transmissão",
+    "pagination": "Mostrando {shown} de {total} · demo",
+    "sideCard": {
+      "title": "Ligas populares",
+      "subtitle": "Escolha um campeonato para ver os jogos"
+    },
+    "matchesCount": "{count} jogos",
+    "note": "Partidas e cotações de demonstração retiradas da referência de design; datas, odds e disponibilidade de vídeo não foram confirmadas. A transmissão real não está conectada."
+  },
   "partners": {
     "approach": {
-      "titleStart": "Сначала",
-      "titleHighlight": "информация.",
-      "titleEnd": "Потом решение.",
-      "subtitle": "Мы не обещаем «верные ставки» и не рекомендуем площадку только из-за бонуса. Сравнивайте правила самостоятельно и выбирайте только доступные вам сервисы.",
+      "titleStart": "Primeiro",
+      "titleHighlight": "a informação.",
+      "titleEnd": "Depois, a decisão.",
+      "subtitle": "Não prometemos apostas certas nem recomendamos uma plataforma apenas por causa de um bónus. Compare as regras por si e escolha apenas serviços que estejam disponíveis para si.",
       "list": [
-        "Проверяйте юридический статус площадки в своей стране",
-        "Читайте условия регистрации и возможных предложений",
-        "Устанавливайте личные лимиты и учитывайте риск потерь",
-        "Отделяйте аналитические прогнозы от рекламы"
+        "Verifique a situação legal da plataforma no seu país",
+        "Leia as condições de registo e de eventuais ofertas",
+        "Defina limites pessoais e tenha em conta o risco de perdas",
+        "Distinga os prognósticos analíticos da publicidade"
       ]
     },
     "steps": {
-      "kicker": "ТРИ ПРОСТЫХ ШАГА",
-      "titleStart": "Как",
-      "titleHighlight": "ориентироваться?",
+      "kicker": "TRÊS PASSOS SIMPLES",
+      "titleStart": "Como",
+      "titleHighlight": "orientar-se?",
       "items": [
         {
-          "title": "Изучите варианты",
-          "description": "Сравните доступные площадки, интерфейс, рынки и ограничения."
+          "title": "Explore as opções",
+          "description": "Compare as plataformas disponíveis, as interfaces, os mercados e as restrições."
         },
         {
-          "title": "Проверьте правила",
-          "description": "Уточните статус оператора в вашей стране, требования и условия."
+          "title": "Verifique as regras",
+          "description": "Confirme a situação do operador no seu país, os requisitos e as condições."
         },
         {
-          "title": "Принимайте решение",
-          "description": "Регистрируйтесь только осознанно и с подходящими вам лимитами."
+          "title": "Tome uma decisão",
+          "description": "Registe-se apenas de forma consciente e com limites adequados a si."
         }
       ]
     }
   },
   "forecasts": {
-    "modal": {
-      "title": "Обоснование прогноза",
-      "marketLabel": "Рынок",
-      "coefficientLabel": "Коэффициент",
-      "logicTitle": "Логика анализа:",
-      "logicItems": [
-        "Команды регулярно создают опасные моменты в позиционных атаках.",
-        "В макете показан пример рынка «Обе забьют — Да».",
-        "Оценка актуальных составов и линии перед матчем не проводилась."
-      ],
-      "disclaimer": "Это демонстрационная аналитика из утверждённого референса, а не актуальный сигнал ИИ-модели.",
-      "addToFavorites": "Добавить в избранное"
+    "title": "Previsões dos especialistas",
+    "subtitle": "Análises e prognósticos dos nossos especialistas",
+    "viewAll": "Ver todas",
+    "expertAnalysis": "Análise do especialista",
+    "readMore": "Ler mais",
+    "leagues": {
+      "epl": "Premier League",
+      "laliga": "La Liga",
+      "seriea": "Serie A",
+      "bundesliga": "Bundesliga",
+      "ligue1": "Ligue 1",
+      "brazil": "Brasil",
+      "argentina": "Argentina",
+      "libertadores": "Libertadores"
     },
-    "title": "Свежие прогнозы",
-    "subtitle": "Примеры прогнозов с объяснением выбранного направления. Полный архив — в «Прогнозах».",
-    "viewAll": "Все прогнозы",
-    "expertAnalysis": "Экспертный разбор",
-    "readMore": "Читать прогноз",
-    "historyTitle": "История прогнозов",
-    "historySubtitle": "Примеры рассчитанных прогнозов. Актуальные статусы, юниты и ROI — в «Прогнозах».",
-    "historyFilterText": "Пример исторических ставок за январь 2024 · Для полного ROI откройте «Прогнозы»",
-    "historyFilterBtn": "Фильтр результатов",
-    "historyBannerTitle": "Полная история ставок и ROI",
-    "historyBannerText": "Смотрите рассчитанные результаты, прибыль в юнитах и график доходности по выбранному периоду.",
-    "historyBannerBtn": "К статистике прогнозов",
-    "resultsTitle": "Результаты матчей",
-    "resultsSubtitle": "Краткое превью завершённых матчей. Все результаты, таблицы и xG — в «Статистике».",
-    "matchCenter": "В матч-центр",
-    "resultsFilterText": "Исторический пример · январь 2024 · не текущие результаты",
-    "resultsFilterBtn": "Фильтр лиги",
-    "data": [
-      {
-        "id": "1",
-        "countryFlag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-        "league": "Англия, Премьер-лига",
-        "date": "11 ноя. 2024",
-        "time": "22:00",
-        "teamHome": { "name": "Манчестер Сити", "logo": "/logos/mc.png" },
-        "teamAway": { "name": "Арсенал", "logo": "/logos/arsenal.png" },
-        "predictionTitle": "Обе забьют — Да",
-        "coefficient": 1.72,
-        "description": "Обе команды забивают в 6 из последних 10 домашних встреч. Учитывай форму.",
-        "expertRating": 4
+    "teams": {
+      "manCity": "Manchester City",
+      "arsenal": "Arsenal",
+      "chelsea": "Chelsea",
+      "everton": "Everton",
+      "tottenham": "Tottenham",
+      "astonVilla": "Aston Villa",
+      "liverpool": "Liverpool",
+      "brighton": "Brighton",
+      "realMadrid": "Real Madrid",
+      "barcelona": "Barcelona",
+      "atletico": "Atlético",
+      "sevilla": "Sevilla",
+      "villarreal": "Villarreal",
+      "valencia": "Valência",
+      "inter": "Inter",
+      "milan": "Milan",
+      "juventus": "Juventus",
+      "napoli": "Napoli",
+      "roma": "Roma",
+      "lazio": "Lazio",
+      "bayern": "Bayern",
+      "dortmund": "Borussia Dortmund",
+      "leipzig": "Leipzig",
+      "leverkusen": "Leverkusen",
+      "stuttgart": "Stuttgart",
+      "frankfurt": "Eintracht",
+      "psg": "PSG",
+      "marseille": "Marselha",
+      "lyon": "Lyon",
+      "monaco": "Mônaco",
+      "flamengo": "Flamengo",
+      "palmeiras": "Palmeiras",
+      "corinthians": "Corinthians",
+      "saoPaulo": "São Paulo",
+      "bocaJuniors": "Boca Juniors",
+      "riverPlate": "River Plate",
+      "fluminense": "Fluminense",
+      "penarol": "Peñarol"
+    },
+    "predictions": {
+      "homeWin": "Vitória do mandante",
+      "awayWin": "Vitória do visitante",
+      "draw": "Empate",
+      "bothScore": "Ambas marcam",
+      "over25": "Mais de 2,5 gols",
+      "over35": "Mais de 3,5 gols",
+      "under25": "Menos de 2,5 gols"
+    },
+    "results": {
+      "win": "Vitória",
+      "lose": "Derrota",
+      "return": "Reembolso"
+    },
+    "descriptions": {
+      "manCityArsenalDesc": "O City domina em casa, mas o Arsenal está em boa fase. Esperamos um jogo equilibrado com gols.",
+      "realBarcaDesc": "Clássico sempre imprevisível. Ambas as equipes têm ataques fortes e defesas instáveis.",
+      "interMilanDesc": "Derby della Madonnina. Times defensivos, histórico de empates e jogos truncados."
+    },
+    "logic": {
+      "form": "Forma recente das equipes: 4 vitórias em 5 jogos para o mandante.",
+      "h2h": "Histórico de confrontos diretos: equilíbrio nos últimos 5 jogos.",
+      "injuries": "Desfalques importantes no setor defensivo do visitante.",
+      "motivation": "Alta motivação: clássico vale posição na tabela.",
+      "defense": "Ambas as defesas estão entre as mais sólidas do campeonato."
+    },
+    "history": {
+      "title": "Histórico de previsões",
+      "subtitle": "Exemplos de previsões calculadas. Status atuais, unidades e ROI estão em «Previsões».",
+      "filterText": "Exemplo de apostas históricas de janeiro de 2024 · Para o ROI completo, abra «Previsões»",
+      "filterBtn": "Filtrar resultados",
+      "filters": {
+        "all": "Todos",
+        "reset": "Redefinir"
       },
-      {
-        "id": "2",
-        "countryFlag": "🇪🇸",
-        "league": "Испания, Ла Лига",
-        "date": "13 ноя. 2024",
-        "time": "23:15",
-        "teamHome": { "name": "Реал Мадрид", "logo": "/logos/real.png" },
-        "teamAway": { "name": "Барселона", "logo": "/logos/barca.png" },
-        "predictionTitle": "Тотал больше 2.5",
-        "coefficient": 1.85,
-        "description": "Классическое противостояние с высоким атакующим потенциалом.",
-        "expertRating": 5
+      "table": {
+        "date": "Data",
+        "match": "Jogo",
+        "prediction": "Previsão",
+        "coef": "Coef.",
+        "result": "Resultado",
+        "income": "Receita"
+      },
+      "mobileIncomeLabel": "Retorno com aposta de 1 unidade",
+      "banner": {
+        "title": "Histórico completo e ROI",
+        "text": "Veja resultados calculados, lucro em unidades e gráfico de rentabilidade no período selecionado.",
+        "btn": "Ver estatísticas de previsões"
       }
-    ]
+    },
+    "modal": {
+      "title": "Detalhes da previsão",
+      "marketLabel": "Mercado",
+      "coefficientLabel": "Coeficiente",
+      "logicTitle": "Lógica da previsão",
+      "logicItems": [],
+      "disclaimer": "Previsões são opiniões de especialistas e não garantem resultados. Aposte com responsabilidade.",
+      "addToFavorites": "Adicionar aos favoritos"
+    }
   },
   "about": {
     "howForecastIsBorn": {
-      "kicker": "ПОДХОД К АНАЛИТИКЕ",
-      "title": "Как рождается прогноз",
-      "subtitle": "Понятная последовательность от получения данных до проверки результата.",
+      "kicker": "ABORDAGEM À ANÁLISE",
+      "title": "Como nasce um prognóstico",
+      "subtitle": "Um processo claro, da recolha de dados à verificação do resultado.",
       "items": [
         {
-          "title": "Сбор информации",
-          "description": "Получаем данные по командам, матчам и турнирам.",
-          "details": "Получаем доступную статистику матчей, данные о командах и турнирах. Сохраняем сведения о времени и источнике обновления."
+          "title": "Recolha de informação",
+          "description": "Recolhemos dados sobre equipas, jogos e competições.",
+          "details": "Recolhemos as estatísticas disponíveis dos jogos e os dados sobre equipas e competições. Registamos a hora e a fonte das atualizações."
         },
         {
-          "title": "Контроль качества",
-          "description": "Проверяем полноту, даты и достоверность записей.",
-          "details": "Проверяем актуальность, полноту и сопоставимость записей. Отсутствующая информация не считается подтверждённой."
+          "title": "Controlo de qualidade",
+          "description": "Verificamos a integridade, as datas e a fiabilidade dos registos.",
+          "details": "Verificamos a atualidade, a integridade e a comparabilidade dos registos. A informação em falta não é considerada confirmada."
         },
         {
-          "title": "Модельная оценка",
-          "description": "Анализируем доступные признаки и возможные исходы.",
-          "details": "Анализируем доступные признаки и вычисляем оценки событий. Результат трактуется как вероятность, а не гарантированный исход."
+          "title": "Avaliação pelo modelo",
+          "description": "Analisamos as variáveis disponíveis e os resultados possíveis.",
+          "details": "Analisamos as variáveis disponíveis e calculamos estimativas dos eventos. O resultado é interpretado como uma probabilidade, não como um desfecho garantido."
         },
         {
-          "title": "История результатов",
-          "description": "Сохраняем опубликованные прогнозы и их статус.",
-          "details": "После публикации фиксируем выбранный рынок и условия. Выигрыши, проигрыши и ожидающие расчёта записи остаются в истории."
+          "title": "Histórico de resultados",
+          "description": "Guardamos os prognósticos publicados e os respetivos estados.",
+          "details": "Após a publicação, registamos o mercado selecionado e as condições. Os ganhos, as perdas e os registos pendentes de liquidação permanecem no histórico."
         }
       ]
     },
     "hero": {
-      "kicker": "PREDICTIQ / О ПЛАТФОРМЕ",
-      "title": "О нас",
-      "description": "<strong>PREDICTIQ</strong> — платформа спортивной аналитики, которая объединяет данные, технологии и математические модели, чтобы помогать лучше понимать спорт.",
+      "kicker": "PREDICTIQ / SOBRE A PLATAFORMA",
+      "title": "Sobre nós",
+      "description": "A <strong>PREDICTIQ</strong> é uma plataforma de análise desportiva que combina dados, tecnologia e modelos matemáticos para ajudar a compreender melhor o desporto.",
       "primaryAction": {
-        "label": "Наши принципы",
+        "label": "Os nossos princípios",
         "href": "#principles"
       },
       "secondaryAction": {
-        "label": "Как мы работаем",
+        "label": "Como trabalhamos",
         "href": "#process"
       }
     },
     "mission": {
-      "title": "Наша миссия",
-      "description": "Сделать спортивную аналитику понятной и доступной: давать инструменты для изучения матчей, проверяемую статистику и обоснованные прогнозные оценки — без обещаний гарантированных результатов."
+      "title": "A nossa missão",
+      "description": "Tornar a análise desportiva clara e acessível, disponibilizando ferramentas para estudar jogos, estatísticas verificáveis e prognósticos fundamentados — sem prometer resultados garantidos."
     },
     "whatWeDo": {
-      "kicker": "ВОЗМОЖНОСТИ ПЛАТФОРМЫ",
-      "title": "Что мы делаем",
-      "subtitle": "От статистики матча до объяснения прогноза — всё в одной системе.",
-      "moreLabel": "Подробнее",
+      "kicker": "FUNCIONALIDADES DA PLATAFORMA",
+      "title": "O que fazemos",
+      "subtitle": "Das estatísticas dos jogos à explicação dos prognósticos — tudo num só lugar.",
+      "moreLabel": "Saber mais",
       "items": [
         {
-          "title": "Анализируем данные",
-          "description": "Систематизируем результаты матчей, игровые показатели и сведения о командах.",
-          "details": "Проверяем полноту и актуальность поступающей информации. При отсутствии показателей не заменяем их выдуманными значениями. Сравниваем команды и чемпионаты на сопоставимых выборках."
+          "title": "Analisamos dados",
+          "description": "Organizamos resultados dos jogos, indicadores de desempenho e informações sobre as equipas.",
+          "details": "Verificamos se a informação recebida está completa e atualizada. Nunca substituímos indicadores em falta por valores inventados. Comparamos equipas e campeonatos com base em amostras comparáveis."
         },
         {
-          "title": "Строим прогнозы",
-          "description": "Используем математические методы для оценки вероятных исходов и направлений.",
-          "details": "Разделяем модельные вероятности, рыночные коэффициенты и фактические результаты. Прогноз остаётся вероятностной оценкой, а не обещанием выигрыша."
+          "title": "Elaboramos prognósticos",
+          "description": "Utilizamos métodos matemáticos para avaliar resultados prováveis e cenários possíveis.",
+          "details": "Distinguimos as probabilidades do modelo, as odds do mercado e os resultados reais. Um prognóstico é uma estimativa de probabilidade, não uma promessa de ganho."
         },
         {
-          "title": "Следим за матчами",
-          "description": "Показываем ход встречи, доступные LIVE-данные и ключевые события.",
-          "details": "Статистика обновляется по мере поступления данных от провайдера. Видеопросмотр зависит от лицензированного источника — в прототипе трансляции демонстрационные."
+          "title": "Acompanhamos os jogos",
+          "description": "Mostramos o desenrolar do jogo, os dados disponíveis em direto e os principais acontecimentos.",
+          "details": "As estatísticas são atualizadas à medida que recebemos dados do fornecedor. A transmissão de vídeo depende de uma fonte licenciada; as transmissões no protótipo são demonstrativas."
         },
         {
-          "title": "Даём полный контекст",
-          "description": "Соединяем результаты, турнирные таблицы, форму команд и статистику xG.",
-          "details": "Показываем доступность каждой метрики, а также связь между опубликованным прогнозом и результатом матча. Если xG не предоставлен, сообщаем об этом прямо."
+          "title": "Damos uma visão completa",
+          "description": "Reunimos resultados, classificações, forma das equipas e estatísticas de xG.",
+          "details": "Indicamos a disponibilidade de cada indicador e a relação entre o prognóstico publicado e o resultado do jogo. Se não houver dados de xG, indicamo-lo claramente."
         }
       ]
     },
     "process": {
-      "kicker": "ПОДХОД К АНАЛИТИКЕ",
-      "title": "Как рождается прогноз",
-      "subtitle": "Понятная последовательность от получения данных до проверки результата.",
+      "kicker": "ABORDAGEM À ANÁLISE",
+      "title": "Como nasce um prognóstico",
+      "subtitle": "Um processo claro, da recolha de dados à verificação do resultado.",
       "steps": [
         {
           "number": "01",
-          "title": "Сбор информации",
-          "description": "Получаем данные по командам, матчам и турнирам."
+          "title": "Recolha de informação",
+          "description": "Recolhemos dados sobre equipas, jogos e competições."
         },
         {
           "number": "02",
-          "title": "Контроль качества",
-          "description": "Проверяем полноту, даты и достоверность записей."
+          "title": "Controlo de qualidade",
+          "description": "Verificamos a integridade, as datas e a fiabilidade dos registos."
         },
         {
           "number": "03",
-          "title": "Модельная оценка",
-          "description": "Анализируем доступные признаки и возможные исходы."
+          "title": "Avaliação pelo modelo",
+          "description": "Analisamos as variáveis disponíveis e os resultados possíveis."
         },
         {
           "number": "04",
-          "title": "История результатов",
-          "description": "Сохраняем опубликованные прогнозы и их статус."
+          "title": "Histórico de resultados",
+          "description": "Guardamos os prognósticos publicados e os respetivos estados."
         }
       ]
     },
     "verifiability": {
-      "kicker": "ОТКРЫТЫЕ РЕЗУЛЬТАТЫ",
-      "title": "Проверяемость — часть продукта",
-      "description": "Публикуем ставки с условиями и статусами: выигрыш, проигрыш или ожидание расчёта. История результатов позволяет оценивать подход на дистанции, а не по одной удачной встрече. Любая модель может ошибаться. PREDICTIQ не гарантирует прибыль и не заменяет самостоятельную оценку рисков.",
+      "kicker": "RESULTADOS PÚBLICOS",
+      "title": "A verificabilidade faz parte do produto",
+      "description": "Publicamos apostas com as respetivas condições e estados: ganha, perdida ou a aguardar liquidação. O histórico de resultados permite avaliar a abordagem a longo prazo, e não apenas com base num jogo bem-sucedido. Qualquer modelo pode falhar. A PREDICTIQ não garante lucros nem substitui a avaliação pessoal dos riscos.",
       "button": {
-        "label": "История прогнозов",
+        "label": "Histórico de prognósticos",
         "href": "/history"
       }
     },
     "cta": {
-      "kicker": "PREDICTIQ / ДАННЫЕ ВАЖНЕЕ ДОГАДОК",
-      "title": "Изучайте игру глубже",
-      "description": "Сравнивайте матчи, смотрите доступную статистику и изучайте аргументы прогнозной модели.",
+      "kicker": "PREDICTIQ / OS DADOS VALEM MAIS DO QUE SUPOSIÇÕES",
+      "title": "Compreenda melhor o jogo",
+      "description": "Compare jogos, consulte as estatísticas disponíveis e explore os fundamentos do modelo de prognósticos.",
       "primaryAction": {
-        "label": "Смотреть прогнозы",
+        "label": "Ver prognósticos",
         "href": "/forecasts"
       },
       "secondaryAction": {
-        "label": "Изучить статистику",
+        "label": "Explorar estatísticas",
         "href": "/stats"
       }
     },
     "principles": {
-      "kicker": "НАШ ПОДХОД",
-      "title": "Наши принципы",
-      "subtitle": "Доверие важнее громких обещаний.",
+      "kicker": "A NOSSA ABORDAGEM",
+      "title": "Os nossos princípios",
+      "subtitle": "A confiança vale mais do que grandes promessas.",
       "items": [
         {
-          "title": "Надёжность",
-          "description": "Отмечаем ограничения и проверяем источники."
+          "title": "Fiabilidade",
+          "description": "Assinalamos as limitações e verificamos as fontes."
         },
         {
-          "title": "Прозрачность",
-          "description": "Показываем аргументы и историю всех исходов."
+          "title": "Transparência",
+          "description": "Mostramos os fundamentos e o histórico de todos os resultados."
         },
         {
-          "title": "Актуальность",
-          "description": "Следим за временем обновления данных."
+          "title": "Atualidade",
+          "description": "Acompanhamos a data e a hora de atualização dos dados."
         },
         {
-          "title": "Удобство",
-          "description": "Помогаем быстро перейти от цифр к смыслу."
+          "title": "Facilidade de utilização",
+          "description": "Ajudamos a compreender rapidamente o significado dos números."
         }
       ]
     }
   },
   "faq": {
-    "title": "Часто задаваемые вопросы",
+    "title": "Perguntas frequentes",
     "q1": {
-      "question": "Как формируются прогнозы?",
-      "answer": "Мы собираем доступную статистику, проверяем её качество, оцениваем вероятности моделью и готовим объяснение результата. Никакая модель не гарантирует исход матча."
+      "question": "Como são elaborados os prognósticos?",
+      "answer": "Recolhemos as estatísticas disponíveis, verificamos a sua qualidade, estimamos probabilidades através do modelo e explicamos o resultado. Nenhum modelo pode garantir o resultado de um jogo."
     },
     "q2": {
-      "question": "Какая у вас проходимость?",
-      "answer": "Проходимость зависит от выбранной модели, турнира, рынка и периода. Показатель 68% на этой странице взят из демонстрационного референса, а не из проверенной истории прогнозов."
+      "question": "Qual é a vossa taxa de acerto?",
+      "answer": "A taxa de acerto depende do modelo, da competição, do mercado e do período selecionados. O valor de 68% nesta página provém de uma referência demonstrativa, não de um histórico de prognósticos verificado."
     },
     "q3": {
-      "question": "Что происходит при проигрыше?",
-      "answer": "Проигрыш фиксируется в архиве вместе с исходом и доходностью. Мы не удаляем неудачные прогнозы из статистики. Реальные расчёты и правила возвратов будут описаны перед запуском."
+      "question": "O que acontece quando uma aposta é perdida?",
+      "answer": "Uma perda é registada no arquivo juntamente com o resultado e a rentabilidade. Não removemos prognósticos falhados das estatísticas. As regras reais de liquidação e reembolso serão descritas antes do lançamento."
     },
     "q4": {
-      "question": "Как можно доверять прогнозам?",
-      "answer": "Оценивайте прозрачность методики, даты публикаций, правила расчёта и полную историю выигрышных и проигрышных результатов. Прогноз — вероятностная оценка, а не обещание прибыли."
+      "question": "Como posso confiar nos prognósticos?",
+      "answer": "Avalie a transparência da metodologia, as datas de publicação, as regras de liquidação e o histórico completo de ganhos e perdas. Um prognóstico é uma estimativa de probabilidade, não uma promessa de lucro."
     }
   },
   "partnersFaq": {
-    "title": "Часто задаваемые вопросы",
+    "title": "Perguntas frequentes",
     "q1": {
-      "question": "Это партнёрская реклама?",
-      "answer": "Когда на странице появятся действующие партнёрские ссылки, они будут помечены. PREDICTIQ может получать вознаграждение за переход или регистрацию. Сейчас показан демонстрационный каталог без подключённых переходов."
+      "question": "Trata-se de publicidade de afiliados?",
+      "answer": "Quando forem adicionadas ligações de afiliados ativas à página, estas serão identificadas. A PREDICTIQ poderá receber uma remuneração por cliques ou registos. Atualmente é apresentado um catálogo demonstrativo sem ligações ativas."
     },
     "q2": {
-      "question": "Какие бонусы можно получить?",
-      "answer": "Условия акций зависят от оператора, страны и времени. Пока мы не публикуем суммы или бонусы: они будут добавляться только после проверки действующих правил, требований и ограничений."
+      "question": "Que bónus estão disponíveis?",
+      "answer": "As condições das promoções dependem do operador, do país e do momento. Por agora não publicamos montantes nem bónus: só serão adicionados após a verificação das regras, dos requisitos e das restrições em vigor."
     },
     "q3": {
-      "question": "Как выбрать букмекера?",
-      "answer": "Начните с разрешённости работы оператора в вашей стране. Затем изучите правила, доступные виды спорта, способы пополнения, условия вывода и инструменты ответственной игры. Не рассматривайте прогноз как гарантию выигрыша."
+      "question": "Como escolher uma casa de apostas?",
+      "answer": "Comece por verificar se o operador está autorizado no seu país. Depois, consulte as regras, as modalidades disponíveis, os métodos de depósito, as condições de levantamento e as ferramentas de jogo responsável. Não encare um prognóstico como garantia de ganho."
     },
     "q4": {
-      "question": "Гарантирует ли партнёрская ссылка выигрыш?",
-      "answer": "Нет. Ставки сопряжены с риском финансовых потерь, а наличие партнёрской ссылки никак не влияет на результат матча или вероятность исхода."
+      "question": "Uma ligação de afiliado garante um ganho?",
+      "answer": "Não. As apostas implicam um risco de perdas financeiras e uma ligação de afiliado não tem qualquer efeito no resultado do jogo ou na probabilidade de um desfecho."
     }
   },
   "cookiePolicy": {
-    "title": "Политика использования cookies",
-    "lastUpdate": "Последнее обновление:",
+    "title": "Política de cookies",
+    "lastUpdate": "Última atualização:",
     "whatIsCookies": {
-      "title": "Что такое cookies?",
-      "text": "Cookies — это небольшие текстовые файлы, которые сайт сохраняет на вашем устройстве для обеспечения корректной работы."
+      "title": "O que são cookies?",
+      "text": "Os cookies são pequenos ficheiros de texto que o site guarda no seu dispositivo para assegurar o seu funcionamento correto."
     },
     "whatCookiesWeUse": {
-      "title": "Какие cookies мы используем",
-      "text": "На сайте Stats.net используются cookies исключительно для аутентификации пользователей.",
+      "title": "Que cookies utilizamos",
+      "text": "O site Stats.net utiliza cookies exclusivamente para autenticar utilizadores.",
       "table": {
         "cookie": "Cookie",
-        "purpose": "Назначение",
+        "purpose": "Finalidade",
         "accessToken": "access_token (httpOnly)",
-        "accessTokenPurpose": "Аутентификация пользователя в течение сессии",
+        "accessTokenPurpose": "Autenticação do utilizador durante a sessão",
         "refreshToken": "refresh_token (httpOnly)",
-        "refreshTokenPurpose": "Автоматическое обновление токена доступа",
-        "note": "Эти cookies являются <strong>технически необходимыми</strong>. Без них вы не сможете войти в свой аккаунт или использовать функции, требующие авторизации."
+        "refreshTokenPurpose": "Renovação automática do token de acesso",
+        "note": "Estes cookies são <strong>tecnicamente necessários</strong>. Sem eles, não poderá iniciar sessão na sua conta nem utilizar funções que exijam autenticação."
       }
     },
     "thirdParty": {
-      "title": "Cookies третьих сторон",
-      "text": "Мы не используем cookies третьих сторон, включая:",
+      "title": "Cookies de terceiros",
+      "text": "Não utilizamos cookies de terceiros, incluindo:",
       "items": [
         "Google Analytics",
-        "Яндекс.Метрику",
-        "Рекламные пиксели",
-        "Системы отслеживания"
+        "Yandex Metrica",
+        "Píxeis publicitários",
+        "Sistemas de rastreamento"
       ]
     },
     "howToManage": {
-      "title": "Как управлять cookies",
-      "text1": "Вы можете отключить cookies в настройках вашего браузера. Однако обратите внимание, что <strong>отключение cookies сделает невозможным вход в аккаунт</strong>.",
-      "text2": "Инструкции для популярных браузеров:",
+      "title": "Como gerir cookies",
+      "text1": "Pode desativar os cookies nas definições do navegador. No entanto, tenha em atenção que <strong>desativar os cookies impedirá o início de sessão na sua conta</strong>.",
+      "text2": "Instruções para os navegadores mais utilizados:",
       "links": {
         "chrome": "Google Chrome",
         "firefox": "Firefox",
@@ -318,726 +520,792 @@
       }
     },
     "consent": {
-      "title": "Согласие",
-      "text": "Используя наш сайт, вы соглашаетесь с использованием технически необходимых cookies. Эти cookies не требуют отдельного согласия, так как обеспечивают базовую функциональность сайта."
+      "title": "Consentimento",
+      "text": "Ao utilizar o nosso site, aceita a utilização de cookies tecnicamente necessários. Estes cookies não exigem um consentimento separado, pois asseguram as funcionalidades básicas do site."
     },
     "contacts": {
-      "title": "Контакты",
-      "text": "По вопросам, связанным с cookies, вы можете связаться с нами:",
-      "email": "Email: <strong>privacy@stats.net</strong>"
+      "title": "Contactos",
+      "text": "Para questões relacionadas com cookies, pode contactar-nos:",
+      "email": "E-mail: <strong>privacy@stats.net</strong>"
     }
   },
   "privacyPolicy": {
-    "title": "Политика конфиденциальности",
-    "lastUpdate": "Последнее обновление:",
+    "title": "Política de Privacidade",
+    "lastUpdate": "Última atualização:",
     "sections": {
       "intro": {
-        "title": "1. Введение",
-        "text": "Stats.net («мы», «нас» или «сайт») стремится защищать вашу конфиденциальность. Настоящая Политика конфиденциальности описывает, как мы собираем, используем и защищаем ваши персональные данные в соответствии с Федеральным законом «О персональных данных» № 152-ФЗ."
+        "title": "1. Introdução",
+        "text": "O Stats.net («nós», «nos» ou «o site») procura proteger a sua privacidade. A presente Política de Privacidade descreve como recolhemos, utilizamos e protegemos os seus dados pessoais em conformidade com a Lei Federal n.º 152-FZ «Sobre Dados Pessoais»."
       },
       "whatWeCollect": {
-        "title": "2. Какие данные мы собираем",
+        "title": "2. Que dados recolhemos",
         "subsections": {
           "userProvided": {
-            "title": "2.1 Данные, которые вы предоставляете",
+            "title": "2.1 Dados que fornece",
             "items": [
-              "Электронная почта — необходима для создания учетной записи и доступа к сервисам",
-              "Имя — используется для персонализации (опционально)",
-              "Пароль — хранится в зашифрованном виде"
+              "Endereço de e-mail — necessário para criar uma conta e aceder aos serviços",
+              "Nome — utilizado para personalização (opcional)",
+              "Palavra-passe — armazenada de forma encriptada"
             ]
           },
           "automatic": {
-            "title": "2.2 Данные, собираемые автоматически",
+            "title": "2.2 Dados recolhidos automaticamente",
             "items": [
-              "Cookies аутентификации (httpOnly) — используются исключительно для управления сессиями",
-              "IP-адрес — временно собирается для обеспечения безопасности"
+              "Cookies de autenticação (httpOnly) — utilizados exclusivamente para gerir sessões",
+              "Endereço IP — recolhido temporariamente por motivos de segurança"
             ]
           }
         }
       },
       "howWeUse": {
-        "title": "3. Как мы используем ваши данные",
+        "title": "3. Como utilizamos os seus dados",
         "items": [
-          "Создание и управление учетной записью",
-          "Обеспечение безопасности и аутентификации",
-          "Выполнение обязательств перед пользователями"
+          "Criação e gestão de contas",
+          "Garantia da segurança e da autenticação",
+          "Cumprimento das obrigações perante os utilizadores"
         ],
-        "note": "Мы НЕ используем ваши данные для маркетинга, рекламы или передачи третьим лицам."
+        "note": "NÃO utilizamos os seus dados para marketing, publicidade ou transmissão a terceiros."
       },
       "thirdParty": {
-        "title": "4. Передача данных третьим лицам",
-        "text": "Мы не передаем ваши персональные данные третьим лицам. Данные аутентификации обрабатываются исключительно на наших серверах."
+        "title": "4. Transmissão de dados a terceiros",
+        "text": "Não transmitimos os seus dados pessoais a terceiros. Os dados de autenticação são tratados exclusivamente nos nossos servidores."
       },
       "yourRights": {
-        "title": "5. Ваши права",
-        "text": "Вы имеете право на:",
+        "title": "5. Os seus direitos",
+        "text": "Tem direito a:",
         "items": [
-          "Подтверждение факта обработки данных",
-          "Доступ к вашим данным",
-          "Исправление неточных данных",
-          "Удаление данных",
-          "Отзыв согласия на обработку"
+          "Confirmação do tratamento de dados",
+          "Acesso aos seus dados",
+          "Retificação de dados inexatos",
+          "Eliminação de dados",
+          "Retirada do consentimento para o tratamento"
         ],
-        "contactText": "Чтобы воспользоваться своими правами, отправьте запрос на адрес:",
+        "contactText": "Para exercer os seus direitos, envie um pedido para:",
         "email": "privacy@stats.net"
       },
       "retention": {
-        "title": "6. Срок хранения данных",
-        "text": "Ваши данные хранятся до тех пор, пока ваша учетная запись активна. После запроса на удаление данные будут уничтожены в течение 30 дней, если иное не предусмотрено законодательством."
+        "title": "6. Prazo de conservação dos dados",
+        "text": "Os seus dados são conservados enquanto a sua conta estiver ativa. Após um pedido de eliminação, os dados serão destruídos no prazo de 30 dias, salvo disposição legal em contrário."
       },
       "security": {
-        "title": "7. Безопасность",
-        "text": "Мы принимаем технические и организационные меры для защиты ваших данных:",
+        "title": "7. Segurança",
+        "text": "Adotamos medidas técnicas e organizativas para proteger os seus dados:",
         "items": [
-          "Шифрование паролей",
-          "httpOnly cookies — защищены от доступа через JavaScript",
-          "HTTPS-соединение",
-          "Ограниченный доступ к данным"
+          "Encriptação de palavras-passe",
+          "Cookies httpOnly — protegidos contra o acesso através de JavaScript",
+          "Ligação HTTPS",
+          "Acesso restrito aos dados"
         ]
       },
       "children": {
-        "title": "8. Дети",
-        "text": "Наш сайт не предназначен для лиц младше 18 лет. Мы не собираем намеренно данные несовершеннолетних. Если вы являетесь родителем или опекуном и считаете, что ваш ребенок предоставил нам персональные данные, пожалуйста, свяжитесь с нами."
+        "title": "8. Menores",
+        "text": "O nosso site não se destina a menores de 18 anos. Não recolhemos intencionalmente dados de menores. Se é pai, mãe ou tutor e considera que o seu filho nos forneceu dados pessoais, contacte-nos."
       },
       "contacts": {
-        "title": "9. Контакты",
-        "text": "По вопросам конфиденциальности вы можете связаться с нами:",
+        "title": "9. Contactos",
+        "text": "Para questões relacionadas com a privacidade, pode contactar-nos:",
         "items": [
-          "Email: privacy@stats.net",
-          "Служба поддержки: support@stats.net"
+          "E-mail: privacy@stats.net",
+          "Apoio ao cliente: support@stats.net"
         ]
       }
     }
   },
   "termsOfUse": {
-    "title": "Пользовательское соглашение",
-    "lastUpdate": "Последнее обновление:",
+    "title": "Termos de Utilização",
+    "lastUpdate": "Última atualização:",
     "sections": {
       "general": {
-        "title": "1. Общие положения",
+        "title": "1. Disposições gerais",
         "clauses": [
-          "1.1. Настоящее Пользовательское соглашение (далее — «Соглашение») регулирует отношения между Stats.net (далее — «Администрация») и пользователем (далее — «Пользователь») при использовании сайта stats.net (далее — «Сайт»).",
-          "1.2. Используя Сайт, Пользователь подтверждает, что ознакомлен с условиями Соглашения и принимает их в полном объеме.",
-          "1.3. Администрация оставляет за собой право изменять условия Соглашения в любое время. Изменения вступают в силу с момента публикации."
+          "1.1. Os presentes Termos de Utilização (doravante «Acordo») regulam a relação entre o Stats.net (doravante «Administração») e o utilizador (doravante «Utilizador») na utilização do site stats.net (doravante «Site»).",
+          "1.2. Ao utilizar o Site, o Utilizador confirma que leu as condições do Acordo e que as aceita na íntegra.",
+          "1.3. A Administração reserva-se o direito de alterar as condições do Acordo a qualquer momento. As alterações entram em vigor aquando da publicação."
         ]
       },
       "registration": {
-        "title": "2. Регистрация и учетная запись",
+        "title": "2. Registo e conta",
         "clauses": [
-          "2.1. Для использования Сайта Пользователь может зарегистрироваться, указав свой email и пароль.",
-          "2.2. Пользователь несет ответственность за сохранность своих учетных данных и все действия, совершенные под его учетной записью.",
-          "2.3. Администрация вправе заблокировать или удалить учетную запись Пользователя в случае нарушения условий настоящего Соглашения."
+          "2.1. Para utilizar o Site, o Utilizador pode registar-se indicando o seu e-mail e a sua palavra-passe.",
+          "2.2. O Utilizador é responsável pela segurança das suas credenciais e por todas as ações realizadas através da sua conta.",
+          "2.3. A Administração pode bloquear ou eliminar a conta do Utilizador em caso de violação das condições do presente Acordo."
         ]
       },
       "userRightsAndDuties": {
-        "title": "3. Права и обязанности Пользователя",
+        "title": "3. Direitos e obrigações do Utilizador",
         "rights": {
-          "title": "Пользователь имеет право:",
+          "title": "O Utilizador tem direito a:",
           "items": [
-            "Использовать Сайт в соответствии с его назначением",
-            "Просматривать бесплатный контент Сайта",
-            "Обращаться в службу поддержки по вопросам работы Сайта",
-            "В любое время удалить свою учетную запись"
+            "Utilizar o Site para a finalidade a que se destina",
+            "Consultar os conteúdos gratuitos do Site",
+            "Contactar o apoio ao cliente para questões sobre o funcionamento do Site",
+            "Eliminar a sua conta a qualquer momento"
           ]
         },
         "duties": {
-          "title": "Пользователь обязуется:",
+          "title": "O Utilizador compromete-se a:",
           "items": [
-            "Предоставлять достоверную информацию при регистрации",
-            "Не нарушать работу Сайта и не использовать вредоносное ПО",
-            "Не использовать Сайт для незаконной деятельности",
-            "Не размещать материалы, нарушающие законодательство РФ или Бразилии",
-            "Не пытаться получить несанкционированный доступ к данным других пользователей"
+            "Fornecer informações verdadeiras no registo",
+            "Não perturbar o funcionamento do Site nem utilizar software malicioso",
+            "Não utilizar o Site para atividades ilegais",
+            "Não publicar materiais que violem a legislação da Federação Russa ou do Brasil",
+            "Não tentar obter acesso não autorizado aos dados de outros utilizadores"
           ]
         }
       },
       "intellectualProperty": {
-        "title": "4. Интеллектуальная собственность",
+        "title": "4. Propriedade intelectual",
         "clauses": [
-          "4.1. Все материалы, размещенные на Сайте, включая тексты, графику, логотипы, дизайн, являются объектами интеллектуальной собственности Администрации.",
-          "4.2. Пользователь не вправе копировать, распространять, модифицировать или использовать материалы Сайта в коммерческих целях без письменного разрешения Администрации."
+          "4.1. Todos os materiais publicados no Site, incluindo textos, elementos gráficos, logótipos e design, constituem propriedade intelectual da Administração.",
+          "4.2. O Utilizador não pode copiar, distribuir, modificar ou utilizar materiais do Site para fins comerciais sem autorização escrita da Administração."
         ]
       },
       "liability": {
-        "title": "5. Ответственность",
-        "intro": "5.1. Администрация не несет ответственности за:",
+        "title": "5. Responsabilidade",
+        "intro": "5.1. A Administração não é responsável por:",
         "items": [
-          "Содержание материалов, размещенных на Сайте третьими лицами",
-          "Убытки, возникшие в результате использования или невозможности использования Сайта",
-          "Сбои в работе Сайта, вызванные действиями третьих лиц или форс-мажорными обстоятельствами",
-          "Достоверность прогнозов и аналитики, представленных на Сайте"
+          "O conteúdo dos materiais publicados no Site por terceiros",
+          "Perdas decorrentes da utilização ou da impossibilidade de utilizar o Site",
+          "Falhas no funcionamento do Site causadas por terceiros ou por circunstâncias de força maior",
+          "A exatidão dos prognósticos e das análises apresentados no Site"
         ],
-        "note": "5.2. Администрация не гарантирует, что Сайт будет работать без перебоев и ошибок."
+        "note": "5.2. A Administração não garante que o Site funcione sem interrupções ou erros."
       },
       "confidentiality": {
-        "title": "6. Конфиденциальность",
+        "title": "6. Privacidade",
         "clauses": [
-          "6.1. Вопросы обработки персональных данных регулируются",
-          "6.2. Администрация принимает разумные меры для защиты данных Пользователя, но не может гарантировать абсолютную безопасность при передаче информации через интернет."
+          "6.1. O tratamento dos dados pessoais rege-se pela",
+          "6.2. A Administração adota medidas razoáveis para proteger os dados do Utilizador, mas não pode garantir a segurança absoluta na transmissão de informações através da Internet."
         ],
-        "privacyPolicyLink": " Политикой конфиденциальности"
+        "privacyPolicyLink": " Política de Privacidade"
       },
       "final": {
-        "title": "7. Заключительные положения",
+        "title": "7. Disposições finais",
         "clauses": [
-          "7.1. Настоящее Соглашение регулируется законодательством Российской Федерации.",
-          "7.2. Все споры решаются путем переговоров. При недостижении согласия — в судебном порядке по месту нахождения Администрации.",
-          "7.3. Если какое-либо положение Соглашения признается недействительным, остальные положения сохраняют силу.",
-          "7.4. Для связи с Администрацией используйте:"
+          "7.1. O presente Acordo rege-se pela legislação da Federação Russa.",
+          "7.2. Todos os litígios são resolvidos por negociação. Na ausência de acordo, serão resolvidos judicialmente no local onde a Administração está estabelecida.",
+          "7.3. Se alguma disposição do Acordo for considerada inválida, as restantes mantêm-se em vigor.",
+          "7.4. Para contactar a Administração, utilize:"
         ],
         "email": "support@stats.net"
       }
     }
   },
   "bonusesRules": {
-    "rulesTitle": "Правила и условия для получения бонуса",
-    "rulesDescription": "Каждая букмекерская контора устанавливает свои требования к получению и отыгрышу бонусов. Ознакомиться со всеми подробностями бонусов можно на их специальной странице на сайте БК или в приложении букмекера.",
-    "howToUseTitle": "Как правильно использовать бонусы в букмекерских конторах",
-    "howToUseDescription": "Четкой стратегии ставок на бонусные средства нет. Можно лишь рекомендовать относиться к бонусным деньгам, как к реальным, внесенным на свой счет. Целью использования бонусов должно стать выполнение условий отыгрыша и перевод награды на основной счет. Однако если вы чувствуете, что не сможете отыграть средства, потратьте виртуальные деньги просто для тренировки ставок на спорт, знакомства с правилами оформления пари и интерфейсом букмекера.",
-    "howToWageringTitle": "Как отыграть и вывести бонусные средства",
-    "howToWageringDescription": "Вывести бонусные деньги сразу после их получения не получится. Сначала их нужно отыграть, причем у каждой конторы свои правила.",
-    "wageringStepsTitle": "Как отыграть бонус:",
+    "rulesTitle": "Regras e condições para obter um bónus",
+    "rulesDescription": "Cada casa de apostas define os seus próprios requisitos para obter e apostar os bónus. Todos os pormenores estão disponíveis na página específica do site ou da aplicação da casa de apostas.",
+    "howToUseTitle": "Como utilizar corretamente os bónus das casas de apostas",
+    "howToUseDescription": "Não existe uma estratégia definida para apostar com fundos de bónus. Apenas se pode recomendar que trate o dinheiro do bónus como dinheiro real depositado na sua conta. O objetivo da utilização dos bónus deve ser cumprir os requisitos de aposta e transferir a recompensa para o saldo principal. Contudo, se sentir que não conseguirá cumprir esses requisitos, utilize os fundos virtuais apenas para praticar apostas desportivas e conhecer as regras de realização de apostas e a interface da casa de apostas.",
+    "howToWageringTitle": "Como cumprir os requisitos de aposta e levantar fundos de bónus",
+    "howToWageringDescription": "Não é possível levantar o dinheiro do bónus imediatamente após recebê-lo. Primeiro é necessário cumprir os requisitos de aposta, que variam consoante a casa de apostas.",
+    "wageringStepsTitle": "Como cumprir os requisitos de aposta do bónus:",
     "wageringSteps": [
-      "Ознакомиться с правилами отыгрыша на странице акции.",
-      "Начать делать ставки до выполнения всех требований букмекера.",
-      "Дождаться перевода бонусов на основной счет и сделать заявку на снятие выигрыша."
+      "Consulte os requisitos de aposta na página da promoção.",
+      "Efetue apostas até cumprir todos os requisitos da casa de apostas.",
+      "Aguarde a transferência dos bónus para o saldo principal e solicite o levantamento dos ganhos."
     ],
-    "wageringNote": "При этом убедитесь, что сумма на счету превышает минимальный порог для снятия денежных средств в БК.",
-    "refusalReasonsTitle": "По каким причинам букмекеры могут отказать в начислении бонусов",
-    "refusalReasonsDescription": "Причин для отказа в зачислении вознаграждения несколько:",
+    "wageringNote": "Certifique-se de que o saldo da conta ultrapassa o montante mínimo de levantamento da casa de apostas.",
+    "refusalReasonsTitle": "Por que motivos as casas de apostas podem recusar atribuir bónus",
+    "refusalReasonsDescription": "Existem vários motivos para a recusa da atribuição da recompensa:",
     "refusalReasons": [
-      "Было установлено, что игрок ранее уже был зарегистрирован в БК.",
-      "При регистрации или депозите клиентов не было дано согласие на получение бонуса (обычно для этого нужно поставить галочку напротив соответствующего пункта).",
-      "Пользователь пробует получить награду повторно с одного счета.",
-      "Клиент не выполнил условия акции."
+      "Foi constatado que o jogador já estava registado na casa de apostas.",
+      "Não foi dado consentimento para receber o bónus no momento do registo ou do depósito (normalmente é necessário assinalar a caixa correspondente).",
+      "O utilizador tenta obter a recompensa novamente através da mesma conta.",
+      "O cliente não cumpriu as condições da promoção."
     ],
-    "refusalNote": "Для разъяснения причины отказа в зачислении бонусов вы можете обратиться в службу поддержки БК."
+    "refusalNote": "Para esclarecer o motivo da recusa de atribuição de um bónus, contacte o apoio ao cliente da casa de apostas."
   },
   "ourTeam": {
-    "title": "Наша команда",
-    "description": "Профессиональные аналитики и эксперты.",
-    "aboutLink": "О нашей команде",
-    "detailsLabel": "КОМАНДА PREDICTIQ",
-    "closeLabel": "Закрыть",
-    "moreLabel": "Подробнее",
+    "title": "A nossa equipa",
+    "description": "Analistas e especialistas profissionais.",
+    "aboutLink": "Sobre a nossa equipa",
+    "detailsLabel": "EQUIPA PREDICTIQ",
+    "closeLabel": "Fechar",
+    "moreLabel": "Saber mais",
     "items": [
       {
-        "title": "Опытные аналитики",
-        "description": "Более 5 лет анализа больших данных в спорте.",
-        "details": "В команде объединены специалисты по спортивной статистике и количественному анализу. Прогнозы оцениваются по доступным фактам, а не только по субъективному впечатлению от игры."
+        "title": "Analistas experientes",
+        "description": "Mais de 5 anos de experiência na análise de grandes volumes de dados desportivos.",
+        "details": "A nossa equipa reúne especialistas em estatística desportiva e análise quantitativa. Os prognósticos são avaliados com base nos factos disponíveis, e não apenas em impressões subjetivas do jogo."
       },
       {
-        "title": "Проверенная статистика",
-        "description": "Используем достоверные источники данных.",
-        "details": "Мы работаем только с проверенными источниками: официальные протоколы матчей, статистические базы, данные спортивных медиа. Все цифры проходят перекрёстную проверку перед использованием в моделях."
+        "title": "Estatísticas verificadas",
+        "description": "Utilizamos fontes de dados fiáveis.",
+        "details": "Trabalhamos apenas com fontes verificadas: relatórios oficiais dos jogos, bases de dados estatísticas e dados dos meios de comunicação desportivos. Todos os números são cruzados e verificados antes de serem usados nos modelos."
       },
       {
-        "title": "Индивидуальный подход",
-        "description": "Каждому прогнозу предшествует глубокий анализ матча.",
-        "details": "Универсальных прогнозов не существует. Для каждого матча мы учитываем контекст: форму команд, составы, мотивацию, историю очных встреч и другие факторы, влияющие на исход."
+        "title": "Abordagem individualizada",
+        "description": "Cada prognóstico é precedido de uma análise aprofundada do jogo.",
+        "details": "Não existem prognósticos universais. Para cada jogo, consideramos a forma das equipas, os onzes, a motivação, o histórico de confrontos diretos e outros fatores que influenciam o resultado."
       },
       {
-        "title": "Экспертная поддержка",
-        "description": "Всегда на связи с нашими подписчиками.",
-        "details": "Наша команда открыта к общению: отвечаем на вопросы подписчиков, объясняем логику прогнозов и разбираем спорные ситуации. Вы всегда можете рассчитывать на обратную связь."
+        "title": "Apoio especializado",
+        "description": "Estamos sempre em contacto com os nossos subscritores.",
+        "details": "A nossa equipa está aberta ao diálogo: respondemos às perguntas dos subscritores, explicamos a lógica dos prognósticos e analisamos situações controversas. Pode sempre contar com uma resposta."
       }
     ]
   },
   "howToChooseBookmaker": {
-    "title": "Как выбрать букмекера для ставок на спорт в интернете",
+    "title": "Como escolher uma casa de apostas desportivas online",
     "criteria": [
       {
-        "title": "Лицензия",
-        "description": "На российском рынке беттинга есть более 20 легальных компаний, осуществляющих деятельность уже как минимум несколько лет. Поэтому при выборе между новой БК и старой проверенной конторой предпочтение стоит отдавать последней. Также стоит играть только в легальных БК, деятельность которых регулируется ФНС РФ. Так вы будете защищены от обмана и сможете получить свои деньги при любых форс-мажорных обстоятельствах со стороны букмекера."
+        "title": "Licença",
+        "description": "O mercado russo de apostas conta com mais de 20 empresas legais que operam há pelo menos vários anos. Assim, ao escolher entre uma casa de apostas nova e uma já estabelecida, deve dar preferência à segunda. Deve também utilizar apenas casas de apostas legais reguladas pelo Serviço Fiscal Federal da Rússia. Desta forma, estará protegido contra fraudes e poderá recuperar o seu dinheiro em quaisquer circunstâncias de força maior que afetem a casa de apostas."
       },
       {
-        "title": "Виды спорта",
-        "description": "Нормальным показателем считается минимум 20-25 спортивных видов в прематч-линии и по несколько дивизионов (лиг) для каждого вида спорта и страны. Важно, чтобы присутствовали все основные дисциплины: футбол, хоккей, баскетбол, волейбол, теннис, MMA, киберспорт. Топовые букмекеры также предлагают клиентам экзотические виды спорта, например, гэльский футбол, керлинг, гольф."
+        "title": "Modalidades desportivas",
+        "description": "Considera-se normal uma oferta de pelo menos 20–25 modalidades no pré-jogo e várias divisões (ligas) por modalidade e país. É importante incluir as principais disciplinas: futebol, hóquei no gelo, basquetebol, voleibol, ténis, MMA e desportos eletrónicos. As principais casas de apostas também disponibilizam modalidades menos comuns, como futebol gaélico, curling e golfe."
       },
       {
-        "title": "Live ставки",
-        "description": "Популярность лайв-ставок мало чем уступает прематч-пари, поэтому важно, чтобы букмекер предлагал пользователям насыщенный лайв с высокими коэффициентами и конкурентной росписью. Ведущие букмекеры добавляют в лайв более 90% матчей из прематч-линии и реализуют интересный функционал: инфографику, текстовые трансляции, видеотрансляции. Еще один важный критерий – быстрота приема пари в лайве. Хорошим показателем считается время не более 5-7 секунд."
+        "title": "Apostas ao vivo",
+        "description": "As apostas ao vivo são quase tão populares como as apostas pré-jogo, pelo que é importante disponibilizar uma oferta ao vivo abrangente, com odds elevadas e mercados competitivos. As principais casas de apostas incluem ao vivo mais de 90% dos jogos pré-jogo e disponibilizam funcionalidades como infográficos, comentários em texto e transmissões de vídeo. Outro critério importante é a rapidez de aceitação das apostas ao vivo. Um bom indicador é não ultrapassar 5–7 segundos."
       },
       {
-        "title": "Коэффициенты",
-        "description": "Это ключевой показатель в букмекерских конторах, от которого напрямую зависит прибыльность игрока, особенно на длинной дистанции. Котировки принято считать по марже букмекера – комиссии, которую БК берет себе с каждой ставки. Нормальная маржа – около 2-3% на топовые матчи главных видов спорта."
+        "title": "Odds",
+        "description": "Este é um indicador fundamental das casas de apostas, do qual depende diretamente a rentabilidade do jogador, sobretudo a longo prazo. As odds são normalmente avaliadas pela margem da casa de apostas, ou seja, a comissão retida em cada aposta. Uma margem normal situa-se em torno de 2–3% nos principais jogos das modalidades mais populares."
       },
       {
-        "title": "Трансляции матчей",
-        "description": "Возможность смотреть матч в прямом эфире на сайте или в приложении БК – важный критерий, особенно для тех, кто играет в лайве. Благодаря трансляции игрок сможет лучше оценить шансы спортсмена или команды, а также быстрее среагировать на изменения ситуации в поединке. При выборе БК следует обращать внимание, насколько часто матчи сопровождаются трансляциями и какая стоит задержка эфира."
+        "title": "Transmissões de jogos",
+        "description": "A possibilidade de ver jogos em direto no site ou na aplicação da casa de apostas é importante, sobretudo para quem aposta ao vivo. As transmissões permitem avaliar melhor as hipóteses de um atleta ou equipa e reagir mais rapidamente às alterações durante o jogo. Ao escolher uma casa de apostas, tenha em conta a frequência das transmissões e o respetivo atraso."
       },
       {
-        "title": "Размер ставок",
-        "description": "Букмекерские конторы устанавливают ограничения на размер ставок. Чем шире лимиты у букмекера, тем удобнее игроку варьировать свои ставки. Нормальными показателями считается минимальная сумма пари в 50-100 рублей, а максимальная – от 500 000 рублей и выше. Часто в БК можно встретить плавающие лимиты на максимальный размер пари – в этом случае возможная сумма зависит от конкретного исхода."
+        "title": "Limites de aposta",
+        "description": "As casas de apostas estabelecem limites para os montantes apostados. Quanto mais amplos forem os limites, mais flexibilidade terá o jogador para variar as apostas. Considera-se normal uma aposta mínima de 50–100 rublos e uma máxima de 500 000 rublos ou mais. Muitas casas de apostas têm limites máximos variáveis, pelo que o montante permitido depende do desfecho específico."
       },
       {
-        "title": "Платежные системы",
-        "description": "Возможность пополнения и вывода средств разными способами – еще один важнейший критерий, от которого зависит комфорт клиента. Топовые букмекеры предлагают игрокам все основные способы ввода и вывода: онлайн-кошельки, банковские карты, банковские переводы, интернет-сервисы, мобильные платежи, пополнение наличными в офисах БК или его партнеров."
+        "title": "Sistemas de pagamento",
+        "description": "A possibilidade de depositar e levantar fundos por vários métodos é outro critério fundamental para a comodidade do cliente. As principais casas de apostas disponibilizam os métodos mais comuns: carteiras digitais, cartões bancários, transferências bancárias, serviços online, pagamentos móveis e depósitos em numerário nos balcões da casa de apostas ou dos seus parceiros."
       },
       {
-        "title": "Горячая линия",
-        "description": "Наличие техподдержки очень важно при решении каких-либо спорных вопросов или просто для уточнения правил, особенностей БК. Чем больше способов связи со службой поддержки, тем лучше. У большинства букмекеров есть онлайн-чат, горячая линия и e-mail."
+        "title": "Linha de apoio",
+        "description": "O apoio ao cliente é muito importante para resolver questões controversas ou esclarecer as regras e características da casa de apostas. Quanto mais formas de contacto existirem, melhor. A maioria disponibiliza chat online, linha telefónica e e-mail."
       },
       {
-        "title": "Бонусы",
-        "description": "Наличие бонусов за регистрацию и акций помогает развиваться как новичкам, так и опытным клиентам БК. Стартовые бонусы позволят игроку увеличить баланс и делать ставки на более крупные суммы, не рискуя личными средствами. Также следует обратить внимание на наличие программы лояльности – системы набора баллов за активные ставки в букмекерской конторе. В будущем эти баллы можно обменять на деньги, фрибеты и другие награды."
+        "title": "Bónus",
+        "description": "Os bónus de registo e as promoções ajudam tanto os principiantes como os clientes experientes a desenvolver a sua atividade de apostas. Os bónus iniciais permitem aumentar o saldo e efetuar apostas de montantes superiores sem arriscar fundos próprios. Deve também prestar atenção aos programas de fidelização que atribuem pontos por apostas ativas. Posteriormente, estes pontos podem ser trocados por dinheiro, apostas grátis e outras recompensas."
       }
     ]
   },
   "bestOdds": {
-    "title": "Партнёрские площадки",
-    "subtitle": "Сравнивайте возможности спортивных сервисов. Информация о сотрудничестве появится после подтверждения условий партнёрской программы.",
+    "title": "Plataformas parceiras",
+    "subtitle": "Compare as funcionalidades dos serviços desportivos. As informações sobre parcerias serão disponibilizadas após a confirmação das condições do programa.",
     "items": [
-      { "id": "1xbet", "name": "1xBet", "odds": "1.72" },
-      { "id": "bet365", "name": "bet365", "odds": "1.68" },
-      { "id": "winline", "name": "Winline", "odds": "1.66" },
-      { "id": "pari", "name": "PARI", "odds": "1.64" }
+      {
+        "id": "1xbet",
+        "name": "1xBet",
+        "odds": "1.72"
+      },
+      {
+        "id": "bet365",
+        "name": "bet365",
+        "odds": "1.68"
+      },
+      {
+        "id": "winline",
+        "name": "Winline",
+        "odds": "1.66"
+      },
+      {
+        "id": "pari",
+        "name": "PARI",
+        "odds": "1.64"
+      }
     ]
   },
   "forecastsCreationSteps": {
-    "title": "Как мы создаем прогнозы",
-    "description": "От сбора данных до точных прогнозов — прозрачный процесс.",
-    "detailsLabel": "Подробности этапа",
-    "closeLabel": "Закрыть",
-    "stepLabel": "Этап",
-    "moreLabel": "Подробнее об этапе",
-    "ofLabel": "из",
+    "title": "Como elaboramos os prognósticos",
+    "description": "Da recolha de dados aos prognósticos rigorosos — um processo transparente.",
+    "detailsLabel": "Detalhes da etapa",
+    "closeLabel": "Fechar",
+    "stepLabel": "Etapa",
+    "moreLabel": "Saber mais sobre esta etapa",
+    "ofLabel": "de",
     "steps": [
       {
         "number": "01",
-        "title": "Сбор данных",
-        "description": "Статистика, составы команд, форма, очные встречи и другие факторы",
-        "details": "Собираем результаты, показатели домашних и гостевых матчей, очные встречи и доступную информацию о составах. При неполных данных отмечаем ограничения и не выдаём их за подтверждённые факты."
+        "title": "Recolha de dados",
+        "description": "Estatísticas, onzes, forma das equipas, confrontos diretos e outros fatores",
+        "details": "Recolhemos resultados, indicadores de jogos em casa e fora, confrontos diretos e informações disponíveis sobre os onzes. Quando os dados estão incompletos, assinalamos as limitações e não apresentamos informação não confirmada como facto."
       },
       {
         "number": "02",
-        "title": "AI анализ",
-        "description": "Наши модели анализируют тысячи параметров",
-        "details": "Модель сравнивает признаки матча, оценивает вероятности событий и выявляет потенциальные расхождения с рыночной оценкой. Все выводы остаются вероятностными."
+        "title": "Análise por IA",
+        "description": "Os nossos modelos analisam milhares de parâmetros",
+        "details": "O modelo compara as variáveis do jogo, estima as probabilidades dos acontecimentos e identifica possíveis divergências face à avaliação do mercado. Todas as conclusões são probabilísticas."
       },
       {
         "number": "03",
-        "title": "Экспертная оценка",
-        "description": "Проверка и корректировка нашими аналитиками",
-        "details": "Аналитики проверяют корректность данных и здравый смысл прогноза, учитывают ситуацию с составами и не публикуют неподтверждённые выводы без оговорок."
+        "title": "Avaliação por especialistas",
+        "description": "Verificação e correção pelos nossos analistas",
+        "details": "Os nossos analistas verificam a exatidão dos dados e a coerência do prognóstico, têm em conta os onzes e não publicam conclusões não confirmadas sem as devidas ressalvas."
       },
       {
         "number": "04",
-        "title": "Публикация",
-        "description": "Только лучшие прогнозы с подробным обоснованием",
-        "details": "Для опубликованного прогноза показываются матч, выбранный рынок, коэффициент и объяснение. После завершения матча результат рассчитывается по заранее обозначенным правилам."
+        "title": "Publicação",
+        "description": "Apenas os melhores prognósticos, com fundamentação detalhada",
+        "details": "Cada prognóstico publicado apresenta o jogo, o mercado selecionado, as odds e a explicação. Após o fim do jogo, o resultado é liquidado de acordo com regras previamente definidas."
       }
     ]
   },
   "hero": {
-    "titleStart": "Спортивные прогнозы с аргументами и",
-    "titleEnd": "реальными данными",
-    "description": "Профессиональная аналитика, статистика и глубокое понимание матча — только проверенные и обоснованные выводы.",
-    "primaryCta": "Получить прогноз",
-    "secondaryCta": "Как это работает?",
+    "titleStart": "Prognósticos desportivos com fundamentação e",
+    "titleEnd": "dados reais",
+    "description": "Análise profissional, estatísticas e conhecimento aprofundado do jogo — apenas conclusões verificadas e fundamentadas.",
+    "primaryCta": "Obter prognóstico",
+    "secondaryCta": "Como funciona?",
     "features": [
-      { "icon": "target", "label": "Только проверенные матчи" },
-      { "icon": "chart", "label": "Реальная статистика" },
-      { "icon": "headset", "label": "Поддержка 24/7" },
-      { "icon": "analytics", "label": "Профессиональная аналитика" }
+      {
+        "icon": "target",
+        "label": "Apenas jogos verificados"
+      },
+      {
+        "icon": "chart",
+        "label": "Estatísticas reais"
+      },
+      {
+        "icon": "headset",
+        "label": "Apoio 24/7"
+      },
+      {
+        "icon": "analytics",
+        "label": "Análise profissional"
+      }
     ],
     "matchCard": {
-      "label": "Топ-матч для прогноза",
-      "date": "11 июня 2024 • 22:00",
-      "league": "Англия. Премьер-лига",
-      "homeTeam": "Манчестер Сити",
-      "awayTeam": "Арсенал",
-      "predictionLabel": "Наш прогноз",
-      "predictionText": "Победа Манчестер Сити и тотал больше 2.5",
+      "label": "Jogo em destaque para prognóstico",
+      "date": "11 de junho de 2024 • 22:00",
+      "league": "Inglaterra. Premier League",
+      "homeTeam": "Manchester City",
+      "awayTeam": "Arsenal",
+      "predictionLabel": "O nosso prognóstico",
+      "predictionText": "Vitória do Manchester City e mais de 2,5 golos",
       "odds": "1.72",
-      "note": "Статистика показывает, что в домашних матчах «Арсенала» Манчестер Сити забивает 2-3 гола за игру",
-      "cta": "Смотреть прогноз"
+      "note": "As estatísticas mostram que o Manchester City marca 2–3 golos por jogo nos encontros em casa do Arsenal",
+      "cta": "Ver prognóstico"
     },
     "bottomStats": [
       {
         "icon": "predictions",
         "number": "1200+",
-        "label": "Проверенных прогнозов на все время"
+        "label": "Prognósticos verificados desde sempre"
       },
       {
         "icon": "success",
         "number": "68%",
-        "label": "Средняя проходимость прогнозов"
+        "label": "Taxa média de acerto dos prognósticos"
       },
-      { "icon": "championships", "number": "6", "label": "Топ-чемпионатов" },
-      { "icon": "support", "number": "24/7", "label": "Поддержка игроков" }
+      {
+        "icon": "championships",
+        "number": "6",
+        "label": "Principais campeonatos"
+      },
+      {
+        "icon": "support",
+        "number": "24/7",
+        "label": "Apoio aos jogadores"
+      }
     ]
   },
   "forecastsAbout": {
     "sections": [
       {
         "id": "intro",
-        "title": "Прогнозы на футбол от экспертов Online-Bookmakers.com",
-        "content": "Прогнозы на футбольные игры будут успешными, если в основе предматчевого разбора лежит грамотная и точная аналитика. На портале Online-Bookmakers.com каждый день публикуются прогнозы на футбол от опытных экспертов. Мы предоставляем полезную информацию, которая помогает добиваться хороших результатов в онлайн беттинге. Вся футбольная аналитика является бесплатной и доступна для каждого пользователя нашего сайта."
+        "title": "Prognósticos de futebol dos especialistas do Online-Bookmakers.com",
+        "content": "Os prognósticos de futebol serão bem-sucedidos se a avaliação pré-jogo assentar numa análise competente e rigorosa. No portal Online-Bookmakers.com são publicados diariamente prognósticos de futebol de especialistas experientes. Disponibilizamos informação útil para ajudar a obter bons resultados nas apostas online. Toda a análise de futebol é gratuita e acessível a todos os utilizadores do nosso site."
       },
       {
         "id": "problem",
         "title": "",
-        "content": "Поклонники футбола, которые не играют в букмекерских конторах, всегда пытаются предсказать итоговый результат наиболее интересных игр. Они делают это ради спортивного интереса. В свою очередь, неопытные беттеры стараются угадать исходы футбольных матчей, ставя на кон реальные деньги. Ошибки допускают и те, и другие."
+        "content": "Os adeptos de futebol que não apostam em casas de apostas tentam sempre prever o resultado final dos jogos mais interessantes, por puro interesse desportivo. Por sua vez, os apostadores inexperientes tentam adivinhar os desfechos dos jogos de futebol, arriscando dinheiro real. Ambos cometem erros."
       }
     ],
-    "highlightText": "Одно дело – разбираться в футболе и ставить на результат финала ЧМ. И совсем другое – составлять качественные прогнозы.",
-    "approachTitle": "Как работают профессиональные аналитики",
-    "approachDescription": "Профессиональные аналитики знают секрет, как можно обыгрывать букмекерские конторы на дистанции. Разгадка кроется в глубоком изучении статистических данных и учете целого ряда сопутствующих факторов, способных повлиять на результат спортивного события.",
+    "highlightText": "Perceber de futebol e apostar no resultado da final do Mundial é uma coisa. Elaborar prognósticos de qualidade é outra completamente diferente.",
+    "approachTitle": "Como trabalham os analistas profissionais",
+    "approachDescription": "Os analistas profissionais conhecem o segredo para superar as casas de apostas a longo prazo. A chave está no estudo aprofundado dos dados estatísticos e na consideração de diversos fatores que podem influenciar o resultado de um evento desportivo.",
     "approachItems": [
       {
-        "title": "Статистическая база",
-        "description": "Работа с собственной обширной базой футбольной статистики и с закрытыми источниками данных."
+        "title": "Base de dados estatísticos",
+        "description": "Utilização de uma vasta base de dados própria de estatísticas de futebol e de fontes de dados privadas."
       },
       {
-        "title": "Модель xG",
-        "description": "Построение точной модели xG (expected goals) для объективной оценки качественного состояния футбольной команды."
+        "title": "Modelo xG",
+        "description": "Construção de um modelo xG (expected goals, golos esperados) rigoroso para avaliar objetivamente o nível de desempenho de uma equipa de futebol."
       },
       {
-        "title": "Индивидуальные показатели",
-        "description": "Обработка информации, связанной с индивидуальными показателями игроков и сезонными особенностями футбольных лиг."
+        "title": "Indicadores individuais",
+        "description": "Tratamento de informação sobre o desempenho individual dos jogadores e as características sazonais das ligas de futebol."
       },
       {
-        "title": "Мониторинг линий",
-        "description": "Постоянный мониторинг движения букмекерских линий."
+        "title": "Monitorização das odds",
+        "description": "Monitorização contínua dos movimentos das odds das casas de apostas."
       }
     ],
-    "factorsTitle": "Что учитывают эксперты при составлении прогнозов",
+    "factorsTitle": "O que os especialistas consideram ao elaborar prognósticos",
     "factorsItems": [
-      "Уровень соперников",
-      "Актуальное состояние команд",
-      "Историю матчей между соперничающими клубами",
-      "Фактор домашнего/гостевого поля",
-      "Индивидуальные показатели ведущих игроков",
-      "Уровень мотивации на конкретный матч",
-      "Сезонный фактор и погодные условия"
+      "Nível dos adversários",
+      "Estado atual das equipas",
+      "Histórico de confrontos entre os clubes adversários",
+      "Fator casa/fora",
+      "Desempenho individual dos principais jogadores",
+      "Nível de motivação para o jogo em questão",
+      "Fatores sazonais e condições meteorológicas"
     ],
     "advantageSections": [
       {
-        "title": "Бесплатные футбольные прогнозы или собственный анализ?",
-        "content": "Проходимость ставки многократно увеличится, если предматчевый прогноз был качественным. Не экономьте время на кропотливую аналитическую работу. Результат того стоит!"
+        "title": "Prognósticos de futebol gratuitos ou análise própria?",
+        "content": "A probabilidade de uma aposta vencedora aumenta várias vezes se o prognóstico pré-jogo for de qualidade. Não poupe tempo no trabalho de análise minucioso. O resultado vale a pena!"
       },
       {
-        "title": "Почему стоит доверять нашим прогнозам",
-        "content": "Но как быть начинающим игрокам, которые не в состоянии обработать большой объем статистических данных и учесть целый ряд сопутствующих факторов? Ответ очевиден: воспользоваться бесплатными прогнозами, публикуемыми на сайте Online-Bookmakers.com."
+        "title": "Por que razão pode confiar nos nossos prognósticos",
+        "content": "Mas e os principiantes que não conseguem tratar grandes volumes de dados estatísticos e ter em conta diversos fatores? A resposta é óbvia: utilizar os prognósticos gratuitos publicados no Online-Bookmakers.com."
       }
     ],
     "advantageItems": [
       {
-        "title": "Многолетний опыт",
-        "description": "Опыт экспертов, которые «варятся» в сфере беттинга с 2001 года."
+        "title": "Vários anos de experiência",
+        "description": "Experiência de especialistas envolvidos no mundo das apostas desde 2001."
       },
       {
-        "title": "Огромная статистическая база",
-        "description": "Содержащая в себе буквально весь мировой футбол."
+        "title": "Vasta base de dados estatísticos",
+        "description": "Que abrange praticamente todo o futebol mundial."
       },
       {
-        "title": "Узкопрофильная специализация",
-        "description": "Футбольный отдел, сфокусированный только на этом виде спорта."
+        "title": "Especialização específica",
+        "description": "Um departamento de futebol dedicado exclusivamente a esta modalidade."
       }
     ],
-    "disclaimer": "Ни один предматчевый прогноз на футбол, даже составленный профессионалами, не является 100% гарантией выигрыша. Всесторонний анализ статистической информации только повышает вероятность прохода ставки и может служить основой для собственных выводов. Лучшие ставки на футбол выбираются исходя из соотношения риска и потенциальной прибыли. Такой подход является оптимальным в долгосрочной перспективе и позволяет заработать на беттинге реальные деньги. Ведите грамотный банкролл-менеджмент, не играйте на заемные средства и адекватно оценивайте возможные риски.",
-    "footballFeaturesTitle": "Особенности футбола как вида спорта для ставок",
-    "footballFeaturesDescription": "Делая ставки на футбол, необходимо учитывать особенности этого вида спорта по сравнению с остальными:",
+    "disclaimer": "Nenhum prognóstico de futebol pré-jogo, mesmo elaborado por profissionais, constitui uma garantia de ganho de 100%. Uma análise abrangente dos dados estatísticos apenas aumenta a probabilidade de uma aposta vencedora e pode servir de base às suas próprias conclusões. As melhores apostas de futebol são selecionadas de acordo com a relação entre o risco e o lucro potencial. Esta abordagem é ideal a longo prazo e permite ganhar dinheiro real com apostas. Faça uma gestão responsável da banca, não jogue com dinheiro emprestado e avalie os riscos potenciais de forma realista.",
+    "footballFeaturesTitle": "Características do futebol enquanto modalidade de apostas",
+    "footballFeaturesDescription": "Ao apostar em futebol, é necessário ter em conta as características que o distinguem das restantes modalidades:",
     "footballFeatures": [
       {
-        "title": "Низкая результативность",
-        "description": "В среднем в матче забивается 2-3 гола. Каждый гол серьезно влияет на исход поединка. Большое количество побед аутсайдеров — андердогу достаточно забить и не пропустить, чтоб взять верх."
+        "title": "Baixa média de golos",
+        "description": "Em média, são marcados 2–3 golos por jogo. Cada golo influencia significativamente o desfecho. As equipas menos favoritas vencem muitas vezes: basta-lhes marcar e não sofrer golos para ganhar."
       },
       {
-        "title": "Влияние арбитров",
-        "description": "Судейский вопрос – один из самых больных в футболе. Арбитр может убивать игру постоянными свистками, сбивая темп и мешая фавориту."
+        "title": "Influência dos árbitros",
+        "description": "A arbitragem é uma das questões mais controversas do futebol. Um árbitro pode prejudicar o jogo com interrupções constantes, quebrando o ritmo e dificultando a atuação do favorito."
       },
       {
-        "title": "Зависимость от погоды",
-        "description": "Жара, дождь, снег, ветер – все это влияет на игру. Состояние газона также играет важную роль."
+        "title": "Dependência das condições meteorológicas",
+        "description": "O calor, a chuva, a neve e o vento influenciam o jogo. O estado do relvado também desempenha um papel importante."
       },
       {
-        "title": "Договорные матчи",
-        "description": "В футболе наибольше денег, поэтому договорняки встречаются чаще, чем в других видах спорта."
+        "title": "Manipulação de jogos",
+        "description": "O futebol movimenta mais dinheiro, pelo que a manipulação de jogos ocorre com maior frequência do que noutras modalidades."
       },
       {
-        "title": "Фактор своего поля",
-        "description": "Дома все спортсмены выступают лучше. В Южной Америке и Африке домашнее поле значит куда больше, чем в Европе, Азии и Северной Америке."
+        "title": "Fator casa",
+        "description": "Todos os atletas têm melhor desempenho em casa. Na América do Sul e em África, o fator casa é muito mais importante do que na Europa, na Ásia e na América do Norte."
       },
       {
-        "title": "Система VAR",
-        "description": "С внедрением VAR изменился футбольный беттинг. Стало больше отмененных голов, увеличилось количество пенальти, арбитры начали компенсировать намного больше времени."
+        "title": "Sistema VAR",
+        "description": "A introdução do VAR alterou as apostas no futebol. Há mais golos anulados, aumentou o número de penáltis e os árbitros passaram a conceder muito mais tempo de compensação."
       }
     ]
   },
   "forecastsHero": {
-    "title": "Прогнозы на футбол",
-    "description": "В этом разделе Вы найдете свежие прогнозы ставок на футбол от наших экспертов. Пройдите на страницу матча, чтобы ознакомится с аналитикой и узнать лучшие варианты для пари."
+    "title": "Prognósticos de futebol",
+    "description": "Nesta secção encontrará os prognósticos mais recentes de apostas em futebol dos nossos especialistas. Aceda à página do jogo para consultar a análise e conhecer as melhores opções de aposta."
   },
   "footer": {
     "sections": [
       {
-        "title": "Навигация",
+        "title": "Navegação",
         "links": [
-          { "label": "Главная" },
-          { "label": "Новости" },
-          { "label": "Прогнозы" },
-          { "label": "Результаты" },
-          { "label": "Бонусы" }
+          {
+            "label": "Início"
+          },
+          {
+            "label": "Notícias"
+          },
+          {
+            "label": "Prognósticos"
+          },
+          {
+            "label": "Resultados"
+          },
+          {
+            "label": "Bónus"
+          }
         ]
       },
       {
-        "title": "Правовая информация",
+        "title": "Informações legais",
         "links": [
-          { "label": "Политика конфиденциальности" },
-          { "label": "Политика cookie" },
-          { "label": "Пользовательское соглашение" }
+          {
+            "label": "Política de Privacidade"
+          },
+          {
+            "label": "Política de Cookies"
+          },
+          {
+            "label": "Termos de Utilização"
+          }
         ]
       }
     ],
-    "copyright": "Football Stats. Все права защищены."
+    "copyright": "Football Stats. Todos os direitos reservados."
   },
   "header": {
-    "menuItems": [
-      { "label": "Главная" },
-      { "label": "Новости" },
-      { "label": "Прогнозы" },
-      { "label": "Результаты" },
-      { "label": "Бонусы" }
-    ],
-    "authButton": "Войти",
-    "mobileMenuAriaLabel": "Открыть меню",
-    "closeMenuAriaLabel": "Закрыть меню",
-    "profileAriaLabel": "Профиль пользователя"
+    "menuItems": {
+      "home": "Início",
+      "forecasts": "Previsões",
+      "results": "Estatísticas",
+      "broadcasts": "Transmissões",
+      "partners": "Parceiros",
+      "about": "Sobre nós",
+      "news": "Blog"
+    },
+    "authButton": "Entrar",
+    "mobileMenuAriaLabel": "Abrir menu",
+    "closeMenuAriaLabel": "Fechar menu",
+    "profileAriaLabel": "Perfil do usuário"
   },
   "notFound": {
     "errorCode": "404",
-    "title": "Страница не найдена",
-    "description": "Возможно, она была перемещена, или вы указали неверный адрес.",
-    "homeButton": "На главную"
+    "title": "Página não encontrada",
+    "description": "A página poderá ter sido movida ou o endereço introduzido poderá estar incorreto.",
+    "homeButton": "Voltar à página inicial"
   },
   "featuredMatches": {
-    "title": "В центре внимания"
+    "title": "Em destaque"
   },
   "news": {
-    "title": " Спортивные новости",
-    "link": "Ссылка"
+    "title": " Notícias desportivas",
+    "link": "Ligação"
   },
   "standingsTable": {
-    "title": " Турнирная таблица",
-    "ariaLabel": "Выберите лигу"
+    "title": " Classificação",
+    "ariaLabel": "Selecione uma liga"
   },
   "cookieConsent": {
-    "title": "🍪 Мы используем куки",
-    "description": "Мы используем файлы cookie для улучшения работы сайта, анализа трафика и персонализации контента. Продолжая использовать наш сайт, вы соглашаетесь с ",
-    "privacyPolicyLink": "политикой конфиденциальности",
-    "acceptButton": "Принять все",
-    "rejectButton": "Только необходимые"
+    "title": "🍪 Utilizamos cookies",
+    "description": "Utilizamos cookies para melhorar o funcionamento do site, analisar o tráfego e personalizar conteúdos. Ao continuar a utilizar o nosso site, aceita a nossa ",
+    "privacyPolicyLink": "política de privacidade",
+    "acceptButton": "Aceitar todos",
+    "rejectButton": "Apenas os necessários"
   },
   "bonusesHero": {
-    "title": "Бонусы букмекерских контор",
-    "description": "Букмекеры заинтересованы в привлечении как можно большего количества игроков, и поэтому работают над улучшением функционала, запускают масштабные рекламные акции, а также предлагают клиентам интересные бонусы. На нашем портале вы узнаете, какие бывают бонусы букмекерских контор, как их получить, что такое отыгрыш и как выполнить его требования."
+    "title": "Bónus das casas de apostas",
+    "description": "As casas de apostas procuram atrair o maior número possível de jogadores, pelo que melhoram as funcionalidades, lançam campanhas publicitárias de grande dimensão e oferecem bónus atrativos. No nosso portal ficará a conhecer os tipos de bónus, como obtê-los, o que são os requisitos de aposta e como cumpri-los."
   },
   "bonusesTypes": {
-    "title": "Виды бонусов букмекерских контор",
-    "description": "По способу получения и использования все вознаграждения в БК можно разделить на несколько видов:",
+    "title": "Tipos de bónus das casas de apostas",
+    "description": "As recompensas das casas de apostas podem ser divididas em vários tipos consoante a forma como são obtidas e utilizadas:",
     "types": [
       {
-        "name": "Фрибет",
-        "description": "Наиболее частый тип бонуса, представляющий собой бесплатную ставку за регистрацию, установку приложения или депозит. Как правило, фрибет не нужно отыгрывать, а достаточно поставить его один раз на любое событие и забрать чистую прибыль в качестве подарка."
+        "name": "Aposta grátis",
+        "description": "O tipo de bónus mais comum: uma aposta grátis por registar-se, instalar a aplicação ou efetuar um depósito. Regra geral, as apostas grátis não exigem requisitos de aposta; basta utilizá-las uma vez num evento e receber o lucro líquido como oferta."
       },
       {
-        "name": "Бонус за депозит",
-        "description": "Обычно дается новым клиентам за первое пополнение счета, реже – за последующие внесения средств. Сумма вознаграждения может варьироваться от 10% до 500% от суммы депозита. У разных букмекеров можно встретить разные условия отыгрыша, зачастую заключающиеся в совершении ставок на общую сумму в несколько раз больше размера пополнения."
+        "name": "Bónus de depósito",
+        "description": "Normalmente atribuído a novos clientes no primeiro depósito e, menos frequentemente, nos depósitos seguintes. A recompensa pode variar entre 10% e 500% do montante depositado. Os requisitos de aposta variam consoante a casa de apostas e muitas vezes implicam efetuar apostas cujo total corresponde a várias vezes o valor do depósito."
       },
       {
-        "name": "Кэшбек",
-        "description": "Возврат некоторой части денег на счет клиента за выполнение каких-либо условий."
+        "name": "Cashback",
+        "description": "Devolução de parte do dinheiro à conta do cliente mediante o cumprimento de determinadas condições."
       },
       {
-        "name": "Страховка пари",
-        "description": "Возможность сделать ставку и в случае ее проигрыша получить обратно деньги, либо часть суммы пари."
+        "name": "Seguro de aposta",
+        "description": "Possibilidade de efetuar uma aposta e receber o dinheiro ou parte do montante apostado de volta em caso de perda."
       },
       {
-        "name": "Улучшенные коэффициенты",
-        "description": "Сюда входят прибавки к выигрышу по конкретным матчам или видам пари, 0% маржа, экспресс дня и прочие предложения, связанные с повышенными котировками."
+        "name": "Odds melhoradas",
+        "description": "Incluem aumentos dos ganhos em jogos ou tipos de aposta específicos, margem de 0%, múltipla do dia e outras ofertas associadas a odds melhoradas."
       },
       {
-        "name": "Подарок на День рождения",
-        "description": "Специальная награда на День рождения клиента."
+        "name": "Presente de aniversário",
+        "description": "Uma recompensa especial no aniversário do cliente."
       }
     ],
-    "loyaltyTitle": "Программа лояльности",
-    "loyaltyText": "Также отдельно стоит выделить программу лояльности – накопительную систему бонусов БК, в которой обычно игрокам даются баллы или очки. Их можно потратить на приобретение различных видов вознаграждения. Для повышения уровня в программе лояльности необходимо делать как можно больше ставок."
+    "loyaltyTitle": "Programa de fidelização",
+    "loyaltyText": "Importa também destacar os programas de fidelização: sistemas cumulativos de bónus em que os jogadores recebem normalmente pontos. Estes podem ser utilizados para adquirir vários tipos de recompensas. Para subir de nível no programa de fidelização, é necessário efetuar o maior número possível de apostas."
   },
   "matchesList": {
-    "upcomingTitle": "Ближайшие матчи",
-    "pastTitle": "Прошедшие матчи",
-    "defaultTitle": "Матчи",
-    "emptyState": "Матчи не найдены",
-    "selectAriaLabel": "Выберите лигу"
+    "upcomingTitle": "Próximos jogos",
+    "pastTitle": "Jogos anteriores",
+    "defaultTitle": "Jogos",
+    "emptyState": "Nenhum jogo encontrado",
+    "selectAriaLabel": "Selecione uma liga"
   },
   "bonusesList": {
-    "bonusAmountLabel": "Сумма бонуса",
-    "minOddsLabel": "Мин. коэффициент",
-    "wageringLabel": "Отыгрыш",
-    "termsButton": "Условия бонуса",
-    "warning": "18+ | Играйте ответственно"
+    "bonusAmountLabel": "Montante do bónus",
+    "minOddsLabel": "Odds mínimas",
+    "wageringLabel": "Requisitos de aposta",
+    "termsButton": "Condições do bónus",
+    "warning": "18+ | Jogue de forma responsável"
   },
   "loginForm": {
-    "title": "Вход в аккаунт",
-    "emailLabel": "Email",
+    "title": "Iniciar sessão na sua conta",
+    "emailLabel": "E-mail",
     "emailPlaceholder": "example@mail.com",
-    "passwordLabel": "Пароль",
-    "passwordPlaceholder": "Пароль",
-    "submitButton": "Войти",
-    "submittingButton": "Вход...",
-    "registerLink": "Нет аккаунта? Зарегистрироваться"
+    "passwordLabel": "Palavra-passe",
+    "passwordPlaceholder": "Palavra-passe",
+    "submitButton": "Iniciar sessão",
+    "submittingButton": "A iniciar sessão...",
+    "registerLink": "Não tem conta? Registe-se"
   },
   "validation": {
     "email": {
-      "required": "Email обязателен",
-      "invalid": "Введите корректный email"
+      "required": "O e-mail é obrigatório",
+      "invalid": "Introduza um endereço de e-mail válido"
     },
     "password": {
-      "min": "Пароль должен содержать минимум 6 символов",
-      "uppercase": "Пароль должен содержать хотя бы одну заглавную букву",
-      "digit": "Пароль должен содержать хотя бы одну цифру"
+      "min": "A palavra-passe deve conter pelo menos 6 caracteres",
+      "uppercase": "A palavra-passe deve conter pelo menos uma letra maiúscula",
+      "digit": "A palavra-passe deve conter pelo menos um algarismo"
     },
     "name": {
-      "required": "Имя обязательно",
-      "min": "Имя должно содержать минимум 2 символа"
+      "required": "O nome é obrigatório",
+      "min": "O nome deve conter pelo menos 2 caracteres"
     },
     "confirmPassword": {
-      "required": "Подтверждение пароля обязательно",
-      "match": "Пароли не совпадают"
+      "required": "A confirmação da palavra-passe é obrigatória",
+      "match": "As palavras-passe não coincidem"
     }
   },
   "registerForm": {
-    "title": "Регистрация",
-    "nameLabel": "Имя",
-    "namePlaceholder": "Введите имя",
-    "emailLabel": "Email",
+    "title": "Registo",
+    "nameLabel": "Nome",
+    "namePlaceholder": "Introduza o seu nome",
+    "emailLabel": "E-mail",
     "emailPlaceholder": "example@mail.com",
-    "passwordLabel": "Пароль",
-    "passwordPlaceholder": "Минимум 6 символов",
-    "confirmPasswordLabel": "Подтверждение пароля",
-    "confirmPasswordPlaceholder": "Повторите пароль",
-    "submitButton": "Зарегистрироваться",
-    "submittingButton": "Регистрация...",
-    "loginLink": "Уже есть аккаунт? Войти"
+    "passwordLabel": "Palavra-passe",
+    "passwordPlaceholder": "Pelo menos 6 caracteres",
+    "confirmPasswordLabel": "Confirmar palavra-passe",
+    "confirmPasswordPlaceholder": "Repita a palavra-passe",
+    "submitButton": "Registar-se",
+    "submittingButton": "A registar...",
+    "loginLink": "Já tem conta? Inicie sessão"
   },
   "reviewsHero": {
-    "title": "Отзывы о букмекерских конторах",
-    "description": "Мы собрали реальные отзывы игроков о легальных букмекерах России. Узнайте, какие БК честно выплачивают выигрыши, как быстро работает поддержка и где действительно стоит регистрироваться.",
-    "badge": "Проверено редакцией",
-    "ctaLabel": "Оставить отзыв",
+    "title": "Avaliações de casas de apostas",
+    "description": "Reunimos avaliações reais de jogadores sobre casas de apostas legais na Rússia. Saiba quais pagam os ganhos de forma honesta, com que rapidez responde o apoio ao cliente e onde vale realmente a pena registar-se.",
+    "badge": "Verificado pela redação",
+    "ctaLabel": "Deixar uma avaliação",
     "stats": [
-      { "number": "200+", "label": "Проверенных БК" },
-      { "number": "50 000+", "label": "Отзывов игроков" },
-      { "number": "24/7", "label": "Модерация отзывов" },
-      { "number": "10 лет", "label": "Опыта в беттинге" }
+      {
+        "number": "200+",
+        "label": "Casas de apostas verificadas"
+      },
+      {
+        "number": "50 000+",
+        "label": "Avaliações de jogadores"
+      },
+      {
+        "number": "24/7",
+        "label": "Moderação de avaliações"
+      },
+      {
+        "number": "10 anos",
+        "label": "De experiência em apostas"
+      }
     ],
     "highlights": [
       {
-        "title": "Только легальные БК",
-        "description": "Публикуем отзывы исключительно о букмекерах с лицензией ФНС РФ."
+        "title": "Apenas casas de apostas legais",
+        "description": "Publicamos avaliações exclusivamente de casas de apostas licenciadas pelo Serviço Fiscal Federal da Rússia."
       },
       {
-        "title": "Без накруток",
-        "description": "Все отзывы проходят ручную модерацию и проверку на достоверность."
+        "title": "Sem manipulação de avaliações",
+        "description": "Todas as avaliações são moderadas manualmente e verificadas quanto à autenticidade."
       },
       {
-        "title": "Реальный опыт игроков",
-        "description": "Мы не пишем отзывы за букмекеров — только мнения настоящих клиентов."
+        "title": "Experiência real dos jogadores",
+        "description": "Não escrevemos avaliações em nome das casas de apostas — apenas opiniões de clientes reais."
       }
     ]
   },
   "reviewsMethodology": {
-    "title": "Как мы собираем и проверяем отзывы",
-    "description": "Каждый отзыв на нашем портале проходит ручную проверку. Мы не публикуем заказные материалы и не удаляем критику — только подтверждённые мнения реальных игроков.",
+    "title": "Como recolhemos e verificamos avaliações",
+    "description": "Cada avaliação no nosso portal é verificada manualmente. Não publicamos conteúdos encomendados nem removemos críticas — apenas opiniões verificadas de jogadores reais.",
     "steps": [
       {
         "number": "01",
-        "title": "Сбор отзывов",
-        "description": "Мы принимаем отзывы от зарегистрированных пользователей через форму на сайте, а также собираем обратную связь в тематических сообществах и на партнёрских площадках."
+        "title": "Recolha de avaliações",
+        "description": "Aceitamos avaliações de utilizadores registados através de um formulário no site e recolhemos também opiniões em comunidades temáticas e em plataformas parceiras."
       },
       {
         "number": "02",
-        "title": "Проверка авторства",
-        "description": "Перед публикацией мы проверяем, что автор действительно играл в указанной БК: анализируем историю активности, дату регистрации и наличие подтверждённых данных."
+        "title": "Verificação da autoria",
+        "description": "Antes de publicar, verificamos se o autor jogou efetivamente na casa de apostas indicada: analisamos o histórico de atividade, a data de registo e a existência de dados confirmados."
       },
       {
         "number": "03",
-        "title": "Модерация содержания",
-        "description": "Отзывы с оскорблениями, рекламой, недостоверными фактами и призывами к нарушению закона отклоняются. Мы сохраняем как положительные, так и отрицательные мнения."
+        "title": "Moderação de conteúdos",
+        "description": "As avaliações que contenham insultos, publicidade, factos incorretos ou incitamento à violação da lei são rejeitadas. Conservamos tanto opiniões positivas como negativas."
       },
       {
         "number": "04",
-        "title": "Публикация и обновление",
-        "description": "После проверки отзыв проходит финальную редактуру и публикуется. Если ситуация меняется — автор может обновить отзыв, а мы перепроверяем информацию."
+        "title": "Publicação e atualização",
+        "description": "Após a verificação, a avaliação passa por uma revisão editorial final e é publicada. Se a situação mudar, o autor pode atualizar a avaliação e nós voltamos a verificar a informação."
       }
     ],
-    "note": "Если вы считаете, что какой-то отзыв был опубликован ошибочно или нарушает правила — напишите нам на support@stats.net, и мы пересмотрим публикацию."
+    "note": "Se considerar que uma avaliação foi publicada por engano ou viola as regras, escreva-nos para support@stats.net e reavaliaremos a publicação."
   },
   "reviewsRating": {
-    "title": "Рейтинг букмекеров по отзывам игроков",
-    "description": "Средние оценки формируются на основе всех опубликованных отзывов за последние 12 месяцев. Чем больше отзывов — тем выше вес БК в рейтинге.",
-    "ratingLabel": "Рейтинг",
-    "reviewsLabel": "отзывов",
+    "title": "Classificação de casas de apostas por avaliações dos jogadores",
+    "description": "As classificações médias baseiam-se em todas as avaliações publicadas nos últimos 12 meses. Quanto mais avaliações, maior o peso da casa de apostas na classificação.",
+    "ratingLabel": "Classificação",
+    "reviewsLabel": "avaliações",
     "bookmakers": [
       {
         "rank": 1,
         "name": "Winline",
         "rating": 4.8,
         "reviewsCount": 12480,
-        "summary": "Быстрые выплаты, широкая линия и один из лучших лайв-разделов на рынке."
+        "summary": "Pagamentos rápidos, uma ampla oferta de mercados e uma das melhores secções de apostas ao vivo do mercado."
       },
       {
         "rank": 2,
-        "name": "Фонбет",
+        "name": "Fonbet",
         "rating": 4.7,
         "reviewsCount": 11250,
-        "summary": "Старейший легальный букмекер РФ с надёжной репутацией и развитой сетью ППС."
+        "summary": "A casa de apostas legal mais antiga da Rússia, com uma reputação sólida e uma ampla rede de pontos de apostas."
       },
       {
         "rank": 3,
         "name": "1xStavka",
         "rating": 4.6,
         "reviewsCount": 9870,
-        "summary": "Огромный выбор событий, высокие коэффициенты и удобное мобильное приложение."
+        "summary": "Uma enorme seleção de eventos, odds elevadas e uma aplicação móvel fácil de utilizar."
       },
       {
         "rank": 4,
-        "name": "Лига Ставок",
+        "name": "Liga Stavok",
         "rating": 4.5,
         "reviewsCount": 8320,
-        "summary": "Щедрые бонусы, качественная аналитика и стабильная работа платформы."
+        "summary": "Bónus generosos, análises de qualidade e funcionamento estável da plataforma."
       },
       {
         "rank": 5,
-        "name": "Леон",
+        "name": "Leon",
         "rating": 4.4,
         "reviewsCount": 7150,
-        "summary": "Хорошие коэффициенты на топовые события и удобная программа лояльности."
+        "summary": "Boas odds nos principais eventos e um programa de fidelização prático."
       }
     ]
   },
   "reviewsList": {
-    "title": "Отзывы игроков",
-    "description": "Реальные мнения клиентов легальных букмекеров России. Мы публикуем как положительные, так и отрицательные отзывы — без цензуры и накруток.",
-    "verifiedLabel": "Проверен",
-    "emptyState": "Пока нет отзывов. Станьте первым!"
+    "title": "Avaliações de jogadores",
+    "description": "Opiniões reais de clientes de casas de apostas legais na Rússia. Publicamos avaliações positivas e negativas — sem censura nem manipulação.",
+    "verifiedLabel": "Verificado",
+    "emptyState": "Ainda não existem avaliações. Seja o primeiro!"
   },
   "reviewsLeaveForm": {
-    "title": "Оставить отзыв",
-    "description": "Поделитесь своим опытом игры в букмекерской конторе. Мы публикуем как положительные, так и отрицательные отзывы — без модерации по заказу.",
-    "nameLabel": "Ваше имя",
-    "namePlaceholder": "Например, Алексей М.",
-    "bookmakerLabel": "Букмекерская контора",
-    "bookmakerPlaceholder": "Выберите БК",
-    "otherBookmakerLabel": "Название БК",
-    "otherBookmakerPlaceholder": "Введите название",
-    "ratingLabel": "Ваша оценка",
-    "textLabel": "Текст отзыва",
-    "textPlaceholder": "Расскажите о своём опыте: как давно играете, как проходит вывод средств, как работает поддержка...",
-    "submitButton": "Отправить отзыв",
-    "disclaimer": "Нажимая «Отправить», вы соглашаетесь с политикой конфиденциальности."
+    "title": "Deixar uma avaliação",
+    "description": "Partilhe a sua experiência com uma casa de apostas. Publicamos avaliações positivas e negativas — sem moderação por encomenda.",
+    "nameLabel": "O seu nome",
+    "namePlaceholder": "Por exemplo, Alexey M.",
+    "bookmakerLabel": "Casa de apostas",
+    "bookmakerPlaceholder": "Selecione uma casa de apostas",
+    "otherBookmakerLabel": "Nome da casa de apostas",
+    "otherBookmakerPlaceholder": "Introduza o nome",
+    "ratingLabel": "A sua classificação",
+    "textLabel": "Texto da avaliação",
+    "textPlaceholder": "Conte-nos a sua experiência: há quanto tempo joga, como funcionam os levantamentos, como responde o apoio ao cliente...",
+    "submitButton": "Enviar avaliação",
+    "disclaimer": "Ao clicar em «Enviar», aceita a política de privacidade."
   }
 }

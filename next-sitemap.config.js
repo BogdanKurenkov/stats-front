@@ -18,11 +18,12 @@ const ROBOTS_DISALLOW = ["/admin", "/auth", "/404"];
 
 const PRIORITY = {
   "/": { priority: 1.0, changefreq: "daily" },
-  "/news": { priority: 0.8, changefreq: "daily" },
-  "/forecasts": { priority: 0.8, changefreq: "daily" },
-  "/results": { priority: 0.8, changefreq: "daily" },
-  "/reviews": { priority: 0.8, changefreq: "daily" },
-  "/bonuses": { priority: 0.7, changefreq: "weekly" },
+  "/about": { priority: 0.8, changefreq: "daily" },
+  // "/news": { priority: 0.8, changefreq: "daily" },
+  // "/forecasts": { priority: 0.8, changefreq: "daily" },
+  // "/results": { priority: 0.8, changefreq: "daily" },
+  // "/reviews": { priority: 0.8, changefreq: "daily" },
+  // "/bonuses": { priority: 0.7, changefreq: "weekly" },
   "/legal/privacy-policy": { priority: 0.3, changefreq: "yearly" },
   "/legal/cookie-policy": { priority: 0.3, changefreq: "yearly" },
   "/legal/terms-of-use": { priority: 0.3, changefreq: "yearly" },

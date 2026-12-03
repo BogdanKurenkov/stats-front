@@ -1,12 +1,13 @@
-import { useState } from "react";
+import { useState, useMemo } from "react";
 import type { FC } from "react";
 import { useRouter } from "next/router";
 import { Star } from "lucide-react";
 
-import { useDictionary } from "@/shared";
+import { useDictionary } from "@/shared/lib/localization";
 import { Button, Modal } from "@/shared/ui";
 
 import { MOCK_DATA } from "./Forecast.constants";
+
 import type { ForecastCardData } from "./Forecast.types";
 
 import {
@@ -61,6 +62,19 @@ export const Forecast: FC = () => {
     null,
   );
 
+  const locale = router.locale ?? "pt";
+
+  const dateFormatter = useMemo(
+    () =>
+      new Intl.DateTimeFormat(locale, {
+        day: "numeric",
+        month: "short",
+      }),
+    [locale],
+  );
+
+  const formatDate = (iso: string) => dateFormatter.format(new Date(iso));
+
   return (
     <>
       <WidgetContainer>
@@ -80,10 +94,10 @@ export const Forecast: FC = () => {
               <CardTopInfo>
                 <LeagueRow>
                   <Flag>{card.countryFlag}</Flag>
-                  <span>{card.league}</span>
+                  <span>{dict.leagues[card.leagueKey]}</span>
                 </LeagueRow>
                 <DateTimeRow>
-                  <span>{card.date}</span>
+                  <span>{formatDate(card.date)}</span>
                   <span>•</span>
                   <span>{card.time}</span>
                 </DateTimeRow>
@@ -91,22 +105,32 @@ export const Forecast: FC = () => {
 
               <TeamsRow>
                 <Team>
-                  <TeamLogo src={card.teamHome.logo} alt={card.teamHome.name} />
-                  <TeamName>{card.teamHome.name}</TeamName>
+                  <TeamLogo
+                    src={card.teamHome.logo}
+                    alt={dict.teams[card.teamHome.nameKey]}
+                  />
+                  <TeamName>{dict.teams[card.teamHome.nameKey]}</TeamName>
                 </Team>
                 <VsText>vs</VsText>
                 <Team>
-                  <TeamLogo src={card.teamAway.logo} alt={card.teamAway.name} />
-                  <TeamName>{card.teamAway.name}</TeamName>
+                  <TeamLogo
+                    src={card.teamAway.logo}
+                    alt={dict.teams[card.teamAway.nameKey]}
+                  />
+                  <TeamName>{dict.teams[card.teamAway.nameKey]}</TeamName>
                 </Team>
               </TeamsRow>
 
               <PredictionBlock>
-                <PredictionTitle>{card.predictionTitle}</PredictionTitle>
+                <PredictionTitle>
+                  {dict.predictions[card.predictionKey]}
+                </PredictionTitle>
                 <Coefficient>{card.coefficient}</Coefficient>
               </PredictionBlock>
 
-              <ItemDescription>{card.description}</ItemDescription>
+              <ItemDescription>
+                {dict.descriptions[card.descriptionKey]}
+              </ItemDescription>
 
               <ExpertSection>
                 <ExpertLabel>{dict.expertAnalysis}</ExpertLabel>
@@ -138,11 +162,13 @@ export const Forecast: FC = () => {
               <ModalTitle>{dict.modal.title}</ModalTitle>
               <ModalMeta>
                 <span>
-                  {selectedCard.countryFlag} {selectedCard.league}
+                  {selectedCard.countryFlag}{" "}
+                  {dict.leagues[selectedCard.leagueKey]}
                 </span>
                 <span> • </span>
                 <span>
-                  {selectedCard.teamHome.name} — {selectedCard.teamAway.name}
+                  {dict.teams[selectedCard.teamHome.nameKey]} —{" "}
+                  {dict.teams[selectedCard.teamAway.nameKey]}
                 </span>
               </ModalMeta>
             </ModalHeader>
@@ -150,7 +176,9 @@ export const Forecast: FC = () => {
             <ModalGrid>
               <ModalInfoCard>
                 <ModalInfoLabel>{dict.modal.marketLabel}</ModalInfoLabel>
-                <ModalInfoValue>{selectedCard.predictionTitle}</ModalInfoValue>
+                <ModalInfoValue>
+                  {dict.predictions[selectedCard.predictionKey]}
+                </ModalInfoValue>
               </ModalInfoCard>
               <ModalInfoCard>
                 <ModalInfoLabel>{dict.modal.coefficientLabel}</ModalInfoLabel>
@@ -161,8 +189,8 @@ export const Forecast: FC = () => {
             <div>
               <ModalLogicTitle>{dict.modal.logicTitle}</ModalLogicTitle>
               <ModalLogicList>
-                {dict.modal.logicItems.map((text: string, index: number) => (
-                  <ModalLogicItem key={index}>{text}</ModalLogicItem>
+                {selectedCard.logicKeys.map((key) => (
+                  <ModalLogicItem key={key}>{dict.logic[key]}</ModalLogicItem>
                 ))}
               </ModalLogicList>
             </div>
