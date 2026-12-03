@@ -1,4 +1,9 @@
 {
+  "pageInProgress": {
+    "title": "Page under development",
+    "subtitle": "We're working on it. The page will be available soon.",
+    "backHome": "Back to home"
+  },
   "matchResults": {
     "leagues": {
       "epl": "Premier League",

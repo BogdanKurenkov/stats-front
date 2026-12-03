@@ -8,7 +8,7 @@ export const FOOTER_SECTIONS = [
     links: [
       { href: ROUTES.HOME, label: "Главная" },
       { href: ROUTES.FORECASTS, label: "Прогнозы" },
-      { href: ROUTES.RESULTS, label: "Статистика" },
+      { href: ROUTES.STATISTICS, label: "Статистика" },
       { href: ROUTES.BROADCASTS, label: "Трансляции" },
       { href: ROUTES.PARTNERS, label: "Партнёры" },
       { href: ROUTES.ABOUT, label: "О нас" },

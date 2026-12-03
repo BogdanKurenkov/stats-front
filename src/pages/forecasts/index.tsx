@@ -1,9 +1,12 @@
+import { PageInProgress } from "@/widgets";
+
 import { Seo, type NextPageWithLayout, loadMessages } from "@/shared";
 
 const ForecastsPage: NextPageWithLayout = () => {
   return (
     <>
       <Seo title="Прогнозы" />
+      <PageInProgress />
     </>
   );
 };

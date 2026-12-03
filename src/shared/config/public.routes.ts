@@ -4,7 +4,6 @@ export const PUBLIC_ROUTES = {
   LOGIN: "/auth/login",
   NEWS: "/news",
   FORECASTS: "/forecasts",
-  RESULTS: "/results",
   BONUSES: "/bonuses",
   PRIVACY_POLICY: "/legal/privacy-policy",
   COOKIE_POLICY: "/legal/cookie-policy",

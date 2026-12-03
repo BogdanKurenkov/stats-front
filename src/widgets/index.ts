@@ -26,6 +26,7 @@ export { ForecastHistory } from "./ForecastHistory";
 export { MatchResults } from "./MatchResults";
 export { PartnersApproach } from "./PartnersApproach";
 export { UpcomingMatches } from "./UpcomingMatches";
+export { PageInProgress } from "./PageInProgress";
 
 export * from "./home";
 
