@@ -848,8 +848,7 @@
     ]
   },
   "hero": {
-    "titleStart": "Prognósticos desportivos com fundamentação e",
-    "titleEnd": "dados reais",
+    "title": "Previsões esportivas com argumentos e <accent>dados reais</accent>",
     "description": "Análise profissional, estatísticas e conhecimento aprofundado do jogo — apenas conclusões verificadas e fundamentadas.",
     "primaryCta": "Obter prognóstico",
     "secondaryCta": "Como funciona?",

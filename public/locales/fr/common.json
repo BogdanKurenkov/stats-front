@@ -845,8 +845,7 @@
     ]
   },
   "hero": {
-    "titleStart": "Pronostics sportifs fondés sur des arguments et",
-    "titleEnd": "des données réelles",
+    "title": "Pronostics sportifs avec des arguments et des <accent>données réelles</accent>",
     "description": "Analyse professionnelle, statistiques et compréhension approfondie du jeu : uniquement des conclusions vérifiées et argumentées.",
     "primaryCta": "Obtenir un pronostic",
     "secondaryCta": "Comment ça marche ?",

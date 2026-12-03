@@ -1,6 +1,8 @@
+import Image from "next/image";
 import styled from "styled-components";
 
 export const MatchCard = styled.aside`
+  max-width: 320px;
   display: flex;
   flex-direction: column;
   gap: 16px;
@@ -21,15 +23,19 @@ export const MatchCard = styled.aside`
   }
 
   @media (max-width: ${({ theme }) => theme.breakpoints.md}) {
-    display: none;
+    width: 100%;
+    max-width: 100%;
   }
 `;
 
 export const MatchCardHeader = styled.div`
   display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 12px;
+  flex-direction: column;
+  gap: 16px;
+
+  @media (max-width: ${({ theme }) => theme.breakpoints.lg}) {
+    gap: 12px;
+  }
 `;
 
 export const MatchCardLabel = styled.span`
@@ -48,9 +54,8 @@ export const MatchCardLabel = styled.span`
 
 export const MatchCardMeta = styled.div`
   display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 2px;
+  gap: 6px;
+  justify-content: space-between;
   font-size: 12px;
   color: ${({ theme }) => theme.colors.gray[400]};
   text-align: right;
@@ -81,22 +86,18 @@ export const TeamsRow = styled.div`
   border-bottom: 1px solid ${({ theme }) => theme.colors.gray[800]};
 `;
 
-export const Team = styled.div<{ $align: "left" | "right" }>`
+export const Team = styled.div`
   display: flex;
   flex-direction: column;
-  align-items: ${({ $align }) =>
-    $align === "left" ? "flex-start" : "flex-end"};
+  align-items: center;
   gap: 8px;
   font-size: 14px;
   color: ${({ theme }) => theme.colors.gray[100]};
 `;
 
-export const TeamLogo = styled.div`
+export const TeamLogo = styled(Image)`
   width: 40px;
   height: 40px;
-  border-radius: 50%;
-  background-color: ${({ theme }) => theme.colors.black.secondary};
-  border: 1px solid ${({ theme }) => theme.colors.gray[800]};
 `;
 
 export const Versus = styled.span`

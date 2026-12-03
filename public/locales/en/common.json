@@ -848,8 +848,7 @@
     ]
   },
   "hero": {
-    "titleStart": "Sports predictions backed by reasoning and",
-    "titleEnd": "real data",
+    "title": "Sports predictions with reasoning and <accent>real data</accent>",
     "description": "Professional analysis, statistics and in-depth understanding of the game — only verified, well-founded conclusions.",
     "primaryCta": "Get a prediction",
     "secondaryCta": "How does it work?",

@@ -61,4 +61,24 @@ export const MOCK_DATA = [
     expertRating: 3,
     logicKeys: ["defense", "h2h", "motivation"] as const,
   },
+  {
+    id: "4",
+    countryFlag: "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    leagueKey: "epl" as LeagueKey,
+    date: "2025-11-11",
+    time: "22:00",
+    teamHome: {
+      nameKey: "manCity" as TeamKey,
+      logo: "https://upload.wikimedia.org/wikipedia/en/e/eb/Manchester_City_FC_badge.svg",
+    },
+    teamAway: {
+      nameKey: "arsenal" as TeamKey,
+      logo: "https://upload.wikimedia.org/wikipedia/en/5/53/Arsenal_FC.svg",
+    },
+    predictionKey: "homeWin" as PredictionKey,
+    coefficient: 1.85,
+    descriptionKey: "manCityArsenalDesc",
+    expertRating: 4,
+    logicKeys: ["form", "h2h", "injuries"] as const,
+  },
 ] as const;

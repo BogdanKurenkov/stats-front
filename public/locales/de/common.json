@@ -848,8 +848,7 @@
     ]
   },
   "hero": {
-    "titleStart": "Sportprognosen mit Argumenten und",
-    "titleEnd": "realen Daten",
+    "title": "Sportprognosen mit Begründung und <accent>echten Daten</accent>",
     "description": "Professionelle Analysen, Statistiken und ein tiefes Verständnis des Spiels – nur überprüfte und fundierte Schlussfolgerungen.",
     "primaryCta": "Prognose erhalten",
     "secondaryCta": "Wie funktioniert es?",

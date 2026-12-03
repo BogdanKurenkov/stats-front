@@ -118,25 +118,10 @@ export const ContactLink = styled.a`
   }
 `;
 
-export const ContactText = styled.span`
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 14px;
-  color: ${({ theme }) => theme.colors.gray[400]};
-
-  svg {
-    flex-shrink: 0;
-    color: ${({ theme }) => theme.colors.orange.primary};
-  }
-`;
-
 export const SectionWrapper = styled.footer`
   position: relative;
   width: 100%;
-  background-image: url("/images/footer/footer-bg@2x.png");
-  background-size: cover;
-  background-repeat: no-repeat;
+  border-top: 1px solid ${({ theme }) => theme.colors.gray[500]};
 `;
 
 export const Disclaimer = styled(Paragraph)`

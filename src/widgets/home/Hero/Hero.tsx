@@ -1,4 +1,4 @@
-import type { FC } from "react";
+import { Fragment, type FC, type ReactNode } from "react";
 import dynamic from "next/dynamic";
 import { useRouter } from "next/navigation";
 
@@ -21,6 +21,16 @@ import {
   HeroTop,
 } from "./Hero.styled";
 
+const renderAccentText = (raw: string): ReactNode[] =>
+  raw.split(/(<accent>.*?<\/accent>)/g).map((part, i) => {
+    const match = part.match(/^<accent>(.*?)<\/accent>$/);
+    return match ? (
+      <Accent key={`a-${i}`}>{match[1]}</Accent>
+    ) : (
+      <Fragment key={`t-${i}`}>{part}</Fragment>
+    );
+  });
+
 export const Hero: FC = () => {
   const dict = useDictionary();
   const hero = dict.hero;
@@ -32,10 +42,7 @@ export const Hero: FC = () => {
       <Container>
         <HeroTop>
           <HeroLeft>
-            <HeroTitle>
-              Спортивные прогнозы <br />с аргументами <br />и{" "}
-              <Accent>реальными данными</Accent>
-            </HeroTitle>
+          <HeroTitle>{renderAccentText(hero.title)}</HeroTitle>
 
             <HeroDescription size="lg">{hero.description}</HeroDescription>
 

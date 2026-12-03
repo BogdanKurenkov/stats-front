@@ -1,4 +1,5 @@
 import type { FC, SVGProps } from "react";
+import { Instagram, Send } from "lucide-react";
 
 import { Container, Logo } from "@/shared";
 
@@ -8,7 +9,6 @@ import {
   ContactItem,
   ContactLink,
   ContactsList,
-  ContactText,
   Copyright,
   Description,
   Disclaimer,
@@ -24,8 +24,6 @@ import {
   SocialIconLink,
   SocialList,
 } from "./Footer.styled";
-
-import { Instagram, Send } from "lucide-react";
 
 export const WhatsAppIcon: FC<SVGProps<SVGSVGElement>> = (props) => (
   <svg
@@ -119,27 +117,20 @@ export const Footer: FC = () => {
               const Icon = contact.icon;
               return (
                 <ContactItem key={contact.label}>
-                  {contact.href ? (
-                    <ContactLink
-                      href={contact.href}
-                      target={
-                        contact.href.startsWith("http") ? "_blank" : undefined
-                      }
-                      rel={
-                        contact.href.startsWith("http")
-                          ? "noopener noreferrer"
-                          : undefined
-                      }
-                    >
-                      <Icon size={16} />
-                      {contact.label}
-                    </ContactLink>
-                  ) : (
-                    <ContactText>
-                      <Icon size={16} />
-                      {contact.label}
-                    </ContactText>
-                  )}
+                  <ContactLink
+                    href={contact.href}
+                    target={
+                      contact.href.startsWith("http") ? "_blank" : undefined
+                    }
+                    rel={
+                      contact.href.startsWith("http")
+                        ? "noopener noreferrer"
+                        : undefined
+                    }
+                  >
+                    <Icon size={16} />
+                    {contact.label}
+                  </ContactLink>
                 </ContactItem>
               );
             })}

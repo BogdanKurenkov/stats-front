@@ -82,6 +82,7 @@ export const HeroTitle = styled.h1`
   line-height: 1.1;
   font-weight: 700;
   color: ${({ theme }) => theme.colors.gray[100]};
+  max-width: 600px;
 
   @media (max-width: ${({ theme }) => theme.breakpoints.lg}) {
     font-size: 40px;
