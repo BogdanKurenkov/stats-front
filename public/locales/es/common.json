@@ -1087,43 +1087,41 @@
     "description": "En esta sección encontrará los pronósticos de apuestas de fútbol más recientes de nuestros expertos. Acceda a la página del partido para consultar el análisis y conocer las mejores opciones de apuesta."
   },
   "footer": {
+    "description": "Pronósticos deportivos, estadísticas y transmisiones — todo para un análisis consciente de los partidos.",
+    "social": {
+      "telegram": "Telegram",
+      "whatsapp": "WhatsApp",
+      "instagram": "Instagram"
+    },
     "sections": [
       {
         "title": "Navegación",
         "links": [
-          {
-            "label": "Inicio"
-          },
-          {
-            "label": "Noticias"
-          },
-          {
-            "label": "Pronósticos"
-          },
-          {
-            "label": "Resultados"
-          },
-          {
-            "label": "Bonos"
-          }
+          { "label": "Inicio" },
+          { "label": "Pronósticos" },
+          { "label": "Estadísticas" },
+          { "label": "Transmisiones" },
+          { "label": "Socios" },
+          { "label": "Sobre nosotros" },
+          { "label": "Blog" }
         ]
       },
       {
         "title": "Información legal",
         "links": [
-          {
-            "label": "Política de privacidad"
-          },
-          {
-            "label": "Política de cookies"
-          },
-          {
-            "label": "Condiciones de uso"
-          }
+          { "label": "Política de Privacidad" },
+          { "label": "Política de Cookies" },
+          { "label": "Términos de Uso" }
         ]
       }
     ],
-    "copyright": "Football Stats. Todos los derechos reservados."
+    "contacts": {
+      "title": "Contactos",
+      "email": "support@footballstats.com",
+      "telegram": "@footballstats"
+    },
+    "copyright": "© {year} PREDICTIQ. Todos los derechos reservados.",
+    "disclaimer": "18+ · Juega con responsabilidad · Solo para mayores de edad"
   },
   "header": {
     "menuItems": {

@@ -1,5 +1,4 @@
 import {
-  FAQ,
   ReviewsHero,
   ReviewsMethodology,
   ReviewsRating,
@@ -16,7 +15,6 @@ export default function Reviews() {
       <ReviewsMethodology />
       <ReviewsRating />
       <ReviewsList />
-      <FAQ variant="main" />
     </>
   );
 }

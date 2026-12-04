@@ -1084,43 +1084,41 @@
     "description": "Dans cette section, vous trouverez les derniers pronostics de paris football de nos experts. Consultez la page du match pour découvrir l’analyse et les meilleures options de pari."
   },
   "footer": {
+    "description": "Pronostics sportifs, statistiques et diffusions — tout pour une analyse réfléchie des matchs.",
+    "social": {
+      "telegram": "Telegram",
+      "whatsapp": "WhatsApp",
+      "instagram": "Instagram"
+    },
     "sections": [
       {
         "title": "Navigation",
         "links": [
-          {
-            "label": "Accueil"
-          },
-          {
-            "label": "Actualités"
-          },
-          {
-            "label": "Pronostics"
-          },
-          {
-            "label": "Résultats"
-          },
-          {
-            "label": "Bonus"
-          }
+          { "label": "Accueil" },
+          { "label": "Pronostics" },
+          { "label": "Statistiques" },
+          { "label": "Diffusions" },
+          { "label": "Partenaires" },
+          { "label": "À propos" },
+          { "label": "Blog" }
         ]
       },
       {
         "title": "Informations légales",
         "links": [
-          {
-            "label": "Politique de confidentialité"
-          },
-          {
-            "label": "Politique de cookies"
-          },
-          {
-            "label": "Conditions d’utilisation"
-          }
+          { "label": "Politique de confidentialité" },
+          { "label": "Politique de cookies" },
+          { "label": "Conditions d'utilisation" }
         ]
       }
     ],
-    "copyright": "Football Stats. Tous droits réservés."
+    "contacts": {
+      "title": "Contacts",
+      "email": "support@footballstats.com",
+      "telegram": "@footballstats"
+    },
+    "copyright": "© {year} PREDICTIQ. Tous droits réservés.",
+    "disclaimer": "18+ · Jouez de manière responsable · Adultes uniquement"
   },
   "header": {
     "menuItems": {

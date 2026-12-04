@@ -1087,43 +1087,41 @@
     "description": "In this section you will find the latest football betting predictions from our experts. Visit the match page to read the analysis and discover the best betting options."
   },
   "footer": {
+    "description": "Sports predictions, statistics, and broadcasts — everything for meaningful match analysis.",
+    "social": {
+      "telegram": "Telegram",
+      "whatsapp": "WhatsApp",
+      "instagram": "Instagram"
+    },
     "sections": [
       {
         "title": "Navigation",
         "links": [
-          {
-            "label": "Home"
-          },
-          {
-            "label": "News"
-          },
-          {
-            "label": "Predictions"
-          },
-          {
-            "label": "Results"
-          },
-          {
-            "label": "Bonuses"
-          }
+          { "label": "Home" },
+          { "label": "Predictions" },
+          { "label": "Statistics" },
+          { "label": "Broadcasts" },
+          { "label": "Partners" },
+          { "label": "About us" },
+          { "label": "Blog" }
         ]
       },
       {
         "title": "Legal information",
         "links": [
-          {
-            "label": "Privacy Policy"
-          },
-          {
-            "label": "Cookie Policy"
-          },
-          {
-            "label": "Terms of Use"
-          }
+          { "label": "Privacy policy" },
+          { "label": "Cookie policy" },
+          { "label": "Terms of use" }
         ]
       }
     ],
-    "copyright": "Football Stats. All rights reserved."
+    "contacts": {
+      "title": "Contacts",
+      "email": "support@footballstats.com",
+      "telegram": "@footballstats"
+    },
+    "copyright": "© {year} PREDICTIQ. All rights reserved.",
+    "disclaimer": "18+ · Play responsibly · Adults only"
   },
   "header": {
     "menuItems": {

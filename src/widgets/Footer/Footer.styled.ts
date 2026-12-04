@@ -1,7 +1,7 @@
 import styled from "styled-components";
 import Link from "next/link";
 
-import { Title, Paragraph, CustomLink } from "@/shared";
+import { Title, Paragraph, CustomLink } from "@/shared/ui";
 
 export const FooterContent = styled.div`
   max-width: 1440px;

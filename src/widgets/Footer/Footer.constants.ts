@@ -4,36 +4,36 @@ import { ROUTES } from "@/shared/config";
 
 export const FOOTER_SECTIONS = [
   {
-    title: "Разделы",
+    id: "sections",
     links: [
-      { href: ROUTES.HOME, label: "Главная" },
-      { href: ROUTES.FORECASTS, label: "Прогнозы" },
-      { href: ROUTES.STATISTICS, label: "Статистика" },
-      { href: ROUTES.BROADCASTS, label: "Трансляции" },
-      { href: ROUTES.PARTNERS, label: "Партнёры" },
-      { href: ROUTES.ABOUT, label: "О нас" },
-      { href: ROUTES.NEWS, label: "Блог" },
+      { id: "home", href: ROUTES.HOME },
+      { id: "forecasts", href: ROUTES.FORECASTS },
+      { id: "statistics", href: ROUTES.STATISTICS },
+      { id: "broadcasts", href: ROUTES.BROADCASTS },
+      { id: "partners", href: ROUTES.PARTNERS },
+      { id: "about", href: ROUTES.ABOUT },
+      { id: "news", href: ROUTES.NEWS },
     ],
   },
   {
-    title: "Правовая информация",
+    id: "legal",
     links: [
-      { href: ROUTES.PRIVACY_POLICY, label: "Политика конфиденциальности" },
-      { href: ROUTES.COOKIE_POLICY, label: "Политика cookie" },
-      { href: ROUTES.TERMS_OF_USE, label: "Пользовательское соглашение" },
+      { id: "privacy", href: ROUTES.PRIVACY_POLICY },
+      { id: "cookie", href: ROUTES.COOKIE_POLICY },
+      { id: "terms", href: ROUTES.TERMS_OF_USE },
     ],
   },
-];
+] as const;
 
 export const FOOTER_CONTACTS = [
   {
+    id: "email",
     icon: Mail,
-    label: "support@footballstats.com",
     href: "mailto:support@footballstats.com",
   },
   {
+    id: "telegram",
     icon: Send,
-    label: "@footballstats",
     href: "https://t.me/footballstats",
   },
 ] as const;

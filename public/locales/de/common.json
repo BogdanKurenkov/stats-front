@@ -1090,43 +1090,41 @@
     "description": "In diesem Bereich finden Sie die neuesten Fußballwettprognosen unserer Experten. Auf der Spielseite finden Sie die Analyse und die besten Wettoptionen."
   },
   "footer": {
+    "description": "Sportprognosen, Statistiken und Übertragungen — alles für eine fundierte Spielanalyse.",
+    "social": {
+      "telegram": "Telegram",
+      "whatsapp": "WhatsApp",
+      "instagram": "Instagram"
+    },
     "sections": [
       {
         "title": "Navigation",
         "links": [
-          {
-            "label": "Startseite"
-          },
-          {
-            "label": "Nachrichten"
-          },
-          {
-            "label": "Prognosen"
-          },
-          {
-            "label": "Ergebnisse"
-          },
-          {
-            "label": "Boni"
-          }
+          { "label": "Startseite" },
+          { "label": "Prognosen" },
+          { "label": "Statistiken" },
+          { "label": "Übertragungen" },
+          { "label": "Partner" },
+          { "label": "Über uns" },
+          { "label": "Blog" }
         ]
       },
       {
         "title": "Rechtliche Informationen",
         "links": [
-          {
-            "label": "Datenschutzerklärung"
-          },
-          {
-            "label": "Cookie-Richtlinie"
-          },
-          {
-            "label": "Nutzungsbedingungen"
-          }
+          { "label": "Datenschutzrichtlinie" },
+          { "label": "Cookie-Richtlinie" },
+          { "label": "Nutzungsbedingungen" }
         ]
       }
     ],
-    "copyright": "Football Stats. Alle Rechte vorbehalten."
+    "contacts": {
+      "title": "Kontakte",
+      "email": "support@footballstats.com",
+      "telegram": "@footballstats"
+    },
+    "copyright": "© {year} PREDICTIQ. Alle Rechte vorbehalten.",
+    "disclaimer": "18+ · Spiele verantwortungsvoll · Nur für Erwachsene"
   },
   "header": {
     "menuItems": {
