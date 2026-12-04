@@ -1,7 +1,7 @@
-import React from "react";
-
+import { type FC, Fragment } from "react";
 import { Sparkles, ArrowRight } from "lucide-react";
-import { useDictionary } from "@/shared";
+
+import { useDictionary } from "@/shared/lib";
 
 import {
   SectionWrapper,
@@ -27,11 +27,11 @@ import {
   StepArrow,
 } from "./PartnersApproach.styled";
 
-export const PartnersApproach: React.FC = () => {
+export const PartnersApproach: FC = () => {
   const dict = useDictionary().partners;
 
   return (
-    <SectionWrapper>
+    <SectionWrapper id="how-to-choose">
       <InfoBanner>
         <IconWrapper>
           <Sparkles size={32} />
@@ -69,7 +69,7 @@ export const PartnersApproach: React.FC = () => {
         <StepsRow>
           {dict.steps.items.map(
             (item: { title: string; description: string }, index: number) => (
-              <React.Fragment key={index}>
+              <Fragment key={index}>
                 <StepCard>
                   <StepNumber>{String(index + 1).padStart(2, "0")}</StepNumber>
                   <StepContent>
@@ -82,7 +82,7 @@ export const PartnersApproach: React.FC = () => {
                     <ArrowRight size={20} />
                   </StepArrow>
                 )}
-              </React.Fragment>
+              </Fragment>
             ),
           )}
         </StepsRow>

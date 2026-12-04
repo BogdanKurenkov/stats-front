@@ -1,4 +1,11 @@
 {
+  "contextBanner": {
+    "overline": "We don't duplicate data",
+    "title": "From numbers — to context",
+    "description": "Looking for a specific score or xG? Open the statistics. Need a published prediction and its result?\nHead to predictions.",
+    "btnStats": "Match statistics",
+    "btnForecasts": "Our predictions"
+  },
   "stats": {
     "features": {
       "analytics": {
@@ -190,6 +197,15 @@
     "note": "Demo fixtures and odds taken from the design reference; dates, odds and video availability are not confirmed. Live broadcasting is not connected."
   },
   "partners": {
+    "hero": {
+      "badge": "Plataformas e serviços",
+      "titleBefore": "Casas de apostas para",
+      "titleAccent": "uma escolha consciente",
+      "description": "Compare plataformas por critérios claros e estude as condições antes de se registrar. A análise da PREDICTIQ é separada da escolha do operador.",
+      "btnCatalog": "Ver plataformas",
+      "btnHow": "Como escolher?",
+      "note": "Catálogo demonstrativo · links de afiliados aparecerão após a confirmação dos termos."
+    },
     "comparison": {
       "titleBefore": "Platforms",
       "titleAccent": "for comparison",

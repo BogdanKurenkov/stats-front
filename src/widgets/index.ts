@@ -30,6 +30,8 @@ export { ReviewsMethodology } from "./ReviewsMethodology";
 export { ReviewsRating } from "./ReviewsRating";
 export { StatsWidget } from "./StatsWidget";
 export { UpcomingMatches } from "./UpcomingMatches";
+export { ContextBanner } from "./ContextBanner";
+export { PartnersHero } from "./PartnersHero";
 
 export * from "./home";
 

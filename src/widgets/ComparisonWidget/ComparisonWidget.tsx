@@ -68,7 +68,7 @@ export const ComparisonWidget: FC = () => {
   ];
 
   return (
-    <WidgetWrapper>
+    <WidgetWrapper id="platforms-comparison">
       <Container>
         <Header>
           <TitleWrapper>

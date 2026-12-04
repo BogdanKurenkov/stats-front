@@ -1,4 +1,4 @@
-import { NewsList } from "@/widgets";
+import { ContextBanner, NewsList } from "@/widgets";
 import { MOCK_NEWS } from "@/widgets/NewsList";
 
 import { Seo, type NextPageWithLayout, loadMessages } from "@/shared";
@@ -8,6 +8,7 @@ const NewsPage: NextPageWithLayout = () => {
     <>
       <Seo title="Новости" />
       <NewsList articles={MOCK_NEWS} />
+      <ContextBanner />
     </>
   );
 };

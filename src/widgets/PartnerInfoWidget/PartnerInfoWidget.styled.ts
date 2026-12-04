@@ -6,41 +6,27 @@ export const SectionWrapper = styled.section`
 `;
 
 export const CardContainer = styled.div`
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
   background-color: #0c171c;
   border: 1px solid #262626;
   border-radius: 16px;
   padding: 16px;
   width: 100%;
+  gap: 8px;
 
-  @media (max-width: ${({ theme }) => theme.breakpoints.md}) {
-    flex-direction: column;
+  @media (max-width: ${({ theme }) => theme.breakpoints.lg}) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: ${({ theme }) => theme.breakpoints.sm}) {
+    grid-template-columns: 1fr;
     padding: 8px;
   }
 `;
 
-export const Column = styled.div`
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-  gap: 8px;
-  padding: 8px 16px;
-
-  &:last-child {
-    border-left: 1px solid rgba(255, 255, 255, 0.08);
-  }
-
-  @media (max-width: ${({ theme }) => theme.breakpoints.md}) {
-    &:last-child {
-      border-left: none;
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
-      margin-top: 8px;
-      padding-top: 16px;
-    }
-  }
-`;
-
 export const ItemRow = styled.div`
+  position: relative;
   display: flex;
   align-items: flex-start;
   gap: 16px;
@@ -51,6 +37,36 @@ export const ItemRow = styled.div`
   @media (hover: hover) {
     &:hover {
       background-color: rgba(255, 255, 255, 0.03);
+    }
+  }
+
+  @media (min-width: ${({ theme }) => `calc(${theme.breakpoints.lg} + 1px)`}) {
+    &:not(:nth-child(4n))::after {
+      content: "";
+      position: absolute;
+      right: -4px;
+      top: 12px;
+      bottom: 12px;
+      width: 1px;
+      background-color: rgba(255, 255, 255, 0.08);
+    }
+  }
+
+  @media (min-width: ${({ theme }) => `calc(${theme.breakpoints.sm} + 1px)`}) and (max-width: ${({ theme }) => theme.breakpoints.lg}) {
+    &:nth-child(odd)::after {
+      content: "";
+      position: absolute;
+      right: -4px;
+      top: 12px;
+      bottom: 12px;
+      width: 1px;
+      background-color: rgba(255, 255, 255, 0.08);
+    }
+  }
+
+  @media (max-width: ${({ theme }) => theme.breakpoints.sm}) {
+    &::after {
+      display: none;
     }
   }
 `;

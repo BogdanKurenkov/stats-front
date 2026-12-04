@@ -3,6 +3,7 @@ import {
   FAQ,
   PartnerInfoWidget,
   PartnersApproach,
+  PartnersHero,
 } from "@/widgets";
 
 import { Seo, type NextPageWithLayout, loadMessages } from "@/shared";
@@ -11,6 +12,7 @@ const PartnersPage: NextPageWithLayout = () => {
   return (
     <>
       <Seo title="Прогнозы" />
+      <PartnersHero />
       <PartnerInfoWidget />
       <ComparisonWidget />
       <PartnersApproach />
