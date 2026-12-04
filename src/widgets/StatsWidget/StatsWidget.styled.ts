@@ -18,8 +18,10 @@ const BaseCard = styled.div`
   gap: 12px;
   transition: border-color 0.2s ease;
 
-  &:hover {
-    border-color: ${({ theme }) => theme.colors.orange.tintStrong};
+  @media (hover: hover) {
+    &:hover {
+      border-color: ${({ theme }) => theme.colors.orange.tintStrong};
+    }
   }
 `;
 

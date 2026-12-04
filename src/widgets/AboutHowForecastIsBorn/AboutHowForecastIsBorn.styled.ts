@@ -110,8 +110,10 @@ export const CardTop = styled.div`
     transition: transform 0.2s ease;
   }
 
-  ${Card}:hover & svg {
-    transform: translateX(4px);
+  @media (hover: hover) {
+    ${Card}:hover & svg {
+      transform: translateX(4px);
+    }
   }
 `;
 
@@ -220,9 +222,11 @@ export const CloseButton = styled.button`
   cursor: pointer;
   transition: all 0.2s ease;
 
-  &:hover {
-    background-color: ${({ theme }) => theme.colors.gray[800]};
-    color: ${({ theme }) => theme.colors.gray[100]};
+  @media (hover: hover) {
+    &:hover {
+      background-color: ${({ theme }) => theme.colors.gray[800]};
+      color: ${({ theme }) => theme.colors.gray[100]};
+    }
   }
 
   svg {

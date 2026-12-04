@@ -172,16 +172,20 @@ export const AboutLink = styled(Link)`
   position: absolute;
   right: 24px;
 
-  &:hover {
-    opacity: 0.8;
+  @media (hover: hover) {
+    &:hover {
+      opacity: 0.8;
+    }
   }
 
   svg {
     transition: transform 0.2s ease;
   }
 
-  &:hover svg {
-    transform: translateX(2px);
+  @media (hover: hover) {
+    &:hover svg {
+      transform: translateX(2px);
+    }
   }
 
   @media (max-width: ${({ theme }) => theme.breakpoints.md}) {
@@ -442,10 +446,12 @@ export const CloseButton = styled.button`
     border-color 0.2s ease;
   flex-shrink: 0;
 
-  &:hover {
-    background-color: ${({ theme }) => theme.colors.gray[800]};
-    color: ${({ theme }) => theme.colors.gray[100]};
-    border-color: ${({ theme }) => theme.colors.gray[600]};
+  @media (hover: hover) {
+    &:hover {
+      background-color: ${({ theme }) => theme.colors.gray[800]};
+      color: ${({ theme }) => theme.colors.gray[100]};
+      border-color: ${({ theme }) => theme.colors.gray[600]};
+    }
   }
 
   svg {

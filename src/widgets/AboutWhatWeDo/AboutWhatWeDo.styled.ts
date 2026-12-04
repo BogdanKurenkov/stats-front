@@ -250,9 +250,11 @@ export const CloseButton = styled.button`
   cursor: pointer;
   transition: all 0.2s ease;
 
-  &:hover {
-    background-color: ${({ theme }) => theme.colors.gray[800]};
-    color: ${({ theme }) => theme.colors.gray[100]};
+  @media (hover: hover) {
+    &:hover {
+      background-color: ${({ theme }) => theme.colors.gray[800]};
+      color: ${({ theme }) => theme.colors.gray[100]};
+    }
   }
 
   svg {

@@ -53,8 +53,10 @@ export const HeaderLink = styled(Link)`
   text-decoration: none;
   transition: opacity 0.2s;
 
-  &:hover {
-    opacity: 0.8;
+  @media (hover: hover) {
+    &:hover {
+      opacity: 0.8;
+    }
   }
 `;
 

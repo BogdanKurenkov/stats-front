@@ -57,8 +57,10 @@ export const ViewAllButton = styled.button`
   cursor: pointer;
   transition: color 0.2s ease;
 
-  &:hover {
-    color: ${({ theme }) => theme.colors.orange.secondary};
+  @media (hover: hover) {
+    &:hover {
+      color: ${({ theme }) => theme.colors.orange.secondary};
+    }
   }
 
   &::after {

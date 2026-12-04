@@ -119,9 +119,11 @@ export const ButtonLink = styled(Link)`
     background-color 0.2s ease;
   flex-shrink: 0;
 
-  &:hover {
-    border-color: ${({ theme }) => theme.colors.gray[500]};
-    background-color: rgba(255, 255, 255, 0.05);
+  @media (hover: hover) {
+    &:hover {
+      border-color: ${({ theme }) => theme.colors.gray[500]};
+      background-color: rgba(255, 255, 255, 0.05);
+    }
   }
 
   @media (max-width: ${({ theme }) => theme.breakpoints.md}) {
