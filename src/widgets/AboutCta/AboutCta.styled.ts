@@ -1,4 +1,6 @@
 import styled from "styled-components";
+import Link from "next/link";
+
 import { Title, Paragraph as BaseParagraph } from "@/shared";
 
 export const SectionWrapper = styled.section`
@@ -105,7 +107,7 @@ export const Actions = styled.div`
   }
 `;
 
-export const PrimaryButton = styled.a`
+export const PrimaryButton = styled(Link)`
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -131,7 +133,7 @@ export const PrimaryButton = styled.a`
   }
 `;
 
-export const SecondaryButton = styled.a`
+export const SecondaryButton = styled(Link)`
   display: inline-flex;
   align-items: center;
   justify-content: center;

@@ -1,4 +1,5 @@
 import styled from "styled-components";
+import Link from "next/link";
 
 import { Title, Paragraph, CustomLink } from "@/shared";
 
@@ -97,7 +98,7 @@ export const ContactItem = styled.li`
   padding: 0;
 `;
 
-export const ContactLink = styled.a`
+export const ContactLink = styled(Link)`
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -153,7 +154,7 @@ export const SocialList = styled.ul`
   gap: 12px;
 `;
 
-export const SocialIconLink = styled.a`
+export const SocialIconLink = styled(Link)`
   display: inline-flex;
   align-items: center;
   justify-content: center;

@@ -37,7 +37,7 @@ export const AboutHowForecastIsBorn: FC = () => {
   };
 
   return (
-    <SectionWrapper>
+    <SectionWrapper id="process">
       <Container>
         <Header>
           <TitleGroup>

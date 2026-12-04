@@ -1,3 +1,4 @@
+import Link from "next/link";
 import styled from "styled-components";
 
 export const SectionWrapper = styled.section`
@@ -45,7 +46,7 @@ export const Subtitle = styled.p`
   color: ${({ theme }) => theme.colors.gray[400]};
 `;
 
-export const HeaderLink = styled.a`
+export const HeaderLink = styled(Link)`
   font-size: 14px;
   font-weight: 600;
   color: ${({ theme }) => theme.colors.orange.primary};

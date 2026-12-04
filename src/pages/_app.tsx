@@ -1,8 +1,7 @@
 import type { AppContext } from "next/app";
 import App from "next/app";
 import { parseCookies } from "nookies";
-import { ToastContainer } from "react-toastify";
-import "react-toastify/dist/ReactToastify.css";
+import { ToastContainer } from "react-toastify/unstyled";
 
 import { GlobalStyle } from "@/application/styles";
 import { MainLayout, AuthLayout, AdminLayout } from "@/application/layouts";

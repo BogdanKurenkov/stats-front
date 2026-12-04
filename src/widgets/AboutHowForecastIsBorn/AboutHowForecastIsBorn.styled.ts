@@ -78,7 +78,7 @@ export const Card = styled.button<{ $isActive?: boolean }>`
   flex-direction: column;
   align-items: flex-start;
   gap: 12px;
-  background-color: ${({ theme }) => theme.colors.black.card};
+  background-color: ${({ theme }) => theme.colors.black.secondary};
   border: 1px solid
     ${({ theme, $isActive }) =>
       $isActive ? theme.colors.orange.primary : theme.colors.gray[800]};

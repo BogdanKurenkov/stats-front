@@ -2,11 +2,11 @@ import Image from "next/image";
 import styled from "styled-components";
 
 export const MatchCard = styled.aside`
-  max-width: 320px;
+  max-width: 340px;
   display: flex;
   flex-direction: column;
   gap: 16px;
-  padding: 24px;
+  padding: 24px 18px;
   background-color: rgba(20, 20, 20, 0.72);
   backdrop-filter: blur(14px);
   border-radius: 16px;
@@ -56,9 +56,9 @@ export const MatchCardMeta = styled.div`
   display: flex;
   gap: 6px;
   justify-content: space-between;
-  font-size: 12px;
+  font-size: 11px;
   color: ${({ theme }) => theme.colors.gray[400]};
-  text-align: right;
+  text-align: center;
 `;
 
 export const Odds = styled.span`

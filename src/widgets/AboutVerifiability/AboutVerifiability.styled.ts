@@ -1,4 +1,6 @@
 import styled from "styled-components";
+import Link from "next/link";
+
 import { Title, Paragraph as BaseParagraph } from "@/shared";
 
 export const SectionWrapper = styled.section`
@@ -98,7 +100,7 @@ export const Description = styled(BaseParagraph)`
   }
 `;
 
-export const ButtonLink = styled.a`
+export const ButtonLink = styled(Link)`
   display: inline-flex;
   align-items: center;
   justify-content: center;

@@ -17,8 +17,8 @@ const AboutPage: NextPageWithLayout = () => {
       <AboutHero />
       <AboutMission />
       <AboutWhatWeDo />
-      <AboutHowForecastIsBorn />
       <AboutPrinciples />
+      <AboutHowForecastIsBorn />
       <AboutVerifiability />
       <AboutCta />
     </>
